@@ -1,0 +1,263 @@
+{
+  "bamboo": [
+    {
+      "file": "img/g/bamboo-1.jpg",
+      "title": "File:Bamboo wood Kyoto 2024 4.jpg",
+      "author": "Smiley.toerist",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboo_wood_Kyoto_2024_4.jpg",
+      "caption": "The Sagano scenic train glimpsed through the bamboo beside the grove",
+      "autumn": false
+    },
+    {
+      "file": "img/g/bamboo-2.jpg",
+      "title": "File:Bamboo forest in Arashiyama (bottom view).jpg",
+      "author": "Dmitrij Rodionov (DR)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboo_forest_in_Arashiyama_(bottom_view).jpg",
+      "caption": "Looking straight up into the bamboo canopy",
+      "autumn": false
+    },
+    {
+      "file": "img/g/bamboo-3.jpg",
+      "title": "File:Nonomiya Shrine, Sagano, Kyoto - Feb 10, 2013.jpg",
+      "author": "Ippei Suzuki",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nonomiya_Shrine,_Sagano,_Kyoto_-_Feb_10,_2013.jpg",
+      "caption": "Nonomiya Shrine and its black wooden torii, beside the bamboo path",
+      "autumn": false
+    }
+  ],
+  "tenryuji": [
+    {
+      "file": "img/g/tenryuji-1.jpg",
+      "title": "File:Tenryu-ji (3262598962).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tenryu-ji_(3262598962).jpg",
+      "caption": "Visitors sitting on the abbot's hall veranda, looking out at the autumn garden",
+      "autumn": true
+    },
+    {
+      "file": "img/g/tenryuji-2.jpg",
+      "title": "File:Tenryuji Kyoto15n4592.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Tenryuji_Kyoto15n4592.jpg",
+      "caption": "Stepped garden path climbing through early autumn maples",
+      "autumn": true
+    },
+    {
+      "file": "img/g/tenryuji-3.jpg",
+      "title": "File:天龍寺 達磨（Tenryū-ji） - panoramio.jpg",
+      "author": "popsaurus",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E9%BE%8D%E5%AF%BA_%E9%81%94%E7%A3%A8%EF%BC%88Tenry%C5%AB-ji%EF%BC%89_-_panoramio.jpg",
+      "caption": "The large Daruma (Bodhidharma) painting at the temple entrance hall",
+      "autumn": false
+    }
+  ],
+  "togetsukyo": [
+    {
+      "file": "img/g/togetsukyo-1.jpg",
+      "title": "File:Arashiyama hills and Hozu river from Togetsu bridge (3261758437).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arashiyama_hills_and_Hozu_river_from_Togetsu_bridge_(3261758437).jpg",
+      "caption": "View upstream from the bridge: rowboats on the river below the autumn hills",
+      "autumn": true
+    },
+    {
+      "file": "img/g/togetsukyo-2.jpg",
+      "title": "File:Togetsukyo-1.jpg",
+      "author": "江戸村のとくぞう",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Togetsukyo-1.jpg",
+      "caption": "Pleasure boat on the river beside the autumn-coloured riverbank",
+      "autumn": true
+    },
+    {
+      "file": "img/g/togetsukyo-3.jpg",
+      "title": "File:Arashiyama hills and Hozy river, from the Togetsu bridge (3262584632).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arashiyama_hills_and_Hozy_river,_from_the_Togetsu_bridge_(3262584632).jpg",
+      "caption": "Riverside promenade by the bridge on a rainy autumn day",
+      "autumn": true
+    }
+  ],
+  "ryoanji": [
+    {
+      "file": "img/g/ryoanji-1.jpg",
+      "title": "File:RyoanJi-Dry garden.jpg",
+      "author": "Stephane D'Alu",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RyoanJi-Dry_garden.jpg",
+      "caption": "The rock garden from the veranda: raked gravel around moss islands and an earthen wall",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ryoanji-2.jpg",
+      "title": "File:Ryoan-ji 2008-11-25 (3256674743).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryoan-ji_2008-11-25_(3256674743).jpg",
+      "caption": "Red and orange maples around Kyoyochi pond in late November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/ryoanji-3.jpg",
+      "title": "File:Ryoan-ji (2659500723).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryoan-ji_(2659500723).jpg",
+      "caption": "Kyoyochi pond and its water lilies, with autumn colour on the far bank",
+      "autumn": true
+    }
+  ],
+  "kinkakuji": [
+    {
+      "file": "img/g/kinkakuji-1.jpg",
+      "title": "File:Kinkakuji 20131122-2.jpg",
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinkakuji_20131122-2.jpg",
+      "caption": "Close-up of the gold-leafed upper floors and the bronze phoenix on the roof",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kinkakuji-2.jpg",
+      "title": "File:Kinkaku-ji (2660358746).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji_(2660358746).jpg",
+      "caption": "The pavilion seen from the hillside path above, among autumn maples",
+      "autumn": true
+    },
+    {
+      "file": "img/g/kinkakuji-3.jpg",
+      "title": "File:Kinkaku-ji 2008-11-25 (3264288168).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji_2008-11-25_(3264288168).jpg",
+      "caption": "Visitors on the tree-lined approach under red autumn maples",
+      "autumn": true
+    }
+  ],
+  "byodoin": [
+    {
+      "file": "img/g/byodoin-1.jpg",
+      "title": "File:Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in,_November_2016_-01.jpg",
+      "caption": "Full front view of the Phoenix Hall and its two wings across the Aji pond",
+      "autumn": true
+    },
+    {
+      "file": "img/g/byodoin-2.jpg",
+      "title": "File:Byodoin Uji Kyoto19s3s4410.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Byodoin_Uji_Kyoto19s3s4410.jpg",
+      "caption": "The low, modern Hoshokan museum building set into the garden",
+      "autumn": true
+    },
+    {
+      "file": "img/g/byodoin-3.jpg",
+      "title": "File:Byodoin Uji Kyoto05s3s4592.jpg",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Byodoin_Uji_Kyoto05s3s4592.jpg",
+      "caption": "The bell tower among red autumn maples in the garden",
+      "autumn": true
+    }
+  ],
+  "uji_bridge": [
+    {
+      "file": "img/g/uji_bridge-1.jpg",
+      "title": "File:Uji-Bridge.jpg",
+      "author": "京都東",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Uji-Bridge.jpg",
+      "caption": "The long Uji Bridge spanning the wide Uji River",
+      "autumn": false
+    },
+    {
+      "file": "img/g/uji_bridge-2.jpg",
+      "title": "File:Byodoin Omote-Sando Street.jpg",
+      "author": "bethom33",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Byodoin_Omote-Sando_Street.jpg",
+      "caption": "Byodo-in Omotesando, the paved approach lined with Uji tea shops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/uji_bridge-3.jpg",
+      "title": "File:JP 日本 Japan 京都 Kyoto 宇治城 Uji-shi Uji Myouraku shop Nakamura Tokichi Honten Tea House cafe 綠茶甜品 Matcha cream June 2026 N13P 02.jpg",
+      "author": "HAGAT hOMSZE",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_02.jpg",
+      "caption": "Matcha parfaits served in bamboo cups, with iced matcha, at Nakamura Tokichi's Uji main store",
+      "autumn": false
+    }
+  ],
+  "nishiki": [
+    {
+      "file": "img/g/nishiki-1.jpg",
+      "title": "File:Nishiki market - Kyoto - 2022 Dec 30 various 11 28 54 110000.jpeg",
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiki_market_-_Kyoto_-_2022_Dec_30_various_11_28_54_110000.jpeg",
+      "caption": "Shoppers crowding the arcade under its colourful glass roof",
+      "autumn": false
+    },
+    {
+      "file": "img/g/nishiki-2.jpg",
+      "title": "File:Nishiki market (7382422496).jpg",
+      "author": "Su--May from London, UK",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiki_market_(7382422496).jpg",
+      "caption": "Barrels of Kyoto tsukemono (pickled vegetables) at a pickle shop",
+      "autumn": false
+    },
+    {
+      "file": "img/g/nishiki-3.jpg",
+      "title": "File:Octopus on a Stick - Nishiki Market (40354876370).jpg",
+      "author": "Ajay Suresh from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Octopus_on_a_Stick_-_Nishiki_Market_(40354876370).jpg",
+      "caption": "Tako tamago: baby octopus on skewers, a classic Nishiki snack",
+      "autumn": false
+    }
+  ],
+  "kix": [
+    {
+      "file": "img/g/kix-1.jpg",
+      "title": "File:Kansai Airport terminal 1 ,from the top of observation hall \"sky view\" (16041786233).jpg",
+      "author": "lasta29",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_terminal_1_,from_the_top_of_observation_hall_%22sky_view%22_(16041786233).jpg",
+      "caption": "Terminal 1 and its long curved wing seen from the Sky View observation hall",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kix-2.jpg",
+      "title": "File:Kansai Airport Terminal 1 Gate 20 2025.JPG",
+      "author": "Fotointheworld",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_Terminal_1_Gate_20_2025.JPG",
+      "caption": "Airside departure concourse with seating near Gate 20",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kix-3.jpg",
+      "title": "File:Kansai International Airport Wing Shuttle 08.jpg",
+      "author": "KishujiRapid",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kansai_International_Airport_Wing_Shuttle_08.jpg",
+      "caption": "The Wing Shuttle people mover linking the main building with the outer gates",
+      "autumn": false
+    }
+  ]
+}

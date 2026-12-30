@@ -1,0 +1,811 @@
+ ▐▛███▛█   Claude Code v2.1.300
+▝▜██████▀  Opus 5.5 · Claude Max
+ ▝▝   ▝▝   ~/Downloads/japan-travel-november-2026
+
+
+❯ read @Japan — Flights & Hotels — 7–17 November 2026.md .                      
+                                                                                
+  what places you recommend to visit based on this plan? here are some thing    
+  that first come to mind when thinking about what i want to do:                
+                                                                                
+  - akihabara - explore/buy anime/manga/light novel stuff, merch maybe.         
+  - some souvenirs for dad, mom, sister.
+  - at least 1 Fuji day - i love Fuji.                                          
+  - kyoto - tori gates, kiyomizu dera and arashiyama are must                   
+
+  Searched for 1 pattern, read 1 file (ctrl+o to expand)
+
+⏺ Web Search("Japan tax-free shopping refund system November 1 2026 tourists how
+            it works")
+  ⎿  Did 2 searches in 9s
+
+⏺ Web Search("Kiyomizu-dera autumn night special viewing 2026 dates")
+  ⎿  Did 1 search in 7s
+
+⏺ Web Search("Sagano Romantic Train reservation one month before online autumn")
+  ⎿  Did 1 search in 8s
+
+⏺ Web Search("Ghibli Museum November 2026 tickets sale date")
+  ⎿  Did 1 search in 7s
+
+⏺ I read the whole doc. Here's what I'd suggest, built around your 4 wishes and
+  the dates you've already booked.
+
+  4 things that change the plan
+
+  1. Take an earlier Shinkansen on Nov 13 to see Fuji from the train. Sunset
+     that day is around 16:35, so the planned ~18:00 train passes Fuji in the
+     dark. A train at about 13:00–14:00 with a seat E (right side, window)
+     passes Fuji roughly 50–60 minutes after leaving Tokyo. You'd also reach
+     Kyoto around 16:30, so you'd no longer need to warn the hotel about a late
+     arrival.
+  2. Kiyomizu-dera's autumn night light-up is Nov 21–30, after you leave. Go in
+     the late afternoon instead: it closes at 18:00 and sunset is ~16:50.
+  3. Tax-free shopping changed on Nov 1, 2026. Shops now charge the full price,
+     and you get the 10% back after customs at Kansai Airport checks your
+     purchases. Keep the receipts and keep tax-free items unopened and easy to
+     reach. At the airport, go to customs before you check your bag. You'll have
+     ~3h45 there, which is enough.
+  4. Weight on the way home. You fly out with 2×23kg but return with only 1×32kg
+     checked + 10kg cabin. Manga and light novels are heavy (~200g each), so
+     plan how many you buy, or price extra baggage before you start shopping.
+
+  Tokyo: 4 full days (Nov 9–12) + Nov 13 morning
+
+  Akihabara is a 5-minute walk from the hotel and its shops are open until
+  20:00–22:00, so you can shop there every evening and use the daytime for other
+  areas.
+
+  Day: Sun Nov 8, evening
+  Plan: First Akihabara walk and Don Quijote Akihabara for snacks
+  ────────────────────────────────────────
+  Day: Fuji day (clearest of Nov 9–12)
+  Plan: See below
+  ────────────────────────────────────────
+  Day: Akihabara + Ueno + Asakusa
+  Plan: Senso-ji early (~8:00) → Kappabashi Kitchen Street (knives for Dad) →
+  Ameyoko market in Ueno → walk to Akihabara for the afternoon, with Kanda
+  Myojin shrine on the way (anime-themed charms)
+  ────────────────────────────────────────
+  Day: Nakano + Shinjuku
+  Plan: Nakano Broadway: many Mandarake shops for used manga, figures and light
+  novels; most open ~12:00. Before that, on a clear morning, the Tokyo 
+  Metropolitan Government Building observatory in Shinjuku is free and can show
+   Fuji. Kinokuniya bookstore (has a foreign-books floor) and Omoide Yokocho in
+   the evening. Both areas are on the JR Chuo line from Kanda.
+  ────────────────────────────────────────
+  Day: Shibuya + Harajuku
+  Plan: Shibuya Parco 6F (Nintendo Tokyo, Pokémon Center, Jump Shop, Capcom) →
+  Meiji Shrine → Takeshita Street and @cosme (gifts for your sister) → Shibuya 
+  Sky at sunset for a Fuji silhouette if the sky is clear (book ahead, ~$16–22)
+  ────────────────────────────────────────
+  Day: Fri Nov 13, morning
+  Plan: Leave bags at the hotel → Tokyo Station Character Street (Jump, Pokémon,
+
+  Ghibli, Sanrio shops) and Tokyo Okashi Land (sweets) for souvenirs →
+  Shinkansen ~13:00–14:00
+
+  Optional: Ikebukuro (Animate's flagship store, Otome Road, Pokémon Center Mega
+  Tokyo) if you want even more anime shopping. Pokémon Center Tokyo DX in
+  Nihonbashi is very close to the hotel.
+
+  Akihabara shopping list
+
+  ┌─────────────────────┬───────────────────────────────────────────────────┐
+  │        Shop         │                     Good for                      │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Radio Kaikan        │ 10 floors of figures, cards and merch (K-Books,   │
+  │                     │ Surugaya, Kotobukiya, Volks)                      │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Mandarake Complex   │ 8 floors of used manga, doujinshi and figures     │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Animate Akihabara   │ New manga, light novels, shop-exclusive extras    │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Melonbooks /        │ Light novels, doujin, shop bonuses                │
+  │ Toranoana           │                                                   │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Surugaya, Book-Off  │ Cheap used manga and light novels, some from ~$1  │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Yodobashi Akiba     │ Toys and figures floor; Japan-only Seiko/Casio    │
+  │                     │ watches                                           │
+  ├─────────────────────┼───────────────────────────────────────────────────┤
+  │ Super Potato,       │ Retro games; capsule toys (cheap small gifts)     │
+  │ Gachapon Hall       │                                                   │
+  └─────────────────────┴───────────────────────────────────────────────────┘
+
+  Fuji day (Kawaguchiko)
+
+  Take the 6:20 or 6:50 bus from Tokyo Station, then go Chureito Pagoda first
+  while the morning is clear (~400 steps). After that: Oishi Park → the Momiji
+  Corridor along the lake (leaves should be near their peak) → Kachikachi
+  Ropeway for a high view (~$6) → Oshino Hakkai if there's time. I'd skip the
+  5th Station: the road can close for snow in mid-November, and you can't see
+  Fuji's shape from on the mountain.
+
+  If you'd like Fuji at sunrise, the clearest time of day, one night at a
+  Kawaguchiko inn with a Fuji view is worth considering. Tokyo changes are free
+  until Nov 7, but you'd have to fix the date before you know the forecast.
+
+  Kyoto (Nov 13–16)
+
+  Nov 14–15 is a weekend, so start early on both days.
+
+  ┌───────────┬─────────────────────────────────────────────────────────────┐
+  │    Day    │                            Plan                             │
+  ├───────────┼─────────────────────────────────────────────────────────────┤
+  │ Fri Nov   │ Gion → Yasaka Shrine (lit up every night) → dinner in       │
+  │ 13,       │ Pontocho                                                    │
+  │ evening   │                                                             │
+  ├───────────┼─────────────────────────────────────────────────────────────┤
+  │ Sat Nov   │ Fushimi Inari at 7:00; walk up to the Yotsutsuji viewpoint  │
+  │ 14        │ (~45 min) → lunch in Gion → Kiyomizu-dera ~15:00 to sunset  │
+  │           │ → walk down Sannenzaka/Ninenzaka → Gion                     │
+  ├───────────┼─────────────────────────────────────────────────────────────┤
+  │           │ Arashiyama: bamboo grove ~7:30 → Tenryu-ji garden (opens    │
+  │ Sun Nov   │ 8:30) → Togetsukyo bridge → optional Sagano Romantic Train  │
+  │ 15        │ (~$6, scenic autumn ride) → taxi (~20 min) to Kinkaku-ji in │
+  │           │  the afternoon                                              │
+  ├───────────┼─────────────────────────────────────────────────────────────┤
+  │           │ Pick one: Uji (on the same JR line as Fushimi; Byodoin      │
+  │ Mon Nov   │ temple, matcha, tea gifts for your parents) or Nara (deer,  │
+  │ 16        │ Todai-ji, ~45 min away). Then Nishiki Market and Kyoto      │
+  │           │ Station souvenirs → 19:00 airport bus                       │
+  └───────────┴─────────────────────────────────────────────────────────────┘
+
+  Kyoto's leaves usually peak in late November, so expect early colour in
+  mid-November. Kawaguchiko should be at its best.
+
+  Souvenirs
+
+  Who: Dad
+  Ideas: A Japanese kitchen knife ($60–200; checked bag only), Kiyomizu-style
+  pottery tea cups ($20–80), Uji tea, a Japan-only Seiko watch, Japanese whisky
+   (check Uzbekistan's alcohol limit)
+  Where: Kappabashi; Aritsugu in Nishiki Market (engraves names); Gojozaka near
+  Kiyomizu; Yodobashi
+  ────────────────────────────────────────
+  Who: Mom
+  Ideas: Yojiya Kyoto cosmetics and blotting papers ($10–40), Japanese skincare
+  (Hada Labo, Shiseido Elixir, Anessa sunscreen), a folding fan, a furoshiki
+  cloth, matcha sweets
+  Where: Yojiya (Gion/Arashiyama); Matsumoto Kiyoshi or Don Quijote; Kyoto
+  Station
+  ────────────────────────────────────────
+  Who: Sister
+  Ideas: Japanese makeup (Canmake, Kate, Majolica Majorca; $5–20 each),
+  Sanrio/Chiikawa/Ghibli goods, Kyoto hair pins, Loft stationery, capsule toys
+  Where: @cosme Harajuku, Don Quijote; Tokyo Station Character Street; Kiddy
+  Land
+  Harajuku
+  ────────────────────────────────────────
+  Who: Everyone
+  Ideas: KitKat flavours, Tokyo Banana, Royce' chocolate, yatsuhashi,
+  Malebranche
+  matcha cookies
+  Where: Buy food last: Tokyo Station (Nov 13) or Kyoto Station (Nov 16)
+
+  Book soon
+
+  - Sagano Romantic Train: seats go on sale 1 month before the ride date, so
+    tickets for Nov 15 open about Oct 15. Autumn seats sell out.
+  - Shibuya Sky sunset slot, a few weeks ahead.
+  - Ghibli Museum: November tickets went on sale Oct 10, and one guide says the
+    museum may be closed Nov 4–18. I'd skip it.
+
+  Should I add these to §8 "Places to visit" as 💡 ideas, and change the Nov 13
+  timeline to the earlier Shinkansen?
+
+  Sources: japan-guide tax-free change · Japan Travel: tax-free 2026 · Kyoto 
+  autumn illuminations 2026 · Kiyomizu night viewing · Sagano train booking ·
+  GLTJP Sagano · Ghibli Museum tickets · Ghibli sold-out guide
+
+❯ check the ones that require booking. also i heard Fuji busses - ones that     
+  take u around Fuji, not the ones that do  Tokyo-Fuji - are unreliable and     
+  better to get day tour service (guy comes takes you around Fuji and back to   
+  hotel). research these nuances too                                            
+
+⏺ Web Search("Kawaguchiko retro bus crowded unreliable long lines Chureito
+            Pagoda autumn 2025")
+  ⎿  Did 1 search in 9s
+
+⏺ Web Search("Mt Fuji private day tour from Tokyo hotel pickup driver price
+            reviews 2026")
+  ⎿  Did 2 searches in 14s
+
+⏺ Web Search("Tokyo Station to Kawaguchiko highway bus reservation how far in
+            advance sold out autumn")
+  ⎿  Did 1 search in 9s
+
+⏺ Web Search("Fuji day tour illegal unlicensed white plate driver warning
+            Kawaguchiko")
+  ⎿  Did 1 search in 8s
+
+  Called chrome-devtools 3 times (ctrl+o to expand)
+
+⏺ Checking live availability now — Fuji buses first, then the Sagano train,
+  Shibuya Sky, Ghibli, and Fuji day tours.
+
+  Called chrome-devtools 7 times (ctrl+o to expand)
+
+⏺ Fuji highway bus timetable confirmed (booking open now for Nov 9–12). Checking
+  seat availability next.
+
+  Called chrome-devtools 7 times (ctrl+o to expand)
+
+⏺ Fuji buses have plenty of seats for Nov 9–12 (but tomorrow's morning buses are
+  already sold out, so they fill close to the date). Now checking the Sagano
+  train, Shibuya Sky and Ghibli.
+
+  Called chrome-devtools (ctrl+o to expand)
+
+⏺ Web Search("Fujikyu highway bus cancellation fee Japan Bus Online Tokyo
+            Kawaguchiko ¥")
+  ⎿  Did 1 search in 7s
+
+  Called chrome-devtools 7 times (ctrl+o to expand)
+
+⏺ Sagano train sales open at midnight Japan time one month before (Nov 14 seats
+  already on sale). Checking its calendar now.
+
+  Called chrome-devtools 6 times (ctrl+o to expand)
+
+⏺ Web Search("Shibuya Sky tickets sale start how many weeks in advance sunset
+            slot 2026")
+  ⎿  Did 1 search in 8s
+
+⏺ Web Search("Kyoto Station Hachijo Kansai Airport limousine bus reservation
+            required how many days in advance")
+  ⎿  Did 1 search in 8s
+
+⏺ Web Search("smartEX Tokaido Shinkansen reservation opens how far in advance
+            2026")
+  ⎿  Did 1 search in 8s
+  Called chrome-devtools 2 times (ctrl+o to expand)
+
+⏺ Found a cheaper Shinkansen fare option (book by Oct 23). Getting its exact
+  price, then Fuji day-tour options.
+
+  Called chrome-devtools 7 times, ran 1 shell command (ctrl+o to expand)
+
+⏺ Comparing Fuji day tours now: small-group tours with hotel pickup cost
+  ~$57–79, private cars ~$300–430. Checking pickup areas and cancellation terms
+  for the top one.
+
+  Called chrome-devtools 2 times (ctrl+o to expand)
+
+⏺ Web Search("河口湖 周遊バス 混雑 積み残し 紅葉まつり 渋滞 2025")
+  ⎿  Did 1 search in 10s
+
+⏺ Web Search("reddit japantravel Kawaguchiko sightseeing bus full queue left
+            behind day trip tour vs bus")
+  ⎿  Did 1 search in 9s
+
+  Called chrome-devtools 4 times (ctrl+o to expand)
+
+⏺ Ghibli Museum is officially closed Nov 4–18, so it's out. Last check: whether
+  the Kyoto → Kansai Airport bus needs a reservation.
+
+  Called chrome-devtools 4 times (ctrl+o to expand)
+
+⏺ Web Search("京都駅八条口 関西空港 リムジンバス 予約 発車オーライネット
+            何日前から")
+  ⎿  Did 2 searches in 10s
+
+⏺ I checked the booking sites directly where I could. Two findings change the
+  plan: the Ghibli Museum is closed for your whole Tokyo stay, and your Fuji day
+  works best as a small-group minivan tour with hotel pickup. A private car
+  isn't worth it for one person.
+
+  Japan time is 4 hours ahead of Tashkent, so "midnight Japan time" means 20:00
+  the evening before in Tashkent.
+
+  What needs booking
+
+  Item: Fuji day tour (small group, hotel pickup)
+  Status (checked Oct 14): Daily departures; free cancellation up to 24h before
+  When to book: Now; switch days if the forecast changes
+  Cost: ~$57–79
+  ────────────────────────────────────────
+  Item: Fuji highway bus (if you go on your own)
+  Status (checked Oct 14): Seats left on all of Nov 9–12 (Nov 10 6:20 bus: 3
+  left)
+  When to book: Now. Tomorrow's 6:50–7:40 buses are already sold out, so they
+  fill up close to the date. Cancelling costs a fee (one site says ¥660 ≈ $4;
+  not confirmed for this site)
+  Cost: ¥2,300 ≈ $15 each way
+  ────────────────────────────────────────
+  Item: Sagano Romantic Train (Arashiyama)
+  Status (checked Oct 14): Nov 14 ✅ and Nov 15 ✅ on sale now; Nov 16 opens Oct
+   
+  15 at 20:00 Tashkent time
+  When to book: Now if you want it. Free cancellation until the day before
+  Cost: ¥880 ≈ $6
+  ────────────────────────────────────────
+  Item: Shinkansen Nov 13
+  Status (checked Oct 14): Open now
+  When to book: Optional: the EX Hayatoku 21 fare on smartEX is ¥12,430 (≈$79) 
+  vs
+   ~¥14,000 (≈$90) if bought by Oct 23 (Japan time). It can't be changed
+  afterwards, only refunded for a ¥320 fee
+  Cost: ≈ $79
+  ────────────────────────────────────────
+  Item: Kyoto → Kansai Airport bus Nov 16
+  Status (checked Oct 14): Reservation required (confirmed on the bus company's
+  site). 19:00 → Terminal 1 at 20:28
+  When to book: Book about a month ahead online (Hassha Orai Net) or by phone
+  075-682-4400. Backup without booking: the JR Haruka train
+  Cost: ¥2,800 ≈ $18 (fare now confirmed)
+  ────────────────────────────────────────
+  Item: Shibuya Sky (sunset)
+  Status (checked Oct 14): Tickets go on sale 2 weeks ahead, so Oct 26–29 for
+  Nov
+  9–12
+  When to book: Use Klook: the official site often rejects foreign cards
+  Cost: ~$16–22
+  ────────────────────────────────────────
+  Item: ❌ Ghibli Museum
+  Status (checked Oct 14): Closed Nov 4–18 (official calendar)
+  When to book: Skip
+  Cost: —
+  ────────────────────────────────────────
+  Item: Not needed
+  Status (checked Oct 14): Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Tenryu-ji,
+  the Tokyo Metropolitan Government observatory, Akihabara shops
+  When to book: Just go
+  Cost: —
+
+  Fuji: local buses vs a day tour
+
+  What you heard is partly true.
+  - The Tokyo ⇄ Kawaguchiko highway bus is fine: your seat is reserved, and the
+    only risk is traffic.
+  - The local loop buses around the lakes are the weak point:
+    - Queues at Kawaguchiko station build up 9:00–13:00, worst around 10–11.
+    - In the afternoon the buses back to the station are packed.
+    - The Chureito loop bus reportedly runs only every ~90 minutes.
+  - The Fuji Kawaguchiko autumn leaves festival is reportedly on Nov 7–29, so
+    roads along the north shore near Oishi Park get jammed.
+  - Doing Chureito, Oishi Park and Oshino Hakkai in one day on your own is
+    possible, but it's stressful.
+
+  Cost
+  DIY: bus + local buses: ~$45–55
+  Small-group minivan tour: ~$57–79 (your friend paid $65)
+  Private car + driver: $300–430 per car, the same price for 1 person
+  ────────────────────────────────────────
+  Pickup
+  DIY: bus + local buses: Bus at 6:20 from Tokyo Station (or 7:20 from Akihabara
+   
+  station, ¥2,200)
+  Small-group minivan tour: Hotel pickup 7:00–8:30, back to your hotel
+  Private car + driver: Hotel pickup, any time
+  ────────────────────────────────────────
+  Spots in one day
+  DIY: bus + local buses: 2–3
+  Small-group minivan tour: 5–6: Lake Yamanaka, Chureito Pagoda (1h), Oshino
+  Hakkai (1h), Lake Kawaguchi/Oishi Park, photo spots
+  Private car + driver: You choose
+  ────────────────────────────────────────
+  Arrival at Fuji
+  DIY: bus + local buses: ~8:30, the clearest part of the day
+  Small-group minivan tour: ~10:00
+  Private car + driver: You choose (ask for a 6:00 start)
+  ────────────────────────────────────────
+  Risk
+  DIY: bus + local buses: Bus queues
+  Small-group minivan tour: Fixed schedule; no refund for clouds; up to 9
+  people;
+  the driver is also the guide
+  Private car + driver: Most expensive
+
+  My recommendation: book the GetYourGuide "Mt. Fuji Lake Kawaguchi Small Group 
+  Tour with Pickup" (Zebra Travel, 4.6★, 819 reviews, recent reviews from Oct
+  2026). Choose the hotel-pickup option; it may cost a little more than the $68
+  starting price. It has free cancellation up to 24h before and you can pay
+  later. Book it for Nov 10 now, check the forecast 2–3 days before, and move it
+  to Nov 9, 11 or 12 if another day looks clearer.
+
+  Avoid unlicensed drivers. Licensed tour vehicles and taxis have green number 
+  plates; a normal white plate on a paid ride means it's illegal. In June 2025
+  an illegal shuttle driver crashed head-on into a tour bus on the road up to
+  Fuji's 5th Station, injuring tourists. So book through a platform rather than
+  with someone who messages you, and don't get into a white-plate car.
+
+  Should I add these deadlines to §2, the tour comparison to §6, and the
+  corrected Kyoto bus fare (¥2,800) to the main doc?
+
+  Sources: Japan Bus Online (live seats) · Sagano booking site · Ghibli Museum 
+  calendar · smartEX Hayatoku 21 · KATE Kyoto bus · GetYourGuide tour ·
+  Fuji,CanGo on Kawaguchiko crowds · kawaguchiko.net leaves festival · Kosokubus
+  cancellation fees · Kuruma News on the illegal-taxi crash · Japan Guide: 
+  Chureito · Shibuya Sky booking guide
+
+❯ check this https://ru.trip.com/things-to-do/detail/60225529?language=RU&local 
+  e=ru_ru&districtId=60547&districtType=1&ext-list=city_category_card_detail&ex 
+  t-parentid=96212212&ext-seoslug=yamanakako-day-tour - my friend used it in    
+  may                                                                           
+
+  Called chrome-devtools 6 times (ctrl+o to expand)
+
+⏺ Reading your friend's Trip.com tour now. It has 5 packages; I'm checking which
+  ones work for one person and the November prices.
+
+  Called chrome-devtools 7 times (ctrl+o to expand)
+
+⏺ Your friend's tour is a good pick: 4.9★ from 3,591 reviews and ~42,800 
+  bookings, with recent reviews (Sep–Oct 2026) still positive. But the 
+  hotel-pickup option requires at least 2 people, so on your own you'd take
+  Package H, a 9-person minivan from Tokyo Station, for $57.91.
+
+  The 5 packages, for 1 person (Nov 9–12 prices)
+
+  ┌─────────┬─────────────────────────────┬────────────────┬────────────────┐
+  │ Package │         What it is          │ Price for you  │  Fits a solo   │
+  │         │                             │                │   traveller?   │
+  ├─────────┼─────────────────────────────┼────────────────┼────────────────┤
+  │         │ Big tour bus (up to 42      │                │ ✅ cheapest,   │
+  │ G       │ people), meet at Tokyo      │ $40.75         │ but a crowded  │
+  │         │ Station 8:00                │                │ bus            │
+  ├─────────┼─────────────────────────────┼────────────────┼────────────────┤
+  │         │ Minivan, max 9 people,      │                │ ✅ best option │
+  │ H       │ English-speaking driver,    │ $57.91         │  for you       │
+  │         │ meet at Tokyo Station 8:00  │                │                │
+  ├─────────┼─────────────────────────────┼────────────────┼────────────────┤
+  │         │ Same minivan + hotel pickup │ $64.62 per     │                │
+  │ I       │  7:20–8:00 (Akihabara is in │ person,        │ ❌ you'd pay   │
+  │         │  the pickup area)           │ minimum 2 →    │ for 2          │
+  │         │                             │ $129           │                │
+  ├─────────┼─────────────────────────────┼────────────────┼────────────────┤
+  │         │                             │ Must book      │                │
+  │ J       │ Private 7-seat car, 10      │ exactly 6      │ ❌             │
+  │         │ hours                       │ people → ~$363 │                │
+  │         │                             │  per car       │                │
+  ├─────────┼─────────────────────────────┼────────────────┼────────────────┤
+  │         │                             │ Must book      │                │
+  │ K       │ Private 10-seat car         │ exactly 9      │ ❌             │
+  │         │                             │ people → ~$447 │                │
+  │         │                             │  per car       │                │
+  └─────────┴─────────────────────────────┴────────────────┴────────────────┘
+
+  Package H on its own costs you little extra effort: Tokyo Station is one JR
+  stop from Akihabara (~15 min door to door). Be at the Marunouchi North Exit by
+  7:50; late arrivals aren't waited for. You'd be back at ~18:10, depending on
+  traffic.
+
+  Route (same idea as the GetYourGuide one, minus Lake Yamanaka):
+  - Arakurayama Sengen Park / Chureito Pagoda (1h, lots of steps)
+  - Hikawa Clock Shop street (20 min)
+  - Oshino Hakkai (1h10, lunch at your own cost)
+  - Oishi Park (50 min). In November it's swapped for the Momiji Corridor if the
+    leaves are at their peak.
+  - The Lawson shop with the Fuji view (20 min)
+  - About 2.5h each way in the van.
+
+  The catch: cancellation rules
+
+  - Free cancellation only until 00:00 Japan time, 2 days before the tour, i.e.
+    20:00 Tashkent time the evening before that.
+    - A Nov 9 or 10 tour must be cancelled by the evening of Nov 6 or 7, before
+      or while you're flying, so too early to judge the weather.
+    - A Nov 11 or 12 tour can be cancelled after you land, by Nov 9 or 10 Japan
+      time, with a 2–3 day forecast in hand.
+  - No refund if clouds hide Fuji. They let you move the date if you contact 
+    support 3 days ahead.
+  - The listing doesn't name the operator or mention a licence. With 42k
+    bookings it's clearly established, but check for green number plates on the
+    day.
+
+  GetYourGuide alternative (Zebra Travel, $68+, free cancellation up to 24h
+  before, hotel pickup): more flexible, but I didn't confirm whether the
+  hotel-pickup option accepts 1 person. You'd see that at checkout.
+
+  My suggestion
+
+  Book Trip.com Package H for Nov 11 now. On Nov 9 (Japan time), check the
+  forecast:
+  - Nov 11 looks clear: keep it.
+  - Nov 12 looks better: cancel for free before 00:00 on Nov 9 and rebook
+    Nov 12. Nov 12 still shows availability.
+
+  Want me to add this to the Fuji section (§6) of the doc?
+
+❯ not yet. check https://www.trip.com/things-to-do/detail/94210690?language=EN& 
+  locale=en_xx&districtId=56645&districtType=1&ext-list=city_category_card_deta 
+  il&ext-parentid=60225529&ext-seoslug=fujiyoshida-day-tour - starts earlier    
+
+  Called chrome-devtools 4 times (ctrl+o to expand)
+
+⏺ This tour doesn't actually start earlier. It has the same 08:00 meeting at
+  Tokyo Station's Marunouchi North Exit and the same 07:20 hotel pickup that
+  needs 2+ people. It looks like the same operator; it's even linked from your
+  friend's listing. The real differences are the first stop and the route.
+
+  Your friend's tour vs this one (1 person, Nov 9–12)
+
+  ┌───────────────┬────────────────────────┬───────────────────────────────┐
+  │               │     Friend's tour      │ This tour (#94210690, Package │
+  │               │ (#60225529, Package H) │            H or J)            │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │               │                        │ $62.38, including a swan boat │
+  │ Price         │ $57.91                 │  ride or bike rental on Lake  │
+  │               │                        │ Yamanaka                      │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │ Rating        │ 4.9★ (3,591 reviews,   │ 4.9★ (441 reviews, 6.6k       │
+  │               │ 42.8k booked)          │ booked)                       │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │ Start         │ 08:00 Tokyo Station →  │ Same                          │
+  │               │ back ~18:10            │                               │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │ Hotel pickup  │ $64.62 per person,     │ $69.85 per person, minimum 2  │
+  │ (07:20)       │ minimum 2              │                               │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │               │                        │ Oishi Park at ~10:00, the     │
+  │ First stop    │ Chureito Pagoda at     │ lakeside Fuji view (or the    │
+  │               │ ~10:30                 │ Momiji Corridor if the leaves │
+  │               │                        │  are at their peak)           │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │ Chureito      │ ✅ 1 hour              │ ❌ not included               │
+  │ Pagoda        │                        │                               │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │ Lake Yamanaka │ ❌                     │ ✅ 1h25 with the boat or      │
+  │               │                        │ bikes                         │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │               │ Hikawa Clock Shop      │                               │
+  │ Other stops   │ street, Oshino Hakkai, │ Same three                    │
+  │               │  Lawson                │                               │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │               │ Free until 2 days      │                               │
+  │ Cancellation  │ before (00:00 Japan    │ Same                          │
+  │               │ time); no refund for   │                               │
+  │               │ clouds                 │                               │
+  ├───────────────┼────────────────────────┼───────────────────────────────┤
+  │ Nov 9–12      │ ✅ every day           │ ✅ every day                  │
+  │ availability  │                        │                               │
+  └───────────────┴────────────────────────┴───────────────────────────────┘
+
+  Which one?
+
+  - Pick your friend's tour if you want the classic pagoda + Fuji photo
+    (Chureito). It's also the cheaper one, with far more reviews.
+  - Pick this one if you'd rather reach a Fuji view ~30 minutes sooner and spend
+    relaxed time on Lake Yamanaka, which has a wide, open view of Fuji. You'd
+    skip the pagoda and its ~400 steps.
+
+  Fuji tends to cloud over from late morning, so arriving 30 minutes earlier
+  helps a little. It doesn't make a big difference, though: both tours reach
+  their first viewpoint around 10:00–10:30.
+
+  If you really want to be at Fuji early, the only way is the 6:20 highway bus 
+  from Tokyo Station → Kawaguchiko at 8:27 (seats are available for Nov 9–12).
+  After that you'd get around on your own using the local Fujikyu train (to the
+  pagoda) and the loop buses. It's cheaper (~$45–55), but it's the hassle you
+  heard about.
+
+  I'd still go with your friend's tour for Nov 11, since Chureito is the iconic
+  Fuji shot.
+
+❯ any way i can squeeeze in pagoda?                                             
+
+⏺ Web Search("Kawaguchiko to Shimoyoshida Fujikyu train minutes fare trains per
+            hour Chureito Pagoda walk Honcho street Hikawa clock shop distance")
+  ⎿  Did 2 searches in 13s
+
+⏺ Yes. The simplest way is to pick your friend's tour, and there's also a
+  do-it-yourself route that gets you there earlier.
+
+  1. Book your friend's tour (#60225529, $57.91). This is the easiest option.
+  It already includes Chureito Pagoda (1 hour), plus Hikawa Clock Shop street,
+  Oshino Hakkai, Oishi Park and Lawson. Compared with the new tour, you only
+  lose Lake Yamanaka and the swan boat.
+
+  2. Ask on the new tour (#94210690)? I wouldn't count on it.
+  Its Hikawa Clock Shop stop (20 minutes) is in the same Fujiyoshida
+  neighbourhood as the pagoda. But you'd need to walk to the pagoda and climb
+  398 steps, which doesn't fit into 20 minutes. It's a shared group of 9, so the
+  driver won't wait for you. You could ask through Trip.com's chat before
+  booking, but expect a no.
+
+  3. Do it yourself, starting earlier. This gets you to the pagoda first, in the
+  best light.
+
+  ┌───────────────┬─────────────────────────────────────────────────────────┐
+  │     Time      │                          Step                           │
+  ├───────────────┼─────────────────────────────────────────────────────────┤
+  │ 06:20 → 08:27 │ Highway bus, Tokyo Station → Kawaguchiko (seats         │
+  │               │ available for Nov 9–12, ~$15)                           │
+  ├───────────────┼─────────────────────────────────────────────────────────┤
+  │ ~08:45 →      │ Fujikyu local train to Shimoyoshida, ~14 minutes        │
+  │ ~09:00        │                                                         │
+  ├───────────────┼─────────────────────────────────────────────────────────┤
+  │ ~09:15–10:15  │ Chureito Pagoda, before the tour groups arrive around   │
+  │               │ 10:30                                                   │
+  ├───────────────┼─────────────────────────────────────────────────────────┤
+  │               │ Walk down to Honcho Street and the Hikawa Clock Shop    │
+  │ ~10:30        │ view; they're in the same area, walkable from the       │
+  │               │ station                                                 │
+  ├───────────────┼─────────────────────────────────────────────────────────┤
+  │ ~11:30        │ Train back → loop bus to Oishi Park / the Momiji        │
+  │               │ Corridor → the Lawson with the Fuji view                │
+  ├───────────────┼─────────────────────────────────────────────────────────┤
+  │ 15:00–17:00   │ Highway bus back to Tokyo (book a seat)                 │
+  └───────────────┴─────────────────────────────────────────────────────────┘
+
+  This costs about $45 in total. It covers most of the tour stops and beats the
+  tour to Fuji by 1–1.5 hours. You'd skip Oshino Hakkai and Yamanaka. The local
+  train and buses aren't a problem this early; the crowding starts around 10–11.
+
+  My pick: if you'd rather not deal with any logistics, take option 1. If seeing
+  Fuji early matters more to you, take option 3, which also has the best chance
+  of clear skies at the pagoda.
+
+  Local train times are from the March 2026 timetable; check them on Google Maps
+  the day before.
+
+  Sources: Ekitan: Fujisan Express timetable · Fujiyoshida transport ·
+  Kawaguchiko.net: Chureito Pagoda
+
+❯ if i go myself i'll lose transpotation to visit places. check trip.com for    
+  other tours. try 100 or smth options, date is Nov 11. maybe there's ideal     
+  option or flexible option                                                     
+
+  Called chrome-devtools 6 times, ran 1 shell command (ctrl+o to expand)
+
+⏺ Pulling Trip.com's full Fuji tour list for Nov 11 through its search API, so I
+  can screen ~100 tours for the pagoda, solo booking, pickup and cancellation
+  terms.
+
+  Called chrome-devtools 6 times, ran 1 shell command (ctrl+o to expand)
+
+⏺ Found ~115 Fuji day tours on Trip.com. Now working out how to pull each tour's
+  details (route, start time, minimum group size, cancellation rules) in bulk.
+
+  Called chrome-devtools 5 times, ran 3 shell commands (ctrl+o to expand)
+
+⏺ I can now read each tour's route, start time, minimum group size and Nov 11
+  seats directly. Running that across all ~115 Fuji tours next.
+
+  Called chrome-devtools 4 times, ran 1 shell command (ctrl+o to expand)
+
+⏺ Found 54 of 95 Fuji tours on Trip.com include Chureito Pagoda, with several
+  offering solo-bookable hotel pickup for Nov 11. Now opening the top 5 to check
+  pickup times, areas, and routes.
+  Called chrome-devtools (ctrl+o to expand)
+
+⏺ Shortlisted 6 tours with solo-bookable hotel pickup ($49–71). Checking each
+  one's pickup time, area and stop order.
+
+  Called chrome-devtools 11 times (ctrl+o to expand)
+
+⏺ Found a strong match: hotel pickup at 07:00, Chureito Pagoda as the first
+  stop, $49, with free cancellation until the day before. I'll check its reviews
+  and operator before recommending it.
+
+  Called chrome-devtools 3 times (ctrl+o to expand)
+
+⏺ I checked 95 Fuji day tours on Trip.com for Nov 11. 54 of them include
+  Chureito Pagoda, and only a handful also offer hotel pickup that a solo
+  traveller can book. One of those fits everything you want.
+
+  Best match: Trip.com #92268065, Package B, $49.10
+
+  ┌──────────────┬───────────────────────────────────────────────────────────┐
+  │              │                                                           │
+  ├──────────────┼───────────────────────────────────────────────────────────┤
+  │              │ 07:00 at your hotel. The pickup area covers Chiyoda ward, │
+  │ Pickup       │  where your hotel is. Drop-off back at the hotel around   │
+  │              │ 18:00–18:50                                               │
+  ├──────────────┼───────────────────────────────────────────────────────────┤
+  │ Group        │ Up to 9 people, with an English-speaking driver who is    │
+  │              │ also the guide. You can book as 1 person                  │
+  ├──────────────┼───────────────────────────────────────────────────────────┤
+  │              │ 1. Chureito Pagoda first (~9:30, 1 hour) → Hikawa Clock   │
+  │ Route        │ Shop street → Oshino Hakkai (lunch) → Lawson with the     │
+  │              │ Fuji view → Momiji Corridor (it replaces Oishi Park Oct   │
+  │              │ 26–Nov 23, so autumn leaves on your date)                 │
+  ├──────────────┼───────────────────────────────────────────────────────────┤
+  │              │ Free until 01:00 Tokyo time on Nov 10, so you can check   │
+  │ Cancellation │ the forecast on the evening of Nov 9, in Tokyo. You can   │
+  │              │ book up to 16:00 the day before                           │
+  ├──────────────┼───────────────────────────────────────────────────────────┤
+  │ Nov 11       │ Seats available                                           │
+  ├──────────────┼───────────────────────────────────────────────────────────┤
+  │              │ TOEKI Group Japan. 4.9★ (63 reviews, 527 booked). Reviews │
+  │ Operator     │  from Mar–Aug 2026 mention a punctual meeting point and   │
+  │              │ good guides                                               │
+  └──────────────┴───────────────────────────────────────────────────────────┘
+
+  The same company sells the same route as #67085184, Package F, for $71.13,
+  with 4.8★ from 1,012 reviews. That listing has the bigger review record behind
+  it, but it's the same tour for $22 more, so book the $49 one.
+
+  The other tours with solo hotel pickup
+
+  ┌───────────────────────┬──────────┬──────────────────────────────────────┐
+  │         Tour          │  Price   │               Problem                │
+  ├───────────────────────┼──────────┼──────────────────────────────────────┤
+  │ #92795279 H (4.8★,    │          │ The pagoda is the last stop          │
+  │ 733 reviews)          │ $62.68   │ (afternoon, more likely cloudy);     │
+  │                       │          │ stricter cancellation                │
+  ├───────────────────────┼──────────┼──────────────────────────────────────┤
+  │ #52139443 C (4.8★,    │ $59.40   │ Pagoda last; free cancellation only  │
+  │ 592 reviews)          │          │ until 3 days before                  │
+  ├───────────────────────┼──────────┼──────────────────────────────────────┤
+  │ #82439618 /           │ $62.95   │ Free cancellation only until 3 days  │
+  │ #105063564 D          │          │ before                               │
+  ├───────────────────────┼──────────┼──────────────────────────────────────┤
+  │ Your friend's tour    │          │                                      │
+  │ (#60225529) /         │ $64–70   │ Hotel pickup needs 2+ people         │
+  │ #94210690             │          │                                      │
+  ├───────────────────────┼──────────┼──────────────────────────────────────┤
+  │ Private cars          │ $350–535 │ Too expensive for one person         │
+  └───────────────────────┴──────────┴──────────────────────────────────────┘
+
+  What to do: book #92268065 Package B for Nov 11 now. On the evening of Nov 9,
+  check the Fuji forecast. If Nov 11 looks bad, cancel for free and rebook Nov
+  12 (same tour, same terms). The pagoda is free to enter; budget ~$10–15 for
+  lunch.
+
+  Should I add this as the Fuji plan in the doc (§6 and the §2 deadlines)?
+
+❯ i need time and flexibility. which ?                                          
+
+  Called chrome-devtools 4 times (ctrl+o to expand)
+
+⏺ It depends what you mean by flexibility. No group tour lets you set your own
+  pace, so the choice comes down to price.
+
+  ┌──────────────┬────────────────────────────────┬────────────────────────┐
+  │              │   Private car with driver:     │   Small-group tour:    │
+  │              │      #49699515, Package H      │  #92268065, Package B  │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │ Price        │ $347.72 for the whole car      │ $49.10                 │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │ Time at each │ As long as you want; it's a    │ Fixed: ~1h at the      │
+  │  stop        │ 10-hour charter, then          │ pagoda, 20–80 min      │
+  │              │ ¥5,000/hour (≈$32) extra       │ elsewhere              │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │ Start time   │ You choose, any time           │ 07:00 hotel pickup     │
+  │              │ 07:00–11:00, hotel pickup      │                        │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │              │ You plan it: pagoda first,     │ Fixed route (pagoda    │
+  │ Route        │ skip stops, add Lake Yamanaka  │ first)                 │
+  │              │ or the Kachikachi ropeway      │                        │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │ Weather      │ Free cancellation until 3 days │ Free cancellation      │
+  │ flexibility  │  before (Nov 8 for a Nov 11    │ until 01:00 on Nov 10, │
+  │              │ trip)                          │  so 1 day before       │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │              │                                │ 4.9★ (63); same        │
+  │ Reviews      │ 4.8★ (278), 3.6k booked        │ operator as a          │
+  │              │                                │ 1,012-review listing   │
+  ├──────────────┼────────────────────────────────┼────────────────────────┤
+  │              │ Driver, fuel, tolls, parking.  │                        │
+  │ Included     │ You arrange the route with     │ Driver-guide and       │
+  │              │ their support chat before      │ transport              │
+  │              │ paying                         │                        │
+  └──────────────┴────────────────────────────────┴────────────────────────┘
+
+  My pick:
+  - If you can spend ~$350 → the private car. It's the only option that gives
+    you both time and control. Leave at 07:00, be at Chureito Pagoda by ~9:30
+    while it's clearest, stay as long as you like, and add stops on the day. The
+    catch is that the date is locked 3 days ahead, so the weather is a bit more
+    of a gamble.
+  - If you'd rather keep it at $49 → the group tour. It's the most flexible on
+    cancellation: you decide on the evening of Nov 9. You do have to follow its
+    schedule.
+
+  Which matters more to you: time at each stop, or being able to cancel late if
+  the weather looks bad?
+
+⏺ Remote Control not started here · another Claude Code on this machine 
+  (started 21h ago) already has Remote Control for this conversation, so
+  this terminal can't see your sessions on other machines and they 
+  can't reach it · run /remote-control to move it to this terminal
+
+❯ /remote-control 
+
+⏺ Remote Control not started here · another Claude Code on this machine 
+  (started 21h ago) already has Remote Control for this conversation, so
+  this terminal can't see your sessions on other machines and they 
+  can't reach it · run /remote-control to move it to this terminal

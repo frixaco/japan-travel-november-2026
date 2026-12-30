@@ -1,0 +1,1748 @@
+{
+ "hnd": {
+  "tagline": "Haneda Terminal 3: landing, immigration, bags, cash, then into Tokyo",
+  "about": [
+   "Haneda Terminal 3 is the international terminal of Tokyo's city airport, about 30 minutes by train from the centre. After you land you go through immigration (photo and fingerprints), collect your bags, pass customs, and come out on the 2nd-floor Arrival Lobby. Everything you need next (ATMs, money exchange, SIM counters, the Suica machines and both train lines) is on that same floor.",
+   "Since spring 2025 Haneda has 'joint kiosks' where foreign visitors scan their passport and the Visit Japan Web QR code once to start both immigration and customs. You still see an officer, and the queue itself is the same for everyone, so the QR code saves paperwork rather than guaranteeing a short line. Paper arrival and customs cards are still accepted if your phone fails.",
+   "Signs are in English, staff stand every few metres pointing the way, and the whole flow is calm and orderly. Expect 45–90 minutes from the gate to the Arrival Lobby on a Sunday afternoon when several long-haul flights land together."
+  ],
+  "november": "Sun 8 Nov, landing 14:05: mid-afternoon is a busy arrival wave at T3, so budget about an hour for immigration plus two checked bags. It gets dark around 16:40, so you will reach Akihabara at dusk; it's usually around 15–18°C by day, cooler in the evening.",
+  "highlights": [
+   "Visit Japan Web QR codes ready offline (screenshot both immigration and customs codes)",
+   "Seven Bank ATM in the 2F Arrival Lobby (05:00–24:00) for your first yen",
+   "Tokyo Monorail gates, 2F Arrival Lobby: tap in with the iPhone Suica (Wallet)",
+   "Tokyo Monorail 'Haneda Express' or 'Rapid' to Hamamatsucho: about 13 minutes",
+   "Edo-style shopping street 'Edo Koji' on 4F if you have time to kill (you won't need to)"
+  ],
+  "facts": {
+   "hours": "Arrival Lobby, exchange counters and Japan Post ATM 24 h; Seven Bank ATM (2F) 05:00–24:00",
+   "cost": "Monorail to Hamamatsucho $3.30 (¥519 by IC card, ¥520 ticket) + JR to Akihabara ≈ $4.50 (≈¥700) total; taxi to the hotel ≈ $50–65",
+   "time": "About 1 h from gate to Arrival Lobby; about 50 min more to the hotel door",
+   "best_time": "Fixed by your flight (14:05). Walk briskly to immigration — the first passengers off get the shortest queue",
+   "booking": "Visit Japan Web: register and fill in immigration + customs at least 6 h before landing (do it in Tashkent before 22:50 departure). Nothing else to book",
+   "getting_there": "Plane → immigration → baggage claim → customs → 2F Arrival Lobby. Monorail and Keikyu ticket gates are both on 2F",
+   "payment": "iPhone Suica (Wallet) or a paper ticket on both trains. Top up the iPhone Suica in Wallet by card",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Visit Japan Web: first address = Super Hotel Premier Akihabara, Kanda-Sudacho 2-25-8, Chiyoda-ku, Tokyo 101-0041, tel +81-3-6671-9000. Screenshot the QR codes — airport Wi-Fi can be slow at the kiosks.",
+   "Cash first: withdraw ¥30,000–40,000 ($190–255) at the Seven Bank ATM (2F, on the left after customs) or the Japan Post ATM (2F, 24 h); both take foreign Visa/Mastercard. If the screen offers to charge you in your home currency, choose yen.",
+   "Suica: ✅ already in your iPhone Wallet (added Nov 1, ¥3,000 loaded; Apple Pay top-ups by card work). Just tap the phone at the monorail gate. All your planned train, subway and bus rides add up to ≈ ¥7,750 (≈ ¥9,050 with Enoshima), so top up about ¥5,000–6,500 more in Wallet during the trip. Keep the phone charged. (Old plan, not needed now: a physical Welcome Suica from the machines by the monorail gates.)",
+   "Data: install an eSIM before departure and switch it on when you land; it's normally cheaper than the SIM/pocket Wi-Fi counters in the Arrival Lobby, which are there as a backup.",
+   "Monorail (the plan): take any train to Monorail Hamamatsucho (last stop), tap through the connecting gate to JR, then a Keihin-Tohoku or Yamanote train northbound (for Tokyo/Ueno) to Akihabara, about 10 min. Use lifts with two 23 kg bags; Sunday afternoon trains are not packed.",
+   "Keikyu alternative (no JR): Keikyu trains that run through onto the Toei Asakusa line (destinations like Oshiage, Aoto, Narita Airport) go to Higashi-Nihombashi in about 35–40 min; walk underground to Bakuro-yokoyama, Toei Shinjuku line 1 stop to Iwamotocho, which is 2 min from the hotel."
+  ],
+  "eat": [
+   {
+    "name": "Konbini in the Arrival Lobby / station area",
+    "what": "Onigiri, a bottle of tea, a sandwich to tide you over",
+    "price": "$1–4 (¥150–600)",
+    "where": "2F Arrival Lobby",
+    "note": "Eat a proper dinner in Akihabara instead — no need to queue at airport restaurants"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Visit Japan Web",
+    "url": "https://services.digital.go.jp/en/visit-japan-web/"
+   },
+   {
+    "label": "Haneda: trains & monorail",
+    "url": "https://tokyo-haneda.com/en/access/train/index.html"
+   },
+   {
+    "label": "Haneda: ATMs",
+    "url": "https://www.tokyo-haneda.com/en/service/facilities/bank.html"
+   },
+   {
+    "label": "Welcome Suica Mobile (App Store)",
+    "url": "https://apps.apple.com/us/app/-/id6738336566"
+   }
+  ],
+  "sources": [
+   "https://tokyo-haneda.com/en/access/train/index.html",
+   "https://www.tokyo-haneda.com/en/service/facilities/bank.html",
+   "https://www.tokyo-haneda.com/en/service/facilities/exchange.html",
+   "https://japlanease.com/where-buy-suica-haneda-t3/",
+   "https://www.jreast.co.jp/e/press/pdf/0218wsm_en.pdf",
+   "https://apps.apple.com/us/app/-/id6738336566",
+   "https://ekitan.com/transit/fare/sf-9625/st-2590",
+   "https://www.kwiksure.com/blog/visit-japan-joint-kiosk/",
+   "https://www.thestandard.com.hk/news/article/231386/Japan-speeds-up-immigration-and-customs-checks-with-one-stop-gates"
+  ]
+ },
+ "hotel_tokyo": {
+  "tagline": "Your Tokyo base for 5 nights: hot-spring bath, free evening drinks, 2 min from Iwamotocho",
+  "about": [
+   "Super Hotel Premier Akihabara is a compact, modern business hotel in Kanda-Sudacho, just south of Akihabara across the Kanda River. Rooms are small (about 12 m², 150 cm double bed) but quiet and clean, and the extras are the point: a natural hot-spring bath, free welcome drinks every evening (soft drinks, tea, coffee and alcohol), and a choice of pillows at check-in.",
+   "The location is a transport hub in disguise. Iwamotocho (Toei Shinjuku line) is 2 min away and runs direct to Shinjuku; Akihabara (JR Yamanote, Keihin-Tohoku, Chuo-Sobu, Hibiya line) is about 5 min; Kanda (Ginza line to Asakusa and Shibuya) about 6 min. Tokyo Station is 2 JR stops away.",
+   "The streets right around the hotel are old Kanda: office blocks mixed with a few surviving pre-war restaurants (soba, chicken sukiyaki, sweets) a 5-minute walk away, while Akihabara's neon starts 5 minutes north. Konbini are on almost every block, so breakfast and late snacks are never a problem."
+  ],
+  "november": "You're here Sun 8 – Fri 13 Nov. Evenings are cool (around 10°C), which makes the hot-spring bath the best part of the day. On Wed 11 Nov you leave at 07:15 for the Fuji tour's 07:50 meeting at Tokyo Station (Marunouchi North Exit), just after the front desk opens at 07:00, so buy breakfast at a konbini the night before.",
+  "highlights": [
+   "Natural hot-spring bath (men/women separate), 15:00–09:30",
+   "Free welcome drinks 17:00–22:00: soft drinks, tea and coffee (alcohol too)",
+   "Choose your pillow at check-in",
+   "Iwamotocho station 2 min away: Toei Shinjuku line direct to Shinjuku",
+   "Old Kanda restaurants (Kanda Yabu Soba and neighbours) about 5 min walk"
+  ],
+  "facts": {
+   "hours": "Check-in 15:00–24:00 (after 24:00 the booking is auto-cancelled and charged 100% — call +81-3-6671-9000 if delayed). Check-out by 10:00. Front desk 07:00–24:00",
+   "cost": "$675 (¥106,600) for 5 nights, paid at check-in, plus Tokyo accommodation tax about $1.25 (¥200) per night. Breakfast buffet optional, about $8.25 (¥1,300)",
+   "time": "5 nights (Nov 8–13)",
+   "best_time": "Bath after a long day (it's quiet late evening); a free soft drink or tea from the welcome corner right after check-in on day 1",
+   "booking": "Booked — reservation no. •••• (official site). Free change/cancel until Nov 7, 23:59",
+   "getting_there": "Iwamotocho (Toei Shinjuku line) ~2 min; JR Akihabara / Hibiya line ~5 min; JR Kanda / Ginza line ~6 min. Address for taxis: 東京都千代田区神田須田町2-25-8 スーパーホテルPremier秋葉原",
+   "payment": "Pay the room at check-in (card OK)",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "At check-in on Nov 8, ask what time Yamato picks up luggage, so you know how late you can hand over the suitcase on the evening of Wed Nov 11, after the Fuji tour (Thu Nov 12 morning at the latest; delivery to Kyoto Nov 13).",
+   "Tattoos: guests with tattoos can't use the hot-spring bath. Bath etiquette: wash and rinse fully at the shower stools first, no swimsuit, small towel stays out of the water.",
+   "No daily room cleaning: fresh towels and water are left at the door; full cleaning every 4 days. Want it cleaned? Put the 'cleaning' magnet on the door by 10:00.",
+   "Luggage: you can drop bags before 15:00 and leave them all day on check-out day (Nov 13).",
+   "Hotels in Japan must copy your passport at check-in and may ask for your home address — have both ready.",
+   "Going to Shinjuku (Nov 10)? Iwamotocho → Shinjuku on the Toei Shinjuku line is direct and starts 2 min from the door — an easy alternative to walking to JR Akihabara."
+  ],
+  "eat": [
+   {
+    "name": "Kanda Yabu Soba (かんだやぶそば)",
+    "what": "Seiro soba (cold buckwheat noodles with dipping sauce); tempura soba if hungry",
+    "price": "Seiro $8.35 (¥1,320); tempura soba $18.10 (¥2,860)",
+    "where": "Kanda-Awajicho 2-10, about 5 min walk west",
+    "note": "11:30–last order 20:00, closed Wednesdays. Classic since the 1880s; expect a short queue at lunch"
+   },
+   {
+    "name": "7-Eleven (and FamilyMart / Lawson) near the hotel",
+    "what": "Breakfast: onigiri, egg sandwich, hot coffee or tea; in the evening oden and fried chicken by the till",
+    "price": "$1–4 (¥150–600) per item; a filling breakfast is about $4–6 (¥600–900)",
+    "where": "Every block around the hotel",
+    "note": "7-Eleven also has the Seven Bank ATM for cash"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Manage reservation",
+    "url": "https://go-superhotel.reservation.jp/en/mypage/reservations"
+   },
+   {
+    "label": "Kanda Yabu Soba",
+    "url": "https://www.yabusoba.net/"
+   }
+  ],
+  "sources": [
+   "Main trip doc §5 (hotel confirmation email, hotel's own answers, Oct 10–11 2026)",
+   "https://www.yabusoba.net/",
+   "https://www.yabusoba.net/menu/"
+  ]
+ },
+ "akihabara": {
+  "tagline": "Tokyo's electric-and-anime town: neon Chuo-dori, multi-floor arcades, capsule toys",
+  "about": [
+   "Akihabara grew from a post-war black market for radio parts into Tokyo's centre for electronics, then games, anime and idols. The main drag, Chuo-dori, is lined with tall buildings plastered in anime billboards, with shops stacked floor upon floor: figures, trading cards, retro games, maid cafés and arcades.",
+   "At night the street lights up and the arcades are busiest. Inside GiGO and Taito Station buildings you'll find ground floors full of crane (UFO catcher) machines, then rhythm games, fighting games and purikura photo booths on the floors above. Capsule-toy (gachapon) machines line shopfronts everywhere.",
+   "It's loud, packed, and very safe. The fun is wandering in and out of buildings, taking the escalators up and the stairs down. Note the GiGO Akihabara 1 building (the old red Sega) closed in August 2025; GiGO 2, 3 and 5 remain."
+  ],
+  "november": "Sun 8 Nov at 19:30: fully dark (sunset ~16:40) and lit up. Chuo-dori is car-free on Sunday afternoons, but that ends before evening, so you'll see normal traffic. Around 10–14°C — bring a light jacket.",
+  "highlights": [
+   "Animate Akihabara Building 2: new manga and light novels (3F), older volumes (4F)",
+   "AKIHABARA Gamers main store: light novels with store-exclusive bonuses (tokuten)",
+   "Chuo-dori at night from the Sotokanda crossing: the classic neon-and-billboard view",
+   "Crane games on the ground floors of GiGO and Taito Station; rhythm games upstairs",
+   "Super Potato (3–5F): retro consoles, cartridges and a retro arcade floor at the top"
+  ],
+  "facts": {
+   "hours": "Street always open. Most shops 10:00/11:00–20:00; arcades till ~23:00. Gachapon Kaikan 11:00–20:00, but only until 19:00 on Sundays and holidays",
+   "cost": "Free to wander. Crane games $0.65 (¥100) a try; gachapon mostly $1.90–3.15 (¥300–500) a spin",
+   "time": "1–2 h for a first walk",
+   "best_time": "After dark for the lights; shops are busiest on weekend afternoons",
+   "booking": "Not needed",
+   "getting_there": "JR Akihabara, Electric Town exit (電気街口), then Chuo-dori is 2 min west. 5–8 min walk north from the hotel",
+   "payment": "Arcades and gachapon take ¥100 coins — every arcade has change machines for ¥1,000 notes",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Crane games: watch a few people first, set a budget (say ¥1,000), and look for the ¥500-for-6-tries option. Staff will reposition a prize if you ask (hand signal + 'onegaishimasu').",
+   "Most buildings are tall and narrow: take the lift or escalator to the top floor, then walk down floor by floor.",
+   "Skip the maid-café touts on Chuo-dori unless you specifically want the experience — there are cover charges and photo fees on top of drinks.",
+   "Photography inside shops is usually not allowed (look for the no-camera signs); outside on the street is fine.",
+   "Smoking on the street is banned in Chiyoda ward except at marked smoking spots."
+  ],
+  "eat": [
+   {
+    "name": "Hakata Furyu, Akihabara main shop (博多風龍 秋葉原本店)",
+    "what": "Cheap Hakata tonkotsu ramen with up to 2 free noodle refills (kaedama); buy a ticket at the machine",
+    "price": "about $5–6 (¥800–950) a bowl, approx. (not verified)",
+    "where": "Kanda-Sakumacho 2-18-5, east side of JR Akihabara, 3–4 min from the Electric Town exit",
+    "note": "11:00–22:00ish daily per third-party guides (unverified). Kyushu Jangara, the other famous ramen shop here, is closed for renovation from 30 Sep 2026"
+   },
+   {
+    "name": "Yodobashi Akiba restaurant floor (8F)",
+    "what": "Quick sit-down meals: Pepper Lunch (sizzling beef pepper rice), Densetsu no Sutadon-ya (garlic pork rice bowls), soba, eel",
+    "price": "Approx. $6–15 (¥1,000–2,500)",
+    "where": "Yodobashi Akiba, east side of JR Akihabara",
+    "note": "Many options in one place; check hours on the floor guide"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Akihabara (GO TOKYO)",
+    "url": "https://www.gotokyo.org/en/destinations/central-tokyo/akihabara/index.html"
+   },
+   {
+    "label": "Gachapon Kaikan (Time Out)",
+    "url": "https://www.timeout.com/tokyo/shopping/akihabara-gachapon-kan"
+   }
+  ],
+  "sources": [
+   "https://www.timeout.com/tokyo/shopping/akihabara-gachapon-kan",
+   "https://www.gltjp.com/en/directory/item/16985/",
+   "https://gamebiz.jp/news/409116",
+   "https://kai-you.net/article/92920",
+   "https://akihabara-radiokaikan.co.jp/?page_id=3496",
+   "https://www.yodobashi-akiba.com/",
+   "https://en.akihabara-bc.jp/akihabara-superpotato/",
+   "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+   "https://kyushujangara.co.jp/"
+  ]
+ },
+ "radio_kaikan": {
+  "tagline": "Akihabara's landmark 10-floor tower of figure, card and collector shops",
+  "about": [
+   "Radio Kaikan is the tall building with the big sign right outside JR Akihabara's Electric Town exit. It opened in 1950 selling radio parts and was rebuilt in 2014; today each floor holds several specialist shops for anime figures, model kits, dolls and trading cards. It's the easiest place to see the whole otaku-shopping world in one stop.",
+   "The floors to know: 1F card shops and a gift shop; 2F Hobby Station and card shops; 3F K-Books (anime goods, cosplay); 4F AmiAmi (new and pre-owned figures); 5F Rashinban, Kaiyodo Hobby Lobby and other collector shops; 6F Yellow Submarine (cards and games); 7F Jungle (vintage toys) and Azone dolls; 8F Volks (dolls and hobby); 9F Card Labo and Big Magic (trading cards); 10F event space.",
+   "Second-hand shops show figures in glass cases with condition notes and prices, so you can compare across floors. Prices are fixed — this is Japan, no haggling."
+  ],
+  "november": "Sun 8 Nov, optional: shops close at 20:00, the same time as Mandarake (18:45–20:00 in the plan), so it only fits as a quick lap for 1–2 figures if you cut Mandarake short (e.g. 19:25–20:00), before ramen.",
+  "highlights": [
+   "4F AmiAmi: large stock of pre-owned figures, clearly graded by box/figure condition",
+   "5F Kaiyodo Hobby Lobby: the famous figure maker's own shop",
+   "7F Jungle: vintage robot toys and older figures",
+   "9F Card Labo / Big Magic: walls of Pokémon, One Piece and Yu-Gi-Oh! single cards",
+   "The building's façade from across the street at night"
+  ],
+  "facts": {
+   "hours": "10:00–20:00 (some shops 12:00–20:00)",
+   "cost": "Free entry. Typical: used prize figures from about $6–20 (¥1,000–3,000); scale figures $60–200+",
+   "time": "1–1.5 h",
+   "best_time": "Weekday morning for the quietest browsing; on your Sunday, go straight to the floors you care about",
+   "booking": "Not needed",
+   "getting_there": "JR Akihabara Electric Town exit (電気街口), 1 min. Address: Sotokanda 1-15-16",
+   "payment": "Each shop has its own register; most take cards. Tax-free rules changed on 1 Nov 2026 (see tips)",
+   "closed": "Open daily (check the site's notices; the 8F Volks shops had temporary hour changes in Oct 2026)"
+  },
+  "tips": [
+   "You're buying 1–2 figures, not browsing all 10 floors: go straight to 4F AmiAmi and 5F Rashinban, compare prices, done in under an hour.",
+   "Start at the top (lift to 9F/8F) and walk down — floors are small, and you'll finish near the exit before 20:00.",
+   "Toilets are on 2F, 4F, 6F, 8F and 10F. There are no coin lockers in the building.",
+   "No photos inside the shops; ask staff with a gesture before photographing a case.",
+   "Tax-free from 1 Nov 2026: you pay the full price including 10% tax. If you spend $32 (¥5,000)+ (before tax) in one shop in one day, bring your passport, then keep the goods in your carry-on and scan your passport at the airport tax-free kiosk before checking bags in to get the tax refunded.",
+   "Buying figures? Check 'box damage' notes (箱傷み) and compare the same item between AmiAmi (4F) and Rashinban (5F) before paying.",
+   "AKIHABARA Gamers main store is right next door (outside the Electric Town exit): light novels and manga with store-exclusive bonuses (tokuten). Open to 21:00 (Oct 2026 event listing), so it fits after Radio Kaikan closes."
+  ],
+  "eat": [
+   {
+    "name": "Hakata Furyu, Akihabara main shop (博多風龍 秋葉原本店)",
+    "what": "Cheap Hakata tonkotsu ramen with up to 2 free noodle refills (kaedama); buy a ticket at the machine",
+    "price": "about $5–6 (¥800–950) a bowl, approx. (not verified)",
+    "where": "Kanda-Sakumacho 2-18-5, east side of JR Akihabara, 3–4 min from the Electric Town exit",
+    "note": "11:00–22:00ish daily per third-party guides (unverified). Kyushu Jangara, the other famous ramen shop here, is closed for renovation from 30 Sep 2026"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site (floor guide)",
+    "url": "https://www.akihabara-radiokaikan.co.jp/"
+   },
+   {
+    "label": "Hours & access",
+    "url": "https://akihabara-radiokaikan.co.jp/?page_id=3496"
+   }
+  ],
+  "sources": [
+   "https://www.akihabara-radiokaikan.co.jp/",
+   "https://akihabara-radiokaikan.co.jp/?page_id=3496",
+   "https://www.akihabara-radiokaikan.co.jp/information/",
+   "https://www.gltjp.com/ja/directory/item/14502/",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+  ]
+ },
+ "donki_akiba": {
+  "tagline": "24-hour discount jungle: snacks, KitKats, cosmetics, otaku goods; AKB48 Theater on 8F",
+  "about": [
+   "Don Quijote ('Donki') is Japan's chaotic discount chain: narrow aisles stacked to the ceiling, a jingle on loop, and almost everything — snacks, drinks, medicine, cosmetics, costumes, gadgets — at low prices. The Akihabara branch on Chuo-dori leans into otaku culture with anime, idol and VTuber goods, and since April 2026 has a permanent Aniplex official store inside.",
+   "The building's 8th floor is the AKB48 Theater, home stage of the idol group (tickets by lottery, not something to do on a whim). The lower Donki floors are where you'll spend your time: food and snacks, drugstore items and cosmetics, then souvenirs and costumes higher up.",
+   "It's the easiest one-stop shop for cheap gifts: regional KitKat flavours, Japanese candy like Hi-Chew and Pocky, face masks and sheet masks, and quirky small items."
+  ],
+  "november": "Sun 8 Nov, 20:30: open all night, so no rush, but Sunday evening is crowded with tourists. Seasonal autumn flavours (chestnut, sweet potato, matcha) are on the snack shelves in November.",
+  "highlights": [
+   "Japan-only KitKat flavours and multi-packs for gifts",
+   "Drugstore and cosmetics section (sheet masks, sunscreen, eye drops)",
+   "Anime/idol goods and the Aniplex official store",
+   "Costume and cosplay floor",
+   "The entrance on Chuo-dori with the AKB48 Theater signage"
+  ],
+  "facts": {
+   "hours": "Listed as open 24 h, every day (Chiyoda city tourism). Some guides list 10:00–05:00, so treat late night as 'until at least 05:00'",
+   "cost": "Snacks mostly $0.65–2 (¥100–300) each; gift boxes more",
+   "time": "45 min – 1 h",
+   "best_time": "Late evening is fine; weekday mornings are calmest",
+   "booking": "Not needed (AKB48 Theater shows need a separate lottery ticket)",
+   "getting_there": "Sotokanda 4-3-3 on Chuo-dori. ~3 min from JR Akihabara Electric Town exit or Ginza line Suehirocho; ~10 min walk from the hotel",
+   "payment": "Cards, IC cards and cash; self-checkout tills available",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Tax-free changed on 1 Nov 2026: you now pay the full price incl. 10% tax at the till. Spend $32 (¥5,000)+ (before tax) in one day and show your passport to get the refund paperwork; the money comes back after you scan your passport at the airport tax-free kiosk with the goods in your hand luggage. Ask at the counter how Donki pays the refund. Anything you eat in Japan isn't eligible.",
+   "Wear your backpack on your front — aisles are very narrow.",
+   "Prices on the yellow cards are often shown before tax; the till adds 8% for food and 10% for other goods.",
+   "Buy fragile snack gifts last (this is your first night) or buy them at Tokyo Station on Nov 13, which has nicer boxed sweets.",
+   "KitKat wall: Japan-only flavours like matcha, sakura + roasted soybean, orange, mixed berry, peach, cheesecake, chocolate-mint (seen at Donki MEGA Shibuya in the Hugh Abroad video; stock varies by shop). Cheap, light gifts."
+  ],
+  "eat": [
+   {
+    "name": "Hakata Furyu, Akihabara main shop (博多風龍 秋葉原本店)",
+    "what": "Cheap Hakata tonkotsu ramen with up to 2 free noodle refills (kaedama); buy a ticket at the machine",
+    "price": "about $5–6 (¥800–950) a bowl, approx. (not verified)",
+    "where": "Kanda-Sakumacho 2-18-5, east side of JR Akihabara, 3–4 min from the Electric Town exit",
+    "note": "11:00–22:00ish daily per third-party guides (unverified). Kyushu Jangara, the other famous ramen shop here, is closed for renovation from 30 Sep 2026"
+   },
+   {
+    "name": "Konbini on the way back",
+    "what": "Late snack: karaage-kun fried chicken (Lawson), Famichiki (FamilyMart), onigiri",
+    "price": "$1–2 (¥150–300)",
+    "where": "On every block between Donki and the hotel",
+    "note": "Open 24 h"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Don Quijote",
+    "url": "https://www.donki.com/"
+   },
+   {
+    "label": "Store listing (Chiyoda tourism)",
+    "url": "https://visit-chiyoda.tokyo/app/en/spot/detail/810"
+   },
+   {
+    "label": "Tax-free refund method (Japan Tourism Agency)",
+    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+   }
+  ],
+  "sources": [
+   "https://visit-chiyoda.tokyo/app/spot/detail/810",
+   "https://rurubu.jp/andmore/spot/80010457",
+   "https://digitalpr.jp/pdf.php?r=132948",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html",
+   "https://www.gltjp.com/en/article/item/21542/",
+   "https://tokyocheapo.com/place/don-quijote",
+   "https://www.youtube.com/watch?v=FRelh12mFrM"
+  ]
+ },
+ "mandarake": {
+  "tagline": "Black 8-floor tower of second-hand manga, doujinshi and vintage toys",
+  "about": [
+   "Mandarake is Japan's biggest second-hand otaku retailer, and Complex is its Akihabara flagship: a black, windowless building with eight floors of used and rare items. Collectors come for out-of-print manga, fan-made doujinshi, vintage robot toys and figures you won't find in new-goods shops.",
+   "Floor guide (official): 1F buyback counter and cosplay; 2F Disney; 3F shonen manga and vintage; 4F doujinshi (male-oriented); 5F BL and shojo manga, female doujinshi, idols, magical-girl and doll items; 6F American toys, model kits, prize figures, LEGO; 7F tokusatsu (Ultraman, Kamen Rider) and Chogokin die-cast; 8F moe and robot figures.",
+   "Every item has a Mandarake price sticker with a short condition note. It feels like a museum where you can buy the exhibits — even if you buy nothing, the vintage toy floors are worth the visit."
+  ],
+  "november": "Sun 8 Nov, 18:45: a Sunday evening, so floors are busy. It closes at 20:00, so you have about 1 hour: go straight to your floors.",
+  "highlights": [
+   "3F shonen manga and older series: out-of-print volumes, often a few dollars each",
+   "5F shojo, josei and BL manga plus women's doujinshi",
+   "4F doujinshi (fan-made comics)",
+   "6F/8F prize and anime figures, if you want one of your 1–2",
+   "The staircase walk down through all 8 floors"
+  ],
+  "facts": {
+   "hours": "12:00–20:00, open every day (buyback until 19:30)",
+   "cost": "Free entry. Used manga volumes are often a few dollars each; vintage toys can run into the hundreds of dollars",
+   "time": "1.5–2 h",
+   "best_time": "Weekday afternoon",
+   "booking": "Not needed",
+   "getting_there": "Sotokanda 3-11-12, 4 min from JR Akihabara Electric Town exit (電気街口)",
+   "payment": "Ask at the register if unsure; tax-free (refund method from 1 Nov 2026) needs your passport and $32 (¥5,000)+ before tax in one day",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Take the lift to 8F and walk down the stairs; each floor has its own register, so pay on the floor where you pick things up.",
+   "The 4F/5F doujinshi floors include adult (18+) sections — you'll see the curtained areas.",
+   "No photos inside. Use Google Lens on the Japanese stickers to read condition notes; 'ジャンク' (junk) means sold as-is, possibly broken or incomplete.",
+   "For new light novels and manga with shop bonuses (tokuten: postcards, shikishi, booklets), Melonbooks and Gamers are 2–5 min away; Animate Building 2 you'll have seen on Sunday.",
+   "Volumes are heavy (10 manga ≈ 2 kg) and the return cabin limit is 10 kg total, so books go in the 32 kg checked bag."
+  ],
+  "eat": [
+   {
+    "name": "Hakata Furyu, Akihabara main shop (博多風龍 秋葉原本店)",
+    "what": "Cheap Hakata tonkotsu ramen with up to 2 free noodle refills (kaedama); buy a ticket at the machine",
+    "price": "about $5–6 (¥800–950) a bowl, approx. (not verified)",
+    "where": "Kanda-Sakumacho 2-18-5, east side of JR Akihabara, 3–4 min from the Electric Town exit",
+    "note": "11:00–22:00ish daily per third-party guides (unverified). Kyushu Jangara, the other famous ramen shop here, is closed for renovation from 30 Sep 2026"
+   },
+   {
+    "name": "Kanda Yabu Soba",
+    "what": "Seiro soba on the walk back to the hotel",
+    "price": "$8.35 (¥1,320)",
+    "where": "Kanda-Awajicho 2-10, ~12 min south (5 min from the hotel)",
+    "note": "Last order 20:00; closed Wednesdays"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official: Mandarake Complex",
+    "url": "https://www.mandarake.co.jp/dir/cmp/"
+   }
+  ],
+  "sources": [
+   "https://www.mandarake.co.jp/dir/cmp/",
+   "https://www.timeout.com/tokyo/shopping/akihabara-gachapon-kan",
+   "https://www.yabusoba.net/menu/",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+  ]
+ },
+ "sensoji": {
+  "tagline": "Tokyo's oldest temple: giant red lantern gate, snack street, incense and a 5-storey pagoda",
+  "about": [
+   "Senso-ji (Asakusa Kannon) is Tokyo's oldest Buddhist temple, founded in 628 according to legend after two fishermen pulled a golden Kannon statue out of the Sumida River. The buildings you see are post-war rebuilds, but the layout, the crowds of worshippers and the smoke from the big incense burner feel like old Edo.",
+   "You enter through Kaminarimon (Thunder Gate) with its huge red lantern, walk about 250 m down Nakamise-dori (around 90 small stalls selling snacks and souvenirs), pass through the two-storey Hozomon gate and arrive at the main hall, with the five-storey pagoda on your left and Asakusa Shrine (1649) just to the right of the hall.",
+   "At 09:00 on a Monday it is calm: locals stop to pray on the way to work, the incense is already burning and you can take photos of the gates without a wall of people. Nakamise stalls are just opening at that hour; any still shuttered show their painted shutters, a sight in themselves."
+  ],
+  "november": "Mon 9 Nov, 09:00: cool morning (roughly 10–15°C), sun already up (sunrise ~06:10), light crowds until about 10:00. The big ginkgo trees on the grounds are usually still green in early November; Tokyo's ginkgo peak is forecast around 26 Nov (Japan Meteorological Corp., Sept 2026).",
+  "highlights": [
+   "Kaminarimon's giant red lantern — look under it for the carved dragon on the base",
+   "Hozomon gate: walk through, then turn around to see the giant straw sandals (waraji) hung on its back side",
+   "Jokoro incense burner in front of the main hall — waft the smoke over yourself for good health",
+   "Main hall (opens 06:30 Oct–Mar) and the five-storey pagoda beside it",
+   "Omikuji fortune slips inside the hall area: shake the box, take the drawer with your number",
+   "Asakusa Shrine, the quieter Shinto shrine right next to the main hall"
+  ],
+  "facts": {
+   "hours": "Grounds always open; main hall 06:30–17:00 (Oct–Mar). Nakamise stalls vary, roughly 09:00/10:00–18:00/19:00",
+   "cost": "Free. Omikuji fortune about $0.65 (¥100), coins only",
+   "time": "1–1.25 h",
+   "best_time": "Before 09:00 (your 08:00 slot is ideal) or after dark when the buildings are lit up",
+   "booking": "Not needed",
+   "getting_there": "Ginza line Kanda → Asakusa, 10–12 min, about $1.15 (¥180) by Suica; Kaminarimon is 1–2 min from the Ginza line exits",
+   "payment": "Cash for omikuji and charms; most Nakamise stalls take cash, some cards",
+   "closed": "Open daily; no closures announced for Nov 2026"
+  },
+  "tips": [
+   "Prayer at a Buddhist temple: drop a coin in the offering box, put your palms together quietly and bow — no clapping (clapping is for Shinto shrines like Asakusa Shrine next door).",
+   "If your omikuji is bad luck (凶, kyo), tie it to the metal racks next to the drawers and leave the bad luck behind; keep a good one in your wallet.",
+   "Don't eat while walking on Nakamise — the street asks visitors to eat standing next to the stall where they bought the food.",
+   "Most Nakamise stalls are still closed at 08:00. Do the temple first, then browse the stalls on the way out around 09:00–09:15 as they open.",
+   "Best photo of Kaminarimon: stand across the road at the crossing in front of the gate; for the pagoda, shoot from the left side of the main hall steps.",
+   "Your next stop, Kappabashi, opens around 10:00 — breakfast at Pelican Cafe (near Tawaramachi, on the way) fills the gap nicely."
+  ],
+  "eat": [
+   {
+    "name": "Pelican Cafe (Asakusa)",
+    "what": "Charcoal-grilled thick toast set with coffee, or a ham-katsu sandwich; mixed sandwich $4.45 (¥700)",
+    "price": "about $4.50–9 (¥700–1,400), approx.",
+    "where": "Kotobuki 3-9-11, 5 min from Tawaramachi Sta. — directly on your walk to Kappabashi",
+    "note": "Mon–Sat 09:00–17:00, closed Sun. Morning menu until 11:00; can get busy"
+   },
+   {
+    "name": "Asakusa Kagetsudo (main shop)",
+    "what": "Jumbo melon-pan (crispy sweet bun), best eaten warm",
+    "price": "about $2–3 (¥300–400), approx.",
+    "where": "Asakusa 2-7-13, left side of the main hall",
+    "note": "Weekdays from 11:00 (closes when sold out) — too late for your Monday morning; worth it if you come back another day"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site (English)",
+    "url": "https://www.senso-ji.jp/english/"
+   },
+   {
+    "label": "GO TOKYO: Sensoji",
+    "url": "https://www.gotokyo.org/en/spot/15/index.html"
+   },
+   {
+    "label": "GO TOKYO: Nakamise",
+    "url": "https://www.gotokyo.org/en/spot/73/index.html"
+   }
+  ],
+  "sources": [
+   "https://www.senso-ji.jp/about/",
+   "https://www.senso-ji.jp/english/",
+   "https://www.japan-guide.com/e/e3001.html",
+   "https://www.gotokyo.org/en/spot/15/index.html",
+   "https://www.gotokyo.org/en/spot/73/index.html",
+   "https://asakusa.pelicancafe.jp/",
+   "https://asakusa.pelicancafe.jp/menu.html",
+   "https://asakusa-kagetudo.com/",
+   "https://www.nippon.com/en/japan-data/h02888/"
+  ]
+ },
+ "kappabashi": {
+  "tagline": "Tokyo's chef-supply street: 160 shops of knives, ceramics, pots and plastic food",
+  "about": [
+   "Kappabashi Dougu-gai is about 800 m of shops that sell to restaurants — knives, pots, lacquerware, noren curtains, signs, tableware and the realistic plastic food you see in restaurant windows. Most shops sell to the public, and prices for tableware are often lower than in tourist areas.",
+   "For a knife it is the best place in Tokyo: a dozen-plus specialist knife shops sit within a few minutes of each other, staff in the big ones speak English, and several engrave your name (or your dad's) on the blade for free.",
+   "Look for the giant chef's head on top of the Niimi building at the south end (corner of Asakusa-dori) and the kappa (water imp) statues along the street. Many shops close Sundays and holidays, so a Monday is a good day to come."
+  ],
+  "november": "Mon 9 Nov: normal weekday, quiet in the morning, mostly trade buyers. Note that shops open at 09:00–11:00, so arriving at 09:45 means some of the best shops are still closed (see hours).",
+  "highlights": [
+   "Kama-asa (Matsugaya 2-24-1): separate knife and cookware buildings, English-speaking staff, free engraving",
+   "Kamata Hakensha (Matsugaya 2-12-6): family knife shop since 1923; free engraving, free sharpening of its knives",
+   "Tsubaya (Nishi-Asakusa 3-7-2): huge choice of working chefs' knives you can handle; opens 09:00 on weekdays",
+   "Ganso Shokuhin Sample-ya (Nishi-Asakusa 3-7-6): plastic food — sushi magnets and keychains make great small gifts",
+   "Niimi's giant chef head and Dengama / Kappabashi Maeda for cheap Japanese tea cups and chopstick rests"
+  ],
+  "facts": {
+   "hours": "Shops mostly 10:00–17:00/18:00. Tsubaya weekdays 09:00–18:00; Kamata 10:00–18:00; Union Commerce 10:00–17:00; Tojiro Knife Gallery 10:00–17:30; Kama-asa 11:00–17:30 (Japanese official page; closes 16:30 on the last day of each month)",
+   "cost": "Free to browse. Knives at Kama-asa: petty (small) $64–103 (¥10,120–16,280), santoku $93–155 (¥14,740–24,420), gyuto (chef's knife) $106–234 (¥16,720–36,960), premium lines $359+ (¥56,760+). Kamata ranges about $16–1,140 (¥2,500–180,000)",
+   "time": "1–1.5 h (more if you get engraving)",
+   "best_time": "Weekday after 10:00 (11:00 if you want Kama-asa)",
+   "booking": "Not needed",
+   "getting_there": "10–15 min walk west from Senso-ji, or Ginza line to Tawaramachi Sta., 5 min walk",
+   "payment": "Knife shops take cards (Kamata, Tsubaya: cash or card). Bring your physical passport for tax-free",
+   "closed": "Open Mon 9 Nov. Many shops close Sundays/holidays; Tojiro closes Wednesdays; Union Commerce closes Sun/holidays"
+  },
+  "tips": [
+   "Timing clash: at 09:45 only Tsubaya (09:00) is open; Kamata, Union Commerce and Tojiro open 10:00 and Kama-asa not until 11:00. Have breakfast at Pelican Cafe first and start at 10:00, or end at Kama-asa at 11:00 and shorten Ueno.",
+   "Choosing for Dad: stainless (or stainless-clad) is easiest to care for; carbon steel (shirogami/aogami) is sharper but rusts if not dried. A 180–210 mm gyuto or a 165–180 mm santoku suits most home cooks. Tell staff what he cooks and his budget.",
+   "Engraving: free at Kama-asa and Kamata, but it can take a while — ask how long when you pay and browse ceramics while you wait.",
+   "Knives must go in checked baggage only, never in your carry-on. Wrap the blade in its box or a blade guard inside your suitcase; your Nov 12 Yamato suitcase to Kyoto is a fine place for it.",
+   "Tax-free changed on 1 Nov 2026: you now pay the full price (10% tax included) and get the tax back after a customs check when you leave Japan. You need $32 (¥5,000)+ before tax at one shop on one day. At Kansai Airport you must do the customs kiosk with the knife in hand BEFORE you drop your suitcase — goods already checked in can't be refunded. Ask each shop how the refund is paid.",
+   "Keep every receipt together. A refund is made per receipt; if one item from a receipt is missing at the airport, none of that receipt is refunded."
+  ],
+  "eat": [
+   {
+    "name": "Pelican Cafe (Asakusa)",
+    "what": "Charcoal-grilled thick toast set or a sandwich (mixed sandwich $4.45 / ¥700)",
+    "price": "about $4.50–9 (¥700–1,400), approx.",
+    "where": "Kotobuki 3-9-11, 5 min from Tawaramachi Sta. — on the way from Senso-ji to Kappabashi",
+    "note": "Mon–Sat 09:00–17:00, closed Sun; a good way to wait for the knife shops to open"
+   },
+   {
+    "name": "coffee to marumaru",
+    "what": "Coffee from the only coffee stand on the street",
+    "price": "about $3–4 (¥450–650), approx.",
+    "where": "Horikawa Bldg 1F, Nishi-Asakusa 2-21-5, on Kappabashi-dori",
+    "note": "11:00–16:00, irregular closing days"
+   }
+  ],
+  "reddit": [
+   {
+    "tip": "Knife enthusiasts' usual Kappabashi route: start at Kama-Asa, then Kamata and Tsubaya depending on what kind of knife you want; the street is big enough to feel overwhelming, so go with a shortlist.",
+    "url": "https://www.reddit.com/r/TrueChefKnives/comments/1iagbn4/going_to_tokyo_help/"
+   }
+  ],
+  "links": [
+   {
+    "label": "Kappabashi official shop directory",
+    "url": "https://www.kappabashi.or.jp/en/"
+   },
+   {
+    "label": "Kama-asa shop info (JP)",
+    "url": "https://www.kama-asa.co.jp/pages/shops"
+   },
+   {
+    "label": "Kamata Hakensha",
+    "url": "https://www.kappabashi.or.jp/en/shops/93"
+   },
+   {
+    "label": "Tax-free refund system (Japan Tourism Agency)",
+    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html"
+   }
+  ],
+  "sources": [
+   "https://www.kama-asa.co.jp/pages/shops",
+   "https://www.kama-asa.co.jp/products.json",
+   "https://www.kappabashi.or.jp/en/shops/93",
+   "https://www.kappabashi.or.jp/en/shops/131",
+   "https://www.kappabashi.or.jp/en/shops/1201",
+   "https://www.kappabashi.or.jp/en/shops/1817",
+   "https://www.kappabashi.or.jp/en/shops/96",
+   "https://www.kappabashi.or.jp/en/shops/143",
+   "https://www.kappabashi.or.jp/en/shops/2405",
+   "https://www.gotokyo.org/en/spot/59/index.html",
+   "https://www.japan-guide.com/e/e3020.html",
+   "https://www.timeout.com/tokyo/shopping/kama-asa-shoten",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+   "https://www.japan.travel/en/ca/news/changes-are-coming-to-japans-tax-free-shopping/",
+   "https://www.gltjp.com/en/article/item/21542/"
+  ]
+ },
+ "ueno_park": {
+  "tagline": "Big central park with temples, a lotus pond and Tokyo's top museums",
+  "about": [
+   "Ueno Park was once the grounds of Kan'ei-ji, the Tokugawa shoguns' family temple, and it still has a cluster of old religious buildings among the museums: the gold-decorated Toshogu Shrine (1616), Kiyomizu Kannon-do (1631, modelled on Kyoto's Kiyomizu-dera) and Bentendo, an octagonal hall on an island in Shinobazu Pond.",
+   "A 45-minute loop works well: enter near the station, walk the wide central avenue, detour to Toshogu's lantern-lined approach, then go downhill past Kiyomizu Kannon-do to Shinobazu Pond and Bentendo. From the pond's south end Ameyoko is a 5–10 minute walk.",
+   "It is a local park first — joggers, school groups, street performers, older men playing shogi — and free to wander."
+  ],
+  "november": "Mon 9 Nov, late morning: early in the autumn colour season. Tokyo's ginkgo peak is forecast around 26 Nov and maples around 29 Nov (JMC, Sept 2026), so expect mostly green trees with the first yellow and red patches. The lotus in Shinobazu Pond will be brown and dying back.",
+  "highlights": [
+   "Kiyomizu Kannon-do's 'Moon Pine' — a pine branch trained into a circle, framing the view toward Bentendo",
+   "Toshogu Shrine approach lined with stone and bronze lanterns; gold Karamon gate (inner area $4.45 / ¥700)",
+   "Bentendo hall on its island in Shinobazu Pond (07:00–17:00, free)",
+   "Rent a rowing boat on the pond: $5.05 (¥800) per 30 min, or a swan pedal boat $6.35 (¥1,000)",
+   "The central avenue's ginkgo and zelkova trees — first yellow leaves in early November"
+  ],
+  "facts": {
+   "hours": "Park always open. Kiyomizu Kannon-do 09:00–17:00; Toshogu 09:00–16:30 (Oct–Feb); Bentendo 07:00–17:00; boats 09:30–16:50 in Nov (last rental 15:50)",
+   "cost": "Free. Toshogu inner area $4.45 (¥700); boats from $5.05 (¥800)/30 min",
+   "time": "45 min–1 h",
+   "best_time": "Morning or late afternoon; any time is fine",
+   "booking": "Not needed",
+   "getting_there": "From Kappabashi: 15–20 min walk west along Asakusa-dori, or Ginza line Tawaramachi → Ueno (2 stops). JR Ueno Park exit is 2 min from the park",
+   "closed": "Park open daily. Museums (Tokyo National Museum, Science Museum, Western Art) and Ueno Zoo are CLOSED on Mondays — closed on your 9 Nov visit"
+  },
+  "tips": [
+   "Don't plan a museum or the zoo on this day: Mondays they are closed. The zoo has no pandas anymore (the last ones left in January 2026).",
+   "Clap twice and bow at Toshogu (a Shinto shrine), but only press palms together quietly at Kiyomizu Kannon-do and Bentendo (Buddhist halls).",
+   "The best Moon Pine photo is from the Kiyomizu Kannon-do balcony looking through the ring toward the pond.",
+   "Use the clean public toilets and vending machines here — Ameyoko's lanes have few.",
+   "Keep it short: you have Ameyoko lunch next, and it is more fun hungry."
+  ],
+  "eat": [
+   {
+    "name": "Starbucks Ueno Onshi Park",
+    "what": "Coffee and a pastry in a glass building inside the park",
+    "price": "about $3.50–7 (¥550–1,100), approx.",
+    "where": "Inside the park, near the big fountain in front of the museums",
+    "note": "Cards and Suica accepted"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Ueno Park (Tokyo Metropolitan Park Assoc., JP)",
+    "url": "https://www.tokyo-park.or.jp/park/ueno/index.html"
+   },
+   {
+    "label": "Boat rental info (JP)",
+    "url": "https://www.tokyo-park.or.jp/park/ueno/facility/"
+   },
+   {
+    "label": "japan-guide: Ueno Park",
+    "url": "https://www.japan-guide.com/e/e3019.html"
+   }
+  ],
+  "sources": [
+   "https://www.tokyo-park.or.jp/park/ueno/index.html",
+   "https://www.tokyo-park.or.jp/park/ueno/facility/",
+   "https://www.japan-guide.com/e/e3019.html",
+   "https://www.gltjp.com/en/directory/item/10053",
+   "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=en",
+   "https://www.nippon.com/en/japan-data/h02888/"
+  ]
+ },
+ "ameyoko": {
+  "tagline": "Loud, cheap post-war market street under the train tracks: snacks, seafood, street food",
+  "about": [
+   "Ameyoko (Ameya-Yokocho) runs about 500 m along and under the JR tracks between Ueno and Okachimachi stations. It began as a black market after WWII; the name comes either from candy (ame) shops or from the American goods sold here. Today it has 400–500 shops: fish and dried-food sellers shouting prices, sneaker and bag shops, cosmetics, nuts and dried fruit, snack wholesalers and small food counters.",
+   "It's the opposite of a polished mall — narrow lanes, standing bars open from the morning, and people eating at stools under the tracks. For lunch, graze: a fruit stick here, takoyaki or a seafood bowl there, then snacks to take home.",
+   "On a Monday around noon it's busy but not crushed; weekends are much worse."
+  ],
+  "november": "Mon 9 Nov, 12:15–13:15: lunchtime crowd of office workers and tourists, mild weather. Nothing seasonal to time around.",
+  "highlights": [
+   "Niki no Kashi snack wholesale shops — piles of Japanese snacks and KitKats at discount prices",
+   "Shimura Shoten's 'tataki-uri' chocolate show: the seller keeps throwing more chocolate into your bag for one price",
+   "Fresh-cut fruit on a stick (melon, pineapple, strawberries) from the fruit stalls",
+   "Seafood bowls and takoyaki at Minatoya",
+   "Kebab and Asian street-food stalls in the arcade under the tracks (cheap, quick)"
+  ],
+  "facts": {
+   "hours": "Most shops about 10:00–19:00/20:00, varies by shop; some close on selected Wednesdays",
+   "cost": "Free to walk. A grazing lunch about $8–15 (¥1,200–2,400), approx.",
+   "time": "1 h",
+   "best_time": "Weekday late morning–afternoon; avoid weekends if you hate crowds",
+   "booking": "Not needed",
+   "getting_there": "From Ueno Park: walk down to JR Ueno Sta. (Shinobazu exit) — Ameyoko starts across the road. South end: JR Okachimachi Sta. north exit",
+   "payment": "Bring cash — many food stalls are cash-only; bigger shops take cards",
+   "closed": "Open daily (individual shops vary)"
+  },
+  "tips": [
+   "Carry ¥1,000 notes and coins; small stalls rarely take cards and don't like ¥10,000 notes.",
+   "Eat at or next to the stall where you bought the food and put rubbish in their bin — there are almost no public bins.",
+   "Compare snack prices with Don Quijote in Akihabara — Niki no Kashi is often cheaper for big bags of Japanese snacks.",
+   "From the south (Okachimachi) end, Kanda Myojin is about a 20–25 min walk, or one stop on JR to Akihabara and a 10 min walk."
+  ],
+  "eat": [
+   {
+    "name": "Minatoya Shokuhin (main shop)",
+    "what": "Cheap seafood bowls (tekka-don, raw tuna on rice) or takoyaki",
+    "price": "check the board; about $5–10 (¥800–1,600), approx.",
+    "where": "On Ameyoko (see the official shop map)",
+    "note": "11:00–19:00; cash"
+   },
+   {
+    "name": "Shimura Shoten",
+    "what": "Big bag of mixed chocolates (tataki-uri show)",
+    "price": "about $6.35 (¥1,000) per bag (long-standing price, may have changed)",
+    "where": "On the main Ameyoko lane",
+    "note": "10:00–17:30 daily; cash"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Ameyoko official (JP)",
+    "url": "https://www.ameyoko.net/"
+   },
+   {
+    "label": "GO TOKYO: Ameyoko",
+    "url": "https://www.gotokyo.org/en/spot/71/index.html"
+   },
+   {
+    "label": "japan-guide: Ameyoko",
+    "url": "https://www.japan-guide.com/e/e3012.html"
+   }
+  ],
+  "sources": [
+   "https://www.ameyoko.net/",
+   "https://www.ameyoko.net/shop/list.php?category=all&online=no",
+   "https://www.gotokyo.org/en/spot/71/index.html",
+   "https://www.japan-guide.com/e/e3012.html",
+   "https://jp.openrice.com/en/tohoku/article/ueno-ameyoko-cheap-eats-5-openrice-recommendations-a384"
+  ]
+ },
+ "kanda_myojin": {
+  "tagline": "Akihabara's 1,300-year-old guardian shrine: IT charms, anime ema, a shrine horse",
+  "about": [
+   "Kanda Myojin is the guardian shrine of central Tokyo, including Akihabara and the old Kanda market districts. It is said to date back to 730, and in 1600 Tokugawa Ieyasu prayed here before the Battle of Sekigahara. Since he won, its signature charm has been the 'Kachi-mamori' (victory charm). You enter through the bright red-and-gold Zuishinmon gate into a compact courtyard with the vermilion main hall.",
+   "Because Akihabara is its neighbourhood, the shrine leans into it. It sells an 'IT information safety' charm for computers (it comes with a sticker for your laptop), it has appeared in and collaborated with anime (Love Live! most famously), and the ema prayer plaques hanging by the hall are covered in fans' drawings of anime characters.",
+   "It's also a working local shrine. You'll see office workers praying for business luck, families on shrine visits, and Akari, the shrine's pony (a sacred horse), in her stable on the grounds."
+  ],
+  "november": "Fri 13 Nov, 10:00. November is Shichi-Go-San season (blessings for children aged 3, 5 and 7), so you may see small children in kimono with their families, mostly on weekends. Expect a quiet weekday morning.",
+  "highlights": [
+   "Zuishinmon gate: red lacquer with gold detail, the classic photo from outside the gate",
+   "The ema racks next to the main hall, covered in hand-drawn anime art",
+   "IT Information Safety charm (IT情報安全守護) for your laptop or phone: $6.30 (¥1,000)",
+   "Kachi-mamori victory charm, the shrine's oldest and best-known charm",
+   "Akari the sacred horse in her stable on the grounds",
+   "The large stone statue of Daikoku (god of good fortune) near the entrance"
+  ],
+  "facts": {
+   "hours": "Charm and amulet office 09:00–18:00 (until 31 Dec 2026). Grounds: open for visits; the office hours are what matter",
+   "cost": "Free entry. Charms mostly $6.30 (¥1,000), some $3.20 (¥500) or $9.50–15.80 (¥1,500–2,500). Ema plaques from $3.20 (¥500)",
+   "time": "30 min",
+   "best_time": "Any time 09:00–18:00 for charms; mornings are quietest",
+   "booking": "Not needed",
+   "getting_there": "JR Ochanomizu Sta. (Hijiribashi exit) 5 min; JR Akihabara (Electric Town exit) 7 min; Ginza line Suehirocho 5 min. From Ameyoko: walk ~20 min, or Ginza line Ueno-hirokoji → Suehirocho (1 stop)",
+   "payment": "Bring cash (¥1,000 notes and coins). Card payment at the charm office isn't confirmed",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Pray first, then buy charms; the shrine itself says that's the polite order. At the purification basin, rinse your left hand, then your right, then your mouth (from your cupped hand, not the ladle). It's running water here now.",
+   "Praying: drop a coin in the box, bow twice, clap twice, make your wish, bow once.",
+   "Writing an ema: write your wish and your name in any language, and drawings are welcome. Other visitors can read it, so leave out personal details.",
+   "Omikuji fortune: if it's bad, tie it to the rack and leave it there. If it's good, take it home. The shrine says either is fine.",
+   "Mandarake Complex is your next stop, ~8 min walk downhill toward Chuo-dori, so you don't need a train."
+  ],
+  "eat": [
+   {
+    "name": "Amanoya (天野屋)",
+    "what": "Myojin amazake, a sweet non-alcoholic rice-koji drink served warm in November. The koji is still made in the shop's own underground cellar.",
+    "price": "Price not checked",
+    "where": "Right by the shrine's front torii on the main road",
+    "note": "Family shop founded in 1846, with a small tearoom as well as the shop. Hours not published online."
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.kandamyoujin.or.jp/"
+   },
+   {
+    "label": "Charm list with prices (online amulet office)",
+    "url": "https://juyo.kandamyoujin.or.jp/"
+   },
+   {
+    "label": "Access",
+    "url": "https://www.kandamyoujin.or.jp/access/"
+   }
+  ],
+  "sources": [
+   "https://www.kandamyoujin.or.jp/english/",
+   "http://www.kandamyoujin.or.jp/infoblog/detail/?pid=116",
+   "https://www.kandamyoujin.or.jp/access/",
+   "http://www.kandamyoujin.or.jp/faq/",
+   "https://juyo.kandamyoujin.or.jp/",
+   "http://www.amanoya.jp/"
+  ]
+ },
+ "tmg": {
+  "tagline": "Tokyo's city hall: free 45th-floor observatories (202 m), Mt Fuji on clear mornings",
+  "about": [
+   "The Tokyo Metropolitan Government Building (Tocho) is the twin-towered city hall in West Shinjuku, designed by Kenzo Tange. Each tower has an observatory on the 45th floor, 202 m up. Both are free and need no booking, so it's the cheapest way to get a proper look at Tokyo from above.",
+   "You get a 360-degree view: the endless grid of Shinjuku and beyond, Tokyo Skytree and Tokyo Tower to the east, and on a clear day Mt Fuji to the west/south-west. Panels along the windows label what you're looking at. It isn't as high or as polished as Shibuya Sky, but it costs nothing and lines are usually short.",
+   "Each deck has a café and a souvenir shop. The South deck also has the 'Tocho Omoide Piano', a public piano decorated by Yayoi Kusama that anyone can play at set times."
+  ],
+  "november": "Optional on Tue 10 Nov after dinner in Omoide Yokocho (10 min walk): the South deck is open until 22:00, last entry 21:30 (North closes 2nd/4th Mondays, South 1st/3rd Tuesdays, so both are open that day). It was dropped from the morning to give Shinjuku Gyoen and Enoshima more time; Fuji views come from Enoshima, the Fuji tour and Shibuya Sky instead. November mornings are among the better times of year for Fuji because the air is cooler and drier, but haze or cloud still hides it on many days. Sunset is around 16:35.",
+  "highlights": [
+   "Mt Fuji on the western horizon, best right after opening at 09:30 before haze builds",
+   "Tokyo Skytree and Tokyo Tower on the east side, with the Shinjuku skyscraper cluster right below you",
+   "Yayoi Kusama-decorated 'Omoide Piano' on the South deck (play times 10:00–12:00, 14:00–16:00, 19:00–21:00)",
+   "The building itself: Kenzo Tange's twin towers seen from the plaza on the ground floor"
+  ],
+  "facts": {
+   "hours": "South Observatory 09:30–22:00 (last entry 21:30). North Observatory 09:30–17:30 (last entry 17:00; open until 22:00 on days the South deck is closed).",
+   "cost": "Free",
+   "time": "45 min–1 h",
+   "best_time": "09:30 opening on a clear morning for Fuji; South deck after dark for night views",
+   "booking": "Not needed",
+   "getting_there": "Tochomae Sta. (Toei Oedo line) exit A4, 1 min. From JR Shinjuku West exit, about 10–12 min on foot through the underground passage toward the government buildings. Take the dedicated observatory elevator from 1F of Main Building No. 1.",
+   "payment": "Entry free; café and gift shop take cards",
+   "closed": "Nov 2026, worked out from the official rules: North deck closed Mon 9 Nov and Tue 24 Nov; South deck closed Wed 4 Nov and Tue 17 Nov. Both open on Tue 10 Nov. Unscheduled closures happen for building inspections and bad weather, announced on X @tocho_tenbou."
+  },
+  "tips": [
+   "Check the sky before you leave the hotel. If Fuji isn't visible from Akihabara-area weather cams or the forecast is cloudy, the view will still be nice but don't expect Fuji.",
+   "Try the South deck first for Fuji; most guides say it faces Fuji a little better. On 10 Nov both decks are open, so you can do both if lines are short.",
+   "Elevators are express (under a minute). There can be a short queue at the bottom; going down sometimes takes longer than going up.",
+   "Window glare: put your phone lens right against the glass and cup your hand around it to cut reflections.",
+   "On weekends and holidays the 2F entrance is shut; on a Tuesday you can use either, just follow the 'Observatories' signs."
+  ],
+  "eat": [
+   {
+    "name": "CAFE & SHOP SOCOCOCO (North deck, 45F)",
+    "what": "Coffee or a light snack with the view; good if you skipped breakfast",
+    "price": "Not verified; café prices",
+    "where": "Inside the North Observatory",
+    "note": "09:30–17:30 (until 22:00 when the South deck is closed)"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official observatory guide (Japanese)",
+    "url": "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou"
+   },
+   {
+    "label": "GO TOKYO page",
+    "url": "https://www.gotokyo.org/en/tourists/info/observatory.html"
+   },
+   {
+    "label": "Closure notices on X",
+    "url": "https://x.com/tocho_tenbou"
+   }
+  ],
+  "sources": [
+   "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou",
+   "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai",
+   "https://www.gotokyo.org/en/tourists/info/observatory.html",
+   "https://www.lonelyplanet.com/japan/tokyo/attractions/tokyo-metropolitan-government-building/a/poi-sig/396717/356817"
+  ]
+ },
+ "nakano_broadway": {
+  "tagline": "1966 shopping mall turned otaku maze: 4 floors of Mandarake, figures, cards and retro toys",
+  "about": [
+   "Nakano Broadway is an ageing 1960s shopping complex with flats on top and about 200 small shops on B1–4F. Over the decades it filled up with collectors' shops, and now it's one of Tokyo's best places for second-hand anime, manga, figures, trading cards, vintage toys and idol goods. It feels much more local and cramped than Akihabara, and that's the appeal.",
+   "The anchor is Mandarake, which runs around 30 separate specialist shops spread across 1F–4F: one for manga, one for figures, one for cel art, one for cards, one for cosplay, and so on. Between them are independent shops selling watches, cameras, retro games and odd collectibles.",
+   "It's a 5-minute walk from JR Nakano Station through the covered Nakano Sun Mall arcade, so you can get here from Shinjuku in about 5 minutes by train."
+  ],
+  "november": "Tue 10 Nov: a weekday, so the corridors are calmer than on weekends. All indoor, so weather doesn't matter. You arrive at 14:00, after lunch, when all Mandarake shops (12:00–20:00) are open.",
+  "highlights": [
+   "Mandarake Honten (main store, 3F): huge stock of used manga, art books and doujinshi",
+   "Mandarake's specialist shops on 2F–4F: vintage toys, figures, anime cels, cards; walk every corridor, shops are tiny",
+   "Daily Chico (B1): the famous very tall soft-serve cone with several flavours stacked up",
+   "Card shops: Kaikai Kiki CARD STATION (3F) and Card Shop Megaton Punch (1F, Pokemon/One Piece, opens 13:00)",
+   "Glass cases of rare figures and luxury watches on 1F/3F, worth a look even if you're not buying"
+  ],
+  "facts": {
+   "hours": "Building shops roughly 10:00–20:00 (varies by shop). Mandarake shops 12:00–20:00 daily.",
+   "cost": "Free to enter. Used manga volumes often from about $0.65–3 (¥100–500); rare figures and cels run into hundreds of dollars.",
+   "time": "2–3 h",
+   "best_time": "Weekday from 12:00, when Mandarake opens",
+   "booking": "Not needed",
+   "getting_there": "JR Nakano Sta. (Chuo/Sobu line, also Tozai line) North exit → straight through Nakano Sun Mall arcade, 5 min walk. Address: 5-52-15 Nakano.",
+   "payment": "Mandarake takes cards; many small independent shops are cash only",
+   "closed": "Open daily (individual small shops have their own days off)"
+  },
+  "tips": [
+   "Don't arrive before noon expecting to shop: most Mandarake doors open at 12:00. Eat first, or come at 12:00 sharp.",
+   "Pick up a Mandarake floor map (or check the floor guide on their site). The shops have names like 'Special 1–9' and 'Honten', and it's easy to miss whole sections.",
+   "Prices are on the items and fixed; no haggling. Condition grades are written on the tags (A/B etc.).",
+   "Photos are generally not allowed inside Mandarake shops; ask before taking any.",
+   "Tax-free: if one shop's total that day is $32 (¥5,000) or more (before tax), bring your passport. From 1 Nov 2026 you pay full price and get the tax back at departure (KIX customs check before you drop your bags).",
+   "Carry cash for the smaller shops and the B1 food stalls."
+  ],
+  "eat": [
+   {
+    "name": "Daily Chico (B1)",
+    "what": "The tall multi-flavour soft-serve; also very cheap kake udon",
+    "price": "Udon was $1.25 (¥200) on the Broadway site; ice-cream price not verified, check the board",
+    "where": "Nakano Broadway B1",
+    "note": "10:00–20:30, open daily; info from the Broadway site, check prices on the day"
+   },
+   {
+    "name": "Tezukuri Tenshin Mata Ashita (B1)",
+    "what": "Handmade shumai, big pork buns and gyoza; takeaway with a small eat-in space",
+    "price": "Cheap; not verified",
+    "where": "Nakano Broadway B1",
+    "note": "11:00–19:00, closed Sundays; closes early if sold out"
+   },
+   {
+    "name": "Tempura Shinjuku Tsunahachi, Nakano Marui",
+    "what": "Proper sit-down tempura set (prawns, fish, vegetables, rice, miso soup)",
+    "price": "Not verified; Tsunahachi lunch sets average about $16 (¥2,500) at other branches",
+    "where": "Nakano Marui 5F, 3-34-28 Nakano, south side of Nakano Sta.",
+    "note": "11:00–21:00"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Nakano Broadway official",
+    "url": "https://nakano-broadway.com/"
+   },
+   {
+    "label": "Mandarake Nakano (floor guide)",
+    "url": "https://www.mandarake.co.jp/dir/nkn/"
+   }
+  ],
+  "sources": [
+   "https://nakano-broadway.com/access/",
+   "https://www.mandarake.co.jp/dir/nkn/",
+   "https://nakano-broadway.com/2020/01/%e3%83%87%e3%82%a4%e3%83%aa%e3%83%bc%e3%83%81%e3%82%b3/",
+   "https://nakano-broadway.com/2026/06/megapunch/",
+   "https://nakano-broadway.com/2025/11/kaikai-kiki-card-station/",
+   "https://www.gotokyo.org/en/spot/72/index.html",
+   "https://www.tunahachi.co.jp/store/index.html",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html"
+  ]
+ },
+ "kinokuniya": {
+  "tagline": "Tokyo's landmark bookstore: Japanese manga and light novels on 8F, English ones nearby",
+  "about": [
+   "Kinokuniya's Shinjuku Main Store is a historic 1964 building right by Shinjuku's East exit, with books on 1F–8F. After a full renovation it reopened in January 2023, and Kinokuniya marks its 100th anniversary this year. For a manga fan, the key floor is 8F, which is all comics (manga) plus DVD/Blu-ray.",
+   "Important: the big English and foreign-language store isn't in this building. 'Books Kinokuniya Tokyo' is on 6F of Takashimaya Times Square (South Building), by Shinjuku's New South exit, about 10 min walk away. It covers a whole floor of books in English and other languages, plus Japanese-learning materials. The Main Store's 7F has only a smaller foreign-books section, next to language and dictionary books.",
+   "Floors at the Main Store: 1F new releases and magazines, 2F literature and paperbacks, 3F business and humanities, 4F picture books, practical books and maps/guides, 5F computing, architecture and art books, 6F medicine and science, 7F languages, dictionaries and foreign books, 8F comics and DVD."
+  ],
+  "november": "Tue 10 Nov, ~11:40 straight from Shinjuku Gyoen: weekday late morning, calm. Both stores are open (English store 10:30–19:30); start with the English store, then the Main Store 8F.",
+  "highlights": [
+   "Books Kinokuniya Tokyo (Takashimaya Times Square 6F): English-translated light novels and manga (Yen Press, Seven Seas, J-Novel Club and others)",
+   "Main Store 8F comics floor: new manga, light novels and special editions with store bonuses (tokuten)",
+   "5F art books: anime artbooks and illustration collections",
+   "4F maps and guidebooks, if you want a paper map of Kyoto"
+  ],
+  "facts": {
+   "hours": "Main Store 10:00–21:00. Books Kinokuniya Tokyo (English books) 10:30–19:30.",
+   "cost": "Free to browse. New manga volumes usually about $3.50–5 (¥550–800).",
+   "time": "45 min – 1 h (English store first, then the Main Store 8F)",
+   "best_time": "Weekday afternoon",
+   "booking": "Not needed",
+   "getting_there": "English store: Takashimaya Times Square South Building 6F, 3–5 min from the Odakyu/New South exit side. Main Store: Shinjuku 3-17-7, by JR Shinjuku East exit, ~10 min walk. Omoide Yokocho is ~8–10 min from the Main Store via the East-West free passage.",
+   "payment": "Cards and IC cards accepted",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "If English books are your goal, go to Books Kinokuniya Tokyo first, because it closes at 19:30. The Main Store is open until 21:00.",
+   "Tax-free counters: Main Store 1F and 7F; English store 6F. You need $32 (¥5,000)+ (before tax) in one store on one day, plus your passport. From 1 Nov 2026 you pay the full price and the tax is refunded after a customs check at departure. At KIX, do the check before you drop your bags and keep the books with you.",
+   "Books are heavy: 10 manga volumes weigh about 2 kg. Your return cabin limit is 10 kg total, so plan to put books in the 32 kg checked bag.",
+   "Use the in-store KINO Navi search terminals (or the website stock search) to find which floor and shelf a title is on.",
+   "Japanese manga is shrink-wrapped; ask staff if you want to see a sample copy."
+  ],
+  "eat": [
+   {
+    "name": "Tempura Shinjuku Tsunahachi Honten Bekkan",
+    "what": "Tempura set with prawns, fish, vegetables and kakiage; a Shinjuku classic since 1924",
+    "price": "Lunch average $16 (¥2,500) until 15:00; dinner average $32 (¥5,000)",
+    "where": "TRES Shinjuku 6F/B1F, Shinjuku 3-28-4, about 3 min from the Main Store",
+    "note": "11:00–22:00. The original main shop is closed for rebuilding until autumn 2028, so go to this annex."
+   },
+   {
+    "name": "Tsunahachi, Takashimaya Times Square 13F",
+    "what": "Same tempura, in the same building as the English bookstore",
+    "price": "Not verified; similar to the annex",
+    "where": "Takashimaya Times Square 13F",
+    "note": "Mon–Thu & Sun 11:00–22:00, Fri–Sat until 23:00"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Main Store (official)",
+    "url": "https://store.kinokuniya.co.jp/store/shinjuku-main-store/"
+   },
+   {
+    "label": "Main Store floor guide",
+    "url": "https://store.kinokuniya.co.jp/floorguide/shinjuku-main-store/"
+   },
+   {
+    "label": "Books Kinokuniya Tokyo (English books)",
+    "url": "https://store.kinokuniya.co.jp/store/books-kinokuniya-tokyo/"
+   },
+   {
+    "label": "Kinokuniya tax-free info",
+    "url": "https://store.kinokuniya.co.jp/event/taxfree-stores/"
+   }
+  ],
+  "sources": [
+   "https://store.kinokuniya.co.jp/store/shinjuku-main-store/",
+   "https://store.kinokuniya.co.jp/floorguide/shinjuku-main-store/",
+   "https://store.kinokuniya.co.jp/store/books-kinokuniya-tokyo/",
+   "https://store.kinokuniya.co.jp/event/taxfree-stores/",
+   "https://www.ryutsuu.biz/store/p021614.html",
+   "https://www.tunahachi.co.jp/store/1.html",
+   "https://www.tunahachi.co.jp/store/53.html",
+   "https://www.tunahachi.co.jp/store/index.html",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html"
+  ]
+ },
+ "omoide_yokocho": {
+  "tagline": "Post-war alley of tiny skewer counters and cheap diners beside Shinjuku's tracks",
+  "about": [
+   "Omoide Yokocho ('Memory Lane') started as a black market in the late 1940s, right next to the JR tracks on Shinjuku's west side. Today about 80 shops, around 60 of them food and drink, are packed into a few narrow lanes. Many buildings are still the original post-war shacks, and some shops are run by the second or third generation.",
+   "Most places are tiny counters for 8–20 people, grilling yakitori (chicken skewers) and motsuyaki (pork offal skewers) over charcoal. Hōraiya, open since 1947, is said to have started the alley's motsuyaki. You squeeze onto a stool, order a few skewers and a drink (tea or a soft drink is fine), and leave after 30–60 minutes. It's for a quick bite and a drink, not a long dinner.",
+   "It's crowded and very photogenic at night, with lanterns, smoke and noise. Prices are fair for Tokyo if you choose places with Japanese menus and prices on the wall."
+  ],
+  "november": "Tue 10 Nov, ~19:45 after Kinokuniya: dark (sunset about 16:35) and cool, around 10–15°C. Weekday evening, busy but Gifuya turns tables fast. The alley's winter lights usually go up around 21 Nov, after your visit.",
+  "highlights": [
+   "Gifuya at the alley entrance: cheap ramen, gyoza and fried rice — your dinner stop",
+   "Kabuto: tiny eel (unagi) counter since 1948 that grills every part of the eel. Order the 'hitotōri' set, max 3 drinks",
+   "Kikuya (since 1957): motsuyaki skewers with long-kept tare sauce or special salt",
+   "Hōraiya (Daiichi Hōraiya): opened 1947, the alley's first motsuyaki shop",
+   "Walk all the lanes (Omote-dori, Naka-dori, Yanagi-dori) under the lanterns, then out under the Ōgādo rail bridge"
+  ],
+  "facts": {
+   "hours": "Varies by shop. Most yakitori counters open 15:00–17:00 until 23:00–24:00; a few (Gifuya, Kameya soba) open from morning.",
+   "cost": "Gifuya ramen or fried rice about $4.50–6 (¥700–950); skewers about $0.85–2.50 (¥132–400) each. Some counters add a seat charge or small appetiser (otōshi).",
+   "time": "45 min – 1 h",
+   "best_time": "After dark for the lanterns; weekday evenings",
+   "booking": "Not needed (walk in; queue if full)",
+   "getting_there": "JR Shinjuku West exit → turn right (north) along the tracks, 1–2 min. From Kinokuniya (east side), walk through the station's East-West free passage or under the Ōgādo bridge, about 8–10 min. Address: Nishi-Shinjuku 1-2.",
+   "payment": "Many shops are cash only (Gifuya is cash only). Bring about $15 (¥2,500) in cash.",
+   "closed": "Alley open daily; individual shops have their own days off (e.g. Kabuto closed Sun & holidays)"
+  },
+  "tips": [
+   "Not drinking is fine: order oolong-cha (oolong tea) or a soft drink — it counts for any '1 drink + 1 food' rule. Gifuya (ramen, gyoza) at the alley entrance has no such rule.",
+   "Bring cash. Ask 'Kādo daijōbu?' before sitting down if you want to pay by card.",
+   "Look for prices on the wall or menu before you sit. Skip the few stalls with only English laminated photo menus and touts outside; they tend to be priced for tourists.",
+   "Some shops have rules: a seat charge or otōshi (a small appetiser you're charged for), 1 food + 1 drink per person, or a 90-minute limit. Kabuto serves only its set course and max 3 drinks. It's normal, not a scam.",
+   "Shops on Naka-dori don't have their own toilets; there's a shared public toilet. Go before it gets busy.",
+   "No smoking in the lanes. Tripods and flash are banned; don't photograph people eating inside without asking. Snap the lantern lanes from the street.",
+   "Solo is easy: counters suit one person. Order a few skewers at a time ('negima' chicken and leek, 'tsukune' meatball, 'tan' tongue), shio (salt) or tare (sauce)."
+  ],
+  "eat": [
+   {
+    "name": "Gifuya",
+    "what": "Your dinner pick: cheap Chinese-Japanese diner with ramen (miso, shoyu, shio, extra spicy), gyoza and fried rice; no drinking required",
+    "price": "Gyoza $2.85 (¥450), fried rice $4.40 (¥700)",
+    "where": "Nishi-Shinjuku 1-2-1, at the alley entrance",
+    "note": "09:00–01:00 daily, cash only (Oct 2025 info)"
+   },
+   {
+    "name": "Motsuyaki Kikuya",
+    "what": "Motsuyaki skewers (shio or tare), motsu nikomi stew, homemade croquettes",
+    "price": "Skewers $0.85 (¥132) each; stew $3.15 (¥495)",
+    "where": "Nishi-Shinjuku 1-2-4, in the alley",
+    "note": "15:00–23:30, irregular days off; cash/PayPay; 60 seats, so it's the easiest to get into (Oct 2024 info)"
+   },
+   {
+    "name": "Unagi Kabuto",
+    "what": "Eel skewers: kabayaki, fin (hire), liver (rebā). Comes as a set, max 3 drinks",
+    "price": "$2.20–2.55 (¥350–400) per skewer (2021 prices; likely higher now)",
+    "where": "Nishi-Shinjuku 1-2-11",
+    "note": "13:00–20:00, closed Sun & holidays, cash only, 11 seats; often a queue, so go before 18:30"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Omoide Yokocho official",
+    "url": "https://shinjuku-omoide.com/"
+   },
+   {
+    "label": "First-timer guide (Japanese)",
+    "url": "https://shinjuku-omoide.com/featured/feature01"
+   },
+   {
+    "label": "Shop list",
+    "url": "https://shinjuku-omoide.com/shop_name"
+   }
+  ],
+  "sources": [
+   "https://shinjuku-omoide.com/",
+   "https://shinjuku-omoide.com/featured/feature01",
+   "https://shinjuku-omoide.com/shooting",
+   "https://shinjuku-omoide.com/shop/kikuya",
+   "https://shinjuku-omoide.com/shop/kabuto",
+   "https://shinjuku-omoide.com/shop/gifuya",
+   "https://shinjuku-omoide.com/shop/horaiya1",
+   "https://shinjuku-omoide.com/news/info/6459",
+   "https://atlasobscura.com/places/omoide-yokocho",
+   "https://nightlifetokyo.com/guides/omoide-yokocho-shinjuku-guide"
+  ]
+ },
+ "shibuya_crossing": {
+  "tagline": "The world's busiest pedestrian scramble: up to ~3,000 people cross at once from five sides",
+  "about": [
+   "When the lights turn red for every car at once, all five crosswalks in front of Shibuya Station fill at the same time and people walk in every direction, diagonally too. It takes about a minute, and then the traffic comes back. It is free, there is nothing to book, and it is the one sight that makes Tokyo feel like Tokyo in the movies.",
+   "The fun is doing it twice: once down on the street, in the crowd, and once from above, where you can see the pattern of the crowd. Shibuya Sky was dropped from the plan, so use the free view from the station corridor by the 'Myth of Tomorrow' mural for the overhead look.",
+   "Next to the crossing is the Hachiko statue, the loyal dog who waited at this station for his owner for about 10 years after the owner died. It is the classic meeting point, and on most days there is a short line of people waiting to take a photo with it."
+  ],
+  "november": "Planned for Mon 9 Nov at ~15:05, before the evening rush, so it's busy but not packed. The famous wall-to-wall crowd and the neon come after dark; you head back to the hotel before then (Shibuya Sky was dropped).",
+  "highlights": [
+   "Cross diagonally on one green, then cross back on the next: each scramble lasts only about a minute",
+   "Hachiko statue just outside the Hachiko exit, where the Shibuya meet-up tradition started",
+   "Free overhead view from the station corridor by Taro Okamoto's mural 'Myth of Tomorrow'",
+   "MAG8 rooftop on MAGNET by SHIBUYA109, right above the crossing: $11.40 (¥1,800) with one drink",
+   "The giant screens on Q-Front and the buildings around it, best after dark"
+  ],
+  "facts": {
+   "hours": "Always open (it's a public street)",
+   "cost": "Free. MAG8 rooftop viewpoint $11.40 (¥1,800) incl. 1 drink, 10:00–22:00, last entry 21:30",
+   "time": "15–20 min",
+   "best_time": "After dark (18:00–21:00) for the neon and the biggest crowds; weekday mornings are calmer",
+   "booking": "Not needed",
+   "getting_there": "Shibuya Sta. (Ginza line). Follow the signs to the Hachiko exit (ハチ公口), 3–5 min walk from the Ginza line platform",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Don't stop in the middle of the crossing to film for long. The light changes quickly and taxis start moving. Film from the curb, then walk across.",
+   "For the overhead shot without paying, go up into the station to the long glass corridor beside the 'Myth of Tomorrow' mural (between the JR and Keio Inokashira lines). The windows look straight down at the crossing.",
+   "Today's route leaves the crossing up Koen-dori to Parco (~5–7 min uphill), so cross toward the Tsutaya/Q-Front corner last.",
+   "Shibuya is a pickpocket-light city, but in the crowd keep your phone in your hand or a front pocket. Most phone losses here happen when people set phones down to film.",
+   "Come back after Shibuya Sky (~17:30). It's dark by then, the screens are lit, and the crowd is at its peak."
+  ],
+  "eat": [
+   {
+    "name": "Ichiran Shibuya",
+    "what": "Tonkotsu ramen in a solo booth. You tick your preferences on a paper form (richness, garlic, spice). Add a kaedama noodle refill for $1.30 (¥210).",
+    "price": "$7.50 (¥1,180) for the ramen",
+    "where": "B1F, Iwamoto Bldg, Jinnan 1-22-7, about 5 min walk north of the crossing",
+    "note": "Official store page lists it as open 24 hours (it closes for short maintenance windows). Ticket machine at the entrance."
+   },
+   {
+    "name": "Uobei Shibuya Dogenzaka (魚べい)",
+    "what": "Cheap conveyor sushi: order on a touch screen, plates shoot out on a 'bullet' track to your seat",
+    "price": "most plates about $0.70–1.40 (¥110–220), approx.; a filling meal is about $8–12",
+    "where": "Dogenzaka 2-29-11, 5 min from the Hachiko exit",
+    "note": "About 11:00–23:00 daily per third-party listings (unverified). Evening queue; take a ticket at the machine by the door"
+   },
+   {
+    "name": "Shibuya Yokocho (RAYARD MIYASHITA PARK South 1F)",
+    "what": "A food hall of ~19 small stalls with regional Japanese food: gyoza, yakitori, karaage, ramen, Okinawa and Kyushu dishes",
+    "price": "Varies by stall",
+    "where": "~3 min walk from Shibuya Station, along the tracks toward Harajuku",
+    "note": "Daily 11:00–23:00 for most stalls (some until 05:00). No reservation needed. Good for dinner after Shibuya Sky."
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "MAG8 rooftop (MAGNET by SHIBUYA109)",
+    "url": "https://magnetbyshibuya109.jp/shop/shibuya-mag8/"
+   },
+   {
+    "label": "Ichiran Shibuya",
+    "url": "https://ichiran.com/shop/tokyo/shibuya/"
+   },
+   {
+    "label": "Shibuya Yokocho",
+    "url": "https://shibuya-yokocho.com/info/"
+   }
+  ],
+  "sources": [
+   "https://magnetbyshibuya109.jp/shop/shibuya-mag8/",
+   "https://magnetbyshibuya109.jp/",
+   "https://ichiran.com/shop/tokyo/shibuya/",
+   "https://shibuya-yokocho.com/info/"
+  ]
+ },
+ "shibuya_parco": {
+  "tagline": "Fashion mall whose 6F 'Cyberspace Shibuya' is Tokyo's densest game & anime shop floor",
+  "about": [
+   "Parco is a big, stylish department store, but you're here for one floor. 6F is called CYBERSPACE SHIBUYA, and it packs nine pop-culture shops next to each other: Nintendo TOKYO, Pokémon Center Shibuya, JUMP SHOP, CAPCOM STORE TOKYO, SEGA STORE TOKYO, THE JOJO WORLD, the Godzilla Store, THE GUEST cafe and YEN TOWN MARKET.",
+   "Nintendo TOKYO is Nintendo's own official shop: Mario, Zelda, Animal Crossing and Splatoon goods you won't find at regular toy shops. Pokémon Center Shibuya is one of the biggest Pokémon shops in Tokyo. JUMP SHOP sells One Piece, Jujutsu Kaisen, Naruto and Dragon Ball merch. Capcom covers Monster Hunter, Street Fighter and Resident Evil.",
+   "6F opens an hour before the rest of the mall (10:00 vs 11:00), but the plan's 13:40 arrival is after both open. On a Monday afternoon you should be able to walk around without the weekend crowds."
+  ],
+  "november": "Mon 9 Nov, 13:40, a weekday. Parco itself only publishes crowd warnings for weekends and holidays, so this is the calm slot. Expect Christmas and holiday goods to be arriving in the shops by mid-November.",
+  "highlights": [
+   "Nintendo TOKYO: Japan-only Mario, Zelda and Splatoon goods, plus playable demos of new Switch games",
+   "Pokémon Center Shibuya: Shibuya-exclusive plush and the Mewtwo-in-a-tank display at the entrance",
+   "JUMP SHOP: One Piece, Jujutsu Kaisen, Dragon Ball and other Shonen Jump series in one place",
+   "CAPCOM STORE TOKYO: Monster Hunter, Street Fighter, Resident Evil; SEGA STORE: Sonic, Yakuza/Like a Dragon",
+   "THE JOJO WORLD and the Godzilla Store, both rare single-franchise shops"
+  ],
+  "facts": {
+   "hours": "6F (Nintendo, Pokémon etc.) 10:00–21:00. Rest of the mall 11:00–21:00, restaurants 11:30–23:00 (7F 11:00–23:00)",
+   "cost": "Free to enter",
+   "time": "1–1.5 h",
+   "best_time": "At 10:00 on a weekday; avoid weekend afternoons",
+   "booking": "Not needed for entry",
+   "getting_there": "Shibuya Sta. → up Koen-dori, 5–7 min walk from the scramble (Udagawacho 15-1)",
+   "payment": "Cards and IC cards accepted in the 6F shops. Tax-free shops are marked TAX FREE.",
+   "closed": "Open daily (no closures announced for 8–17 Nov 2026)"
+  },
+  "tips": [
+   "Before 11:00 the 6F shops are reached only by a designated staircase. It opens at 09:30 and you queue up it toward 6F; the elevators don't stop at 6F before 10:00. Follow the 6F signs or ask staff at the entrance.",
+   "Until about 11:15 the escalators and elevators between 6F and the other floors don't run. To leave early, take the stairs down or exit via the 1F main entrance.",
+   "Popular Pokémon card packs and new releases are often limited per person or sold out. Don't build the visit around them.",
+   "From 1 Nov 2026 Japan's tax-free system changed: you pay the full price, show your passport, and get the 10% back later. It only applies if you spend $31.60 (¥5,000) excl. tax or more in one shop in one day. You then have to show the unopened goods at the customs kiosk at Kansai Airport before you check in your bags.",
+   "Parcels get bulky fast. Your suitcase goes to Kyoto by Yamato on Wed 11 Nov evening, so plan your bag space and don't buy big boxed figures here."
+  ],
+  "eat": [
+   {
+    "name": "Jikasei MENSHO (Parco B1F)",
+    "what": "Modern ramen from a well-known Tokyo ramen group",
+    "price": "Price not checked",
+    "where": "B1F 'Chaos Kitchen' food floor in the same building",
+    "note": "Opens 11:00 (11:00–23:00), earlier than most of B1F"
+   },
+   {
+    "name": "Udon Oniyanma (Parco B1F)",
+    "what": "Cheap, fast Sanuki udon",
+    "price": "Price not checked; it's a budget chain",
+    "where": "B1F, same building",
+    "note": "Weekdays 11:00–21:00"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Shibuya Parco 6F shop list",
+    "url": "https://shibuya.parco.jp/floor/detail/?f=6f"
+   },
+   {
+    "label": "6F hours & entry method",
+    "url": "https://shibuya.parco.jp/pnews/detail/?id=31525"
+   },
+   {
+    "label": "Japan tax-free refund system (Japan Tourism Agency)",
+    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+   }
+  ],
+  "sources": [
+   "https://shibuya.parco.jp/page/hours/",
+   "https://shibuya.parco.jp/floor/detail/?f=6f",
+   "https://shibuya.parco.jp/pnews/detail/?id=31525",
+   "https://shibuya.parco.jp/pnews/detail/?id=31304",
+   "https://shibuya.parco.jp/pnews/detail/?id=33630",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+  ]
+ },
+ "meiji_jingu": {
+  "tagline": "Tokyo's grand Shinto shrine to Emperor Meiji, set in a 70-hectare planted forest",
+  "about": [
+   "Meiji Jingu (1920) honours Emperor Meiji and Empress Shoken, who led Japan's modernisation in the late 1800s. The shrine sits in a dense, planted 70-hectare forest grown from trees donated from all over Japan, right next to Harajuku Station. A minute after the gate, the city noise drops away and you're walking on wide gravel paths under tall trees.",
+   "From the Harajuku entrance it's about 10 minutes on foot to the main shrine. On the way you pass a wall of decorated sake barrels donated by brewers, and opposite them barrels of French Burgundy wine, a nod to the Emperor's taste for Western food and wine. The main shrine buildings, rebuilt in 1958 after wartime bombing, are plain cypress wood with green copper roofs, set around a large courtyard.",
+   "It's an active shrine. You may see a Shinto wedding procession crossing the courtyard, or families bringing children in kimono for Shichi-Go-San blessings in November."
+  ],
+  "november": "Mon 9 Nov, around 11:10: Shichi-Go-San season (children aged 3, 5 and 7 in kimono). On a weekday expect a few families, not crowds. The forest is mostly evergreen, so don't expect big autumn colour here. The famous ginkgo avenue is at Meiji Jingu Gaien, a separate site 2 km east, and usually peaks late Nov–early Dec. Gates close at 16:10 in November.",
+  "highlights": [
+   "The Ōtorii: 12 m tall, Japan's largest wooden myōjin-style torii, on the approach to the main shrine",
+   "Sake barrel wall (kazaridaru) and the Burgundy wine barrels opposite, on the main approach",
+   "Main shrine courtyard and the 'Meoto Kusu', two camphor trees joined by a sacred rope, a symbol of happy marriage",
+   "Inner Garden (Gyoen): quiet pond garden and Kiyomasa's Well, a famous spring",
+   "Chrysanthemum show along the main approach. Usually held late Oct–about 23 Nov, but 2026 dates not confirmed"
+  ],
+  "facts": {
+   "hours": "Grounds open at sunrise and close at sunset: November 06:10–16:10. Inner Garden (Gyoen) 09:00–16:00 (Nov–Feb). Meiji Jingu Museum 10:00–16:30 (last entry 16:00).",
+   "cost": "Shrine free. Inner Garden $3.20 (¥500) maintenance fee. Museum $6.30 (¥1,000).",
+   "time": "1 h for the shrine; 1.5–2 h with the Inner Garden",
+   "best_time": "Early morning for quiet; weekday midday is fine",
+   "booking": "Not needed",
+   "getting_there": "JR Harajuku Sta. (Yamanote line), 1 min to the south entrance; or Meiji-jingumae Sta. (Chiyoda/Fukutoshin lines) exit 2. Then about 10 min walk to the main shrine. From Shibuya Parco about 20–25 min on foot.",
+   "payment": "Restaurants and gift shop take cards; the amulet office, prayer hall and goshuin counter are cash only",
+   "closed": "Shrine open daily. The Museum is closed on Thursdays, so it's open on your planned day (Mon 9 Nov)."
+  },
+  "tips": [
+   "Bow once before passing under each torii and walk on the side of the path, not the centre (the centre is for the gods).",
+   "At the chōzuya water basin: ladle in right hand, rinse left hand, switch, rinse right, pour a little into your cupped left hand to rinse your mouth (don't drink from the ladle), then tip the ladle up so the water runs down the handle.",
+   "To pray: drop a coin in the box, bow twice, clap twice, pray, bow once.",
+   "No photos in front of the main shrine where people are praying, and none of the amulet office. Photos are fine elsewhere.",
+   "Eating and drinking only in designated areas, and there's no luggage storage inside, so come without big bags.",
+   "Meiji Jingu's omikuji (fortune slips) are poems by the Emperor and Empress, with English translations available. A nice, unusual souvenir."
+  ],
+  "eat": [
+   {
+    "name": "Forest Terrace Meiji Jingu: Noodle & Rice Bowl",
+    "what": "Prawn tempura soba/udon, beef curry, ramen. Quick, simple lunch inside the grounds",
+    "price": "Prawn tempura soba $7.60 (¥1,200); beef curry $5.70 (¥900); kake soba $4.75 (¥750)",
+    "where": "Forest Terrace, inside the grounds",
+    "note": "10:00 to gate closing (last order 30 min before)"
+   },
+   {
+    "name": "Restaurant Yoyogi (Forest Terrace)",
+    "what": "Sit-down: autumn set 'Aki no Mikaku Gozen' (until 24 Nov), tendon, katsu-don, matcha with sweets",
+    "price": "Autumn set $20.90 (¥3,300); tendon $12 (¥1,900); matcha + sweet $6.25 (¥990)",
+    "where": "Forest Terrace, inside the grounds",
+    "note": "11:00 to gate closing"
+   },
+   {
+    "name": "CAFE Mori no Terrace",
+    "what": "Coffee, matcha latte, sandwiches, cake",
+    "price": "Coffee $3.20 (¥500); matcha latte $4.10 (¥650)",
+    "where": "Just inside the Harajuku entrance",
+    "note": "09:00 to gate closing; no reservations"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.meijijingu.or.jp/en/"
+   },
+   {
+    "label": "Opening hours",
+    "url": "https://www.meijijingu.or.jp/en/visit/"
+   },
+   {
+    "label": "Forest Terrace restaurants",
+    "url": "https://www.meijikinenkan.gr.jp/forestterrace/"
+   }
+  ],
+  "sources": [
+   "https://www.meijijingu.or.jp/en/visit/",
+   "https://www.meijijingu.or.jp/en/whattosee/museum/",
+   "https://www.meijijingu.or.jp/en/whattosee/garden/",
+   "https://www.meijijingu.or.jp/en/qa/",
+   "https://www.meijijingu.or.jp/guide/",
+   "https://www.meijijingu.or.jp/news/",
+   "https://www.mlit.go.jp/tagengo-db/common/001552044.pdf",
+   "https://www.enjoytokyo.jp/article/110887/",
+   "https://www.meijikinenkan.gr.jp/forestterrace/facility/nodlerice.html",
+   "https://www.meijikinenkan.gr.jp/forestterrace/facility/yoyogi.html",
+   "https://www.meijikinenkan.gr.jp/forestterrace/facility/moricafe.html"
+  ]
+ },
+ "takeshita": {
+  "tagline": "Harajuku's 350 m pedestrian lane of crepes, kawaii fashion, gacha and candy",
+  "about": [
+   "Takeshita-dori is a narrow, packed shopping street that starts right opposite JR Harajuku Station's Takeshita exit and runs downhill to Meiji-dori. It has been the centre of Tokyo teen street fashion since the 1970s–80s, and today it's a mix of cheap trendy clothes, character shops, candy, crepe stands and animal cafés.",
+   "Come for the sugar and the people-watching, not serious shopping. Get a whipped-cream crepe (Harajuku crepes started here with Marion Crepes in 1976), look at the outfits, and dip into a gacha (capsule toy) shop or the huge Daiso 100-yen store.",
+   "It's loud, crowded and fun for about 45 minutes. From the bottom end you can carry on to Omotesando's tree-lined avenue, Kiddy Land toy store and Laforet."
+  ],
+  "november": "Mon 9 Nov, around 12:20 (lunchtime, the busiest hour): a weekday, so busy but moving, with school trip groups common in autumn. Weekends are much worse. Cool and pleasant for walking.",
+  "highlights": [
+   "A crepe from Marion Crepes, the 1976 original (autumn Marron Nut Mont Blanc $5.25 (¥830)), or another crepe stand",
+   "Totti Candy Factory (2F, 1-16-5): giant rainbow cotton candy",
+   "Daiso Harajuku (1-19-24): big 100-yen store, good for cheap gifts and travel bits",
+   "Capsule Lab gacha shops (several branches on the street) and the Sanrio shop (1-16-4)",
+   "Kiddy Land on Omotesando (6-1-9 Jingumae): five floors of character toys (Snoopy, Ghibli, Sanrio, Pokemon)"
+  ],
+  "facts": {
+   "hours": "Shops roughly 10:00/11:00–20:00. Street is pedestrian-only 11:00–18:00. Kiddy Land 11:00–20:00.",
+   "cost": "Free; crepes about $4–6 (¥600–900)",
+   "time": "45 min–1 h (plus 30–45 min for Kiddy Land)",
+   "best_time": "Weekday before 13:00; avoid weekend afternoons",
+   "booking": "Not needed",
+   "getting_there": "JR Harajuku Sta. (Yamanote line) Takeshita exit, directly across the road. From Meiji Jingu's Harajuku gate, 2–3 min.",
+   "payment": "Most shops take cards; some food stands are cash or IC card only",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Keep left. The shopping street association asks everyone to walk on the left and loop round because it gets so packed.",
+   "Street touts are banned. If someone approaches you with a catalogue or tries to shake your hand, don't stop, don't answer, don't take anything.",
+   "Eat your crepe next to the stand. Walking while eating is frowned on, and there are few bins, so keep your wrapper until you find one.",
+   "There's a Harajuku tourist information centre at 1-19-11 (Harajuku Ash 1F), near the top of the street.",
+   "Togo Shrine is a minute off the street. A quiet spot to sit down if the crowd gets too much.",
+   "If you're shopping for makeup, @cosme Tokyo is at the bottom of the street on Meiji-dori, so finish Takeshita there."
+  ],
+  "eat": [
+   {
+    "name": "Marion Crepes (Takeshita-dori)",
+    "what": "Classic Harajuku whipped-cream crepe; autumn Marron Nut Mont Blanc",
+    "price": "Marron Nut Mont Blanc $5.25 (¥830); most crepes about $4–6",
+    "where": "Jingumae 1-16-5, Jeunesse Bldg 1F, middle of the street",
+    "note": "Also a branch in Cute Cube Harajuku 1F"
+   },
+   {
+    "name": "Strawberry Fetish",
+    "what": "Ichigo-ame: fresh strawberries in a crunchy candy shell on a stick",
+    "price": "Not verified",
+    "where": "Three shops on the street (1-16-5 and by the station at 1-7-3)",
+    "note": "Eat it on the spot"
+   },
+   {
+    "name": "Ippudo Harajuku Takeshita-dori",
+    "what": "Tonkotsu ramen if you need a real meal",
+    "price": "Not verified",
+    "where": "Jingumae 1-19-9 B1F, near the top of the street",
+    "note": ""
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Takeshita-dori official (map & shops)",
+    "url": "https://www.takeshita-street.com/"
+   },
+   {
+    "label": "Kiddy Land Harajuku",
+    "url": "https://www.kiddyland.co.jp/harajuku/"
+   },
+   {
+    "label": "Marion Crepes",
+    "url": "https://www.marion.co.jp/"
+   }
+  ],
+  "sources": [
+   "https://www.takeshita-street.com/",
+   "https://www.takeshita-street.com/shop.html",
+   "https://www.kiddyland.co.jp/harajuku/",
+   "https://www.marion.co.jp/",
+   "https://www.marion.co.jp/store/tokyo/"
+  ]
+ },
+ "cosme": {
+  "tagline": "Japan's top beauty-review site as a 3-floor shop: ranked bestsellers, testers",
+  "about": [
+   "@cosme is Japan's main cosmetics review website, and @cosme TOKYO is its flagship store, right outside JR Harajuku Station. Products are arranged by their live sales and review rankings, so you can see at a glance what Japanese women actually buy. That makes it the easiest place to shop for someone else without knowing the brands.",
+   "1F has the bestseller rankings, the tower of '@cosme Best Cosme Award' winners, a corner of ~100 mini-size products (good for gifts), and a large tester bar with sinks. 2F has a wall of 100+ sheet masks, a 'next trend' zone, supplements and inner-beauty products, and more rankings. 3F is fragrance plus a paid self-wrapping corner for gifts.",
+   "Almost everything can be tested, so it's fine to try products on your hand and ask staff. Japanese drugstore brands (Canmake, Kate, Shiseido, skincare like Hada Labo and sunscreens) are all here, next to the more expensive department-store brands."
+  ],
+  "november": "Mon 9 Nov, optional around lunch (~12:20–13:10) by JR Harajuku, a weekday. Busy but manageable. By mid-November the holiday 'coffret' gift sets will be in the shop (pop-ups for them had already started in October 2026), which makes good ready-made gifts.",
+  "highlights": [
+   "1F live sales ranking by category: start here and photograph the top 3 in each category",
+   "1F @cosme Best Cosme Award tower: the most-awarded products in Japan, all in one place",
+   "1F mini-cosme corner: ~100 travel-size items, cheap and good for gifts",
+   "2F sheet-mask wall with 100+ kinds",
+   "3F fragrance zone with a scent-matching corner"
+  ],
+  "facts": {
+   "hours": "11:00–21:00 daily",
+   "cost": "Free to enter",
+   "time": "45 min–1 h",
+   "best_time": "Weekday afternoon (as planned) or right at 11:00",
+   "booking": "Not needed",
+   "getting_there": "JR Harajuku Sta., 1 min walk; Meiji-jingumae Sta. (Chiyoda/Fukutoshin) exits 2 or 3, 1 min. Address: Jingumae 1-14-27",
+   "payment": "Cards, Suica/IC, PayPay and others at all registers. Cash is accepted only at the 1F registers.",
+   "closed": "Open daily (check the official page for temporary closures)"
+  },
+  "tips": [
+   "Bring a list from your sister, or photos of the products. Staff can find items fast if you show them a photo, and the rankings fill the gaps.",
+   "New tax-free rules from 1 Nov 2026: you pay full price including 10% tax and show your passport, and the refund comes after you leave. It only counts if you spend $31.60 (¥5,000) excl. tax or more in this shop on the same day. At Kansai Airport, go to the customs tax-free kiosk BEFORE you check in your bags and show all the goods on the receipt. If one item on a receipt is missing, you lose the refund for the whole receipt.",
+   "Don't open or use tax-free cosmetics before you leave Japan. Used items aren't refunded. After customs clears them at KIX you can put the liquids in your checked bag. That matters because the 100 ml cabin liquids limit applies again at Incheon.",
+   "Lockers and a currency-exchange machine are on 1F if you need to drop your bag while testing.",
+   "Ask for the 'mini' or 'trial' versions of skincare. Many Japanese brands make them, and they're cheaper, lighter gifts."
+  ],
+  "eat": [
+   {
+    "name": "Shibuya Yokocho (RAYARD MIYASHITA PARK South 1F)",
+    "what": "Food-hall stalls with gyoza, karaage, okonomiyaki and regional dishes. A good snack stop on the walk from Harajuku to Shibuya Sky.",
+    "price": "Varies by stall",
+    "where": "On Meiji-dori by the tracks, just before Shibuya Station, ~15 min walk from @cosme",
+    "note": "Most stalls 11:00–23:00, no reservation needed"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "@cosme TOKYO official",
+    "url": "https://www.cosme.net/store/flagship/tokyo/"
+   },
+   {
+    "label": "Floor guide",
+    "url": "https://www.cosme.net/store/flagship/tokyo/guide/"
+   },
+   {
+    "label": "Japan tax-free refund system (Japan Tourism Agency)",
+    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html"
+   }
+  ],
+  "sources": [
+   "https://www.cosme.net/store/flagship/tokyo/",
+   "https://www.cosme.net/store/flagship/tokyo/guide/",
+   "https://www.cosme.net/store/shop/tokyo/",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+   "https://shibuya-yokocho.com/info/"
+  ]
+ },
+ "shibuya_sky": {
+  "tagline": "Open-air rooftop 229 m above Shibuya: the crossing below, sunset and Fuji to the west",
+  "about": [
+   "Shibuya Sky is the observation deck on top of Shibuya Scramble Square, the tall tower above Shibuya Station. Unlike most Tokyo towers, the top is an open-air rooftop, the 'Sky Stage', with only a glass wall at chest height between you and the city. You look straight down on the scramble crossing, across to Tokyo Tower and Skytree, and on clear days west to Mt Fuji.",
+   "You enter on 14F, ride a dark elevator with a light show up to 45F, then take escalators to 46F (indoor gallery, café-bar, shop) and the rooftop. Once inside there's no time limit, so one ticket gets you daylight, sunset and the night view.",
+   "Sunset is the most popular time and the hardest ticket to get. Your 16:00 entry lines up well with a sunset of about 16:36 on 12 Nov: about 30 minutes of daylight, then sunset, then the city lights."
+  ],
+  "november": "Thu 12 Nov: sunset ≈ 16:36, dark by ~17:10. November is one of the clearer months, so you have a fair chance of Fuji's silhouette in the sunset glow if the day is clear. The rooftop is windy and cold after dark (often ~10–13°C up there), so wear a warm layer. Hats are not allowed on the roof.",
+  "highlights": [
+   "Sunset from the west/south-west side of the rooftop: Fuji silhouette on clear days",
+   "Looking straight down at the Shibuya scramble from the rooftop edge",
+   "The 'Sky Edge' corner, where the glass meets the drop: the classic photo spot (there's a queue)",
+   "The dark elevator ride (14F→45F) with its light show",
+   "Night view after ~17:15 with Tokyo Tower and Skytree lit up"
+  ],
+  "facts": {
+   "hours": "10:00–22:30, last entry 21:20 (14F ticket counter 10:00–21:20)",
+   "cost": "Online adult: $17.10 (¥2,700) for entry until 14:59, $21.50 (¥3,400) from 15:00. Counter: $19.00 (¥3,000) / $23.40 (¥3,700). Your 16:00 slot = $21.50 online",
+   "time": "1–1.5 h (no time limit once inside)",
+   "best_time": "Entry 30–45 min before sunset (15:50–16:00 on 12 Nov)",
+   "booking": "Timed 20-min entry slots. Online sales open exactly 2 weeks ahead at 00:00 JST, so slots for 12 Nov go on sale 29 Oct 00:00 JST (= 28 Oct 20:00 Tashkent time). If the web is sold out, the counter is sold out too. Free cancellation until the day before; same-day free cancellation if the rooftop is closed for weather.",
+   "getting_there": "Shibuya Sta.: the tower is directly connected (Ginza line exits lead into Scramble Square). Take the elevator to 14F for the entrance.",
+   "payment": "Official tickets via Webket (official site). Official resellers listed by Shibuya Sky: Klook, KKday, Trip.com",
+   "closed": "Open daily (only closed 1 Jan). The rooftop can close without notice for rain, strong wind or lightning; 46F indoor stays open."
+  },
+  "tips": [
+   "Book the 16:00 (or 15:40) slot on 29 Oct at 00:00 JST, the moment sales open. Sunset slots are the first to sell out.",
+   "Travel guides report that the official Webket checkout often rejects foreign-issued cards. If yours fails, buy the same slot from Klook or Trip.com, which Shibuya Sky lists as official resellers. Don't wait to retry the next day.",
+   "On the roof you can only carry your phone and a camera or binoculars on a neck strap or small enough for a pocket. Bags, backpacks, pouches, hats and caps, tripods, selfie sticks, earphones and headphones, and food and drink all go into the lockers on 46F (about 32×37×43 cm). Leave big bags at a coin locker in the station first.",
+   "Wear clothes with pockets. If you have none, the 46F information desk lends a small carry bag for the roof.",
+   "Go straight up to the rooftop and claim a spot on the west side by ~16:20; it fills up at sunset. Walk the other sides after dark.",
+   "If the forecast says rain or strong wind, check Shibuya Sky's X account that morning. If the roof is closed at your slot, you can cancel free before entering."
+  ],
+  "eat": [
+   {
+    "name": "Uobei Shibuya Dogenzaka (魚べい)",
+    "what": "Cheap conveyor sushi: order on a touch screen, plates shoot out on a 'bullet' track to your seat",
+    "price": "most plates about $0.70–1.40 (¥110–220), approx.; a filling meal is about $8–12",
+    "where": "Dogenzaka 2-29-11, 5 min from the Hachiko exit",
+    "note": "About 11:00–23:00 daily per third-party listings (unverified). Evening queue; take a ticket at the machine by the door"
+   },
+   {
+    "name": "Paradise Lounge (46F, inside Shibuya Sky)",
+    "what": "Café-bar inside the deck: hot drinks and soft drinks after the cold rooftop",
+    "price": "Price not checked",
+    "where": "46F, inside the ticketed area",
+    "note": "Food and drink are allowed only in the lounge area"
+   },
+   {
+    "name": "Shibuya Yokocho (RAYARD MIYASHITA PARK South 1F)",
+    "what": "Food hall after the deck: gyoza, karaage, okonomiyaki and other regional dishes",
+    "price": "Varies by stall",
+    "where": "~5 min walk from Scramble Square, toward Harajuku along the tracks",
+    "note": "Most stalls until 23:00; no reservations"
+   },
+   {
+    "name": "Ichiran Shibuya",
+    "what": "Tonkotsu ramen in solo booths",
+    "price": "$7.50 (¥1,180)",
+    "where": "Jinnan 1-22-7 B1F, ~5 min walk past the crossing",
+    "note": "Listed as open 24 hours"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official tickets",
+    "url": "https://www.shibuya-scramble-square.com/sky/ticket/"
+   },
+   {
+    "label": "FAQ (rules, lockers, cancellation)",
+    "url": "https://www.shibuya-scramble-square.com/sky/faq/"
+   }
+  ],
+  "sources": [
+   "https://www.shibuya-scramble-square.com/sky/ticket/",
+   "https://www.shibuya-scramble-square.com/sky/faq/",
+   "https://www.trvlogue.com/en/shibuya-sky-tickets-booking-guide",
+   "https://www.japan-travel-kit.com/guides/attractions/shibuya-sky-tickets"
+  ]
+ },
+ "tokyo_station": {
+  "tagline": "1914 red-brick station, restored in 2012 — Tokyo's grandest building to photograph",
+  "about": [
+   "The Marunouchi side of Tokyo Station is a 335 m long red-brick building from 1914, designed by Tatsuno Kingo. Its domes were destroyed in 1945 and only put back in the 2012 restoration, so today it looks as it did before the war. Behind it rise the glass towers of Marunouchi, Japan's business district, and straight ahead a wide avenue (Gyoko-dori) runs to the Imperial Palace.",
+   "Go out through the Marunouchi South or North exit and look up: each exit hall sits under an octagonal dome decorated with eagles and zodiac animal reliefs. Then walk out onto the plaza for the classic full-width photo.",
+   "The station is also where you catch the Shinkansen to Kyoto, so this is a natural last stop in Tokyo: photos, souvenirs on the Yaesu side, an ekiben (train lunch box) and onto the train."
+  ],
+  "november": "Wed 11 Nov, 07:50 (Fuji tour meeting point, Marunouchi North Exit) and Fri 13 Nov, ~13:10 (before the Shinkansen): weekday, office workers around but the plaza is open and easy. The ginkgo trees on Gyoko-dori are probably just starting to turn (Tokyo ginkgo peak forecast ~26 Nov).",
+  "highlights": [
+   "The dome ceilings inside the Marunouchi South and North exits — look straight up",
+   "Full-width photo from Marunouchi Ekimae Plaza, with Gyoko-dori behind you",
+   "KITTE 6F rooftop garden (free): the best elevated view of the station, opens 11:00",
+   "Shin-Marunouchi Building 7F open terrace — another free view over the station roof",
+   "Ekibenya Matsuri inside the gates: hundreds of regional bento boxes for the Shinkansen"
+  ],
+  "facts": {
+   "hours": "Station always open. KITTE Garden weekdays 11:00–23:00 (closes in bad weather). Gransta (inside gates) bento shops 08:00–22:00 weekdays",
+   "cost": "Free",
+   "time": "30–45 min",
+   "best_time": "Morning for photos; after dark the facade is lit up",
+   "booking": "Not needed for the station. Buy your Shinkansen ticket with seat E before the day (smartEX or any JR ticket machine)",
+   "getting_there": "JR Keihin-Tohoku or Yamanote line Akihabara → Tokyo, 2 stops, 4 min, about $1 by Suica. Follow signs to the Marunouchi South or North exit",
+   "closed": "Open daily. Note: the nearby Imperial Palace East Gardens are closed on Mondays and Fridays — closed on 13 Nov"
+  },
+  "tips": [
+   "KITTE's garden opens at 11:00, so at 10:45 do the plaza photo and domes first, walk 2 min to KITTE (JP Tower, across from the South exit), go up to 6F at 11:00, then head to Character Street on the Yaesu side (10 min walk through the station or underground).",
+   "You can cross from Marunouchi to Yaesu inside the ticket gates only if you are in the gates; otherwise use the free North or South free passages (jiyu-tsuro).",
+   "Buy your ekiben at Ekibenya Matsuri (Gransta Tokyo 1F, central passage, inside JR gates) just before boarding. Lines get long around noon.",
+   "Your suitcase is already on its way to Kyoto, so you only have a day bag. If you still need a locker or baggage counter, First Avenue 1F (Service 12) on the Yaesu side has one.",
+   "For Mt Fuji from the Shinkansen, sit in seat E (window, right side going to Kyoto); Fuji appears around 40–60 min after leaving Tokyo if the sky is clear."
+  ],
+  "eat": [
+   {
+    "name": "Ekibenya Matsuri",
+    "what": "A regional ekiben for the train (e.g. beef rice boxes, sushi boxes)",
+    "price": "about $7–13 (¥1,100–2,000), approx.",
+    "where": "Gransta Tokyo 1F, central passage, inside the JR ticket gates",
+    "note": "Open from early morning; busy around noon"
+   },
+   {
+    "name": "Tokyo Ramen Street (Rokurinsha)",
+    "what": "Thick tsukemen (dipping noodles); ask for 'soup-wari' to thin the leftover soup and drink it",
+    "price": "about $7–11 (¥1,100–1,700), approx., pay at the ticket machine",
+    "where": "First Avenue B1, Yaesu side, outside the gates",
+    "note": "07:30–23:00 (short break 09:45–10:00); queues at lunch; no QR-code payments on Ramen Street"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "KITTE Marunouchi (JP)",
+    "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp"
+   },
+   {
+    "label": "Gransta Tokyo (JP)",
+    "url": "https://www.gransta.jp/mall/gransta_tokyo/"
+   },
+   {
+    "label": "japan-guide: Marunouchi & Tokyo Station",
+    "url": "https://www.japan-guide.com/e/e3037.html"
+   }
+  ],
+  "sources": [
+   "https://www.japan-guide.com/e/e3037.html",
+   "https://marunouchi.jp-kitte.jp/guide/facilities.jsp",
+   "https://www.gransta.jp/mall/gransta_tokyo/",
+   "https://www.tokyoeki-1bangai.co.jp/en/",
+   "https://www.tokyoeki-1bangai.co.jp/en/?cg=gourmet&c=ramen",
+   "https://rokurinsha.com/menu/",
+   "https://www.kunaicho.go.jp/e-event/higashigyoen02.html",
+   "https://www.nippon.com/en/japan-data/h02888/"
+  ]
+ },
+ "character_street": {
+  "tagline": "30+ official anime and character shops under Tokyo Station, plus sweets and ramen",
+  "about": [
+   "Tokyo Character Street is a corridor on B1 of First Avenue Tokyo Station (Yaesu side, outside the ticket gates) packed with official shops: Jump Shop, One Piece Mugiwara Store, Donguri Republic (Studio Ghibli), Chiikawa Land, Kirby Café Petit, Detective Conan Plaza, Rilakkuma & Sumikko Gurashi, LEGO, Tomica/Plarail, Kamen Rider, Ultraman, hololive, Harry Potter and TV-network shops. On 1F nearby are the Pokémon Store, Sanrio and the Dragon Ball Store.",
+   "Next to it, Tokyo Okashi Land has the big Japanese snack makers' own shops — Calbee+ (freshly fried potato snacks), Glico and Morinaga — and Tokyo Ramen Street has eight famous ramen shops. Classic boxed souvenirs like Tokyo Banana are on 1F in Tokyo Gift Palette.",
+   "Many items are station-exclusive (often with a Tokyo Station or train motif), which makes this a good last-chance stop for gifts."
+  ],
+  "november": "Fri 13 Nov, ~13:10–13:40: weekday, steady crowd but manageable; it gets busier toward lunch when Ramen Street queues build.",
+  "highlights": [
+   "Jump Shop and One Piece Mugiwara Store for manga merch",
+   "Donguri Republic (Ghibli) and Chiikawa Land TOKYO Station",
+   "Pokémon Store on 1F with Tokyo Station–only designs",
+   "Gashapon Bandai Official Shop — a wall of capsule-toy machines (bring ¥100 coins)",
+   "Calbee+ in Okashi Land: hot, freshly fried potato chips/sticks to eat on the spot"
+  ],
+  "facts": {
+   "hours": "Character Street 10:00–20:30; Okashi Land 09:00–21:00; Ramen Street 10:30–23:00 (L.O. 22:30); Tokyo Gift Palette 09:30–20:30 weekdays",
+   "cost": "Free to browse",
+   "time": "1–1.5 h",
+   "best_time": "Weekday morning right after 10:00",
+   "booking": "Not needed",
+   "getting_there": "JR Tokyo Sta., any Yaesu gate → First Avenue Tokyo Station B1 (follow 'Tokyo Character Street' signs)",
+   "payment": "Cards and IC cards widely accepted; Gashapon shop and Ramen Street don't take QR-code payments",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Most shops are tax-free, but under the new system (from 1 Nov 2026) you pay full price and get the 10% back at Kansai Airport after a customs check — only if one shop's total is $32 (¥5,000)+ before tax, and the goods must be with you (not in a checked bag) when you do the kiosk.",
+   "Food souvenirs eaten in Japan are not refundable; to claim tax back on snacks, keep them sealed and in your hand luggage until the airport check.",
+   "Do a quick lap first and buy on the way back — there are 30+ shops and it is easy to overspend in the first one.",
+   "Keep enough time: your Shinkansen is ~13:30 and it takes ~10 min to walk from B1 Yaesu to the Tokaido Shinkansen gates plus time for an ekiben.",
+   "Free Wi-Fi '1ST-AVENUE_FREE' covers the B1 passage (30 min per session)."
+  ],
+  "eat": [
+   {
+    "name": "Rokurinsha (Tokyo Ramen Street)",
+    "what": "Rich tsukemen; morning special tsukemen is sold only at this branch",
+    "price": "about $7–11 (¥1,100–1,700), approx.",
+    "where": "Tokyo Ramen Street, same B1 floor",
+    "note": "07:30–23:00; expect a queue by 11:30–12:00"
+   },
+   {
+    "name": "Calbee+",
+    "what": "Freshly fried potato snacks",
+    "price": "about $2–4 (¥300–600), approx.",
+    "where": "Tokyo Okashi Land, B1",
+    "note": "09:00–21:00"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "First Avenue Tokyo Station (official)",
+    "url": "https://www.tokyoeki-1bangai.co.jp/en/"
+   },
+   {
+    "label": "Character shop list",
+    "url": "https://www.tokyoeki-1bangai.co.jp/en/?cg=shopping&c=character"
+   },
+   {
+    "label": "Tax-free refund system (Japan Tourism Agency)",
+    "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html"
+   }
+  ],
+  "sources": [
+   "https://www.tokyoeki-1bangai.co.jp/en/",
+   "https://www.tokyoeki-1bangai.co.jp/en/?cg=shopping&c=character",
+   "https://www.tokyoeki-1bangai.co.jp/en/?cg=shopping&c=westernsweets",
+   "https://www.tokyoeki-1bangai.co.jp/en/?cg=gourmet&c=ramen",
+   "https://rokurinsha.com/menu/",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+   "https://www.japan.travel/en/ca/news/changes-are-coming-to-japans-tax-free-shopping/"
+  ]
+ },
+ "animate_akiba": {
+  "tagline": "Japan's biggest anime chain's flagship: a whole building of new manga and light novels",
+  "about": [
+   "Animate is Japan's largest anime-goods chain, and Akihabara is its flagship, spread over three buildings on Chuo-dori next to Don Quijote. It was renovated and re-opened on 8 Aug 2026 with more floor space.",
+   "For reading, Building 2 (2号館) is the one: it's a bookstore. 1F has new books (comics, art and photo books, some foreign-language titles), 3F is the new-release corner for comics and novels, 4F holds older volumes of shonen and seinen manga plus light novels, and 5F has magazines, shojo/josei and BL. 2F is a Square Enix corner.",
+   "Building 1 (1号館) is character goods, floor by floor by series: Jump titles on 2F–3F, Blue Lock, Conan and Bungo Stray Dogs on 4F, and light-novel adaptations (Apothecary Diaries and others) on 5F. The ANNEX next door has capsule toys and game-series goods."
+  ],
+  "november": "Sun 8 Nov, ~17:15: Sunday evening crowds, but the book floors in Building 2 are calmer than the goods floors. Both buildings are open until 21:00, so there's no rush before Radio Kaikan (closes 20:00).",
+  "highlights": [
+   "Building 2, 3F: new manga volumes and light novels, often with Animate-only bonuses (tokuten)",
+   "Building 2, 4F: older volumes and complete runs of shonen/seinen manga and light novels",
+   "Building 1, 5F: goods from light-novel adaptations",
+   "Building 1, 2F–3F: Jump series goods (One Piece, Jujutsu Kaisen, Demon Slayer, SPY×FAMILY)"
+  ],
+  "facts": {
+   "hours": "Buildings 1 and 2: 10:00–21:00 daily. ANNEX: weekdays 10:00–21:00, weekends/holidays 10:00–20:00 (official)",
+   "cost": "Free to browse. New manga volumes about $3.50–5 (¥550–800); light-novel paperbacks about $4–6 (¥650–900), typical cover prices",
+   "time": "1–1.25 h",
+   "best_time": "Weekday mornings are calmest; any evening works for the book floors",
+   "booking": "Not needed",
+   "getting_there": "Sotokanda 4-3-1 on Chuo-dori, next to Don Quijote; 4–5 min from JR Akihabara Electric Town exit, ~10 min walk from the hotel",
+   "payment": "Cards and IC cards; tax-free available (official). Tax-free needs $32 (¥5,000)+ before tax in one shop on one day, plus your passport",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Light novels in Japanese are mostly text; if you read in English, save the budget for Books Kinokuniya in Shinjuku on Tue 10 Nov.",
+   "Shop bonuses (tokuten) — postcards, illustration cards, mini booklets — differ by store. Look for the 特典 signs on the shelf or at the till; Gamers and Melonbooks run their own.",
+   "Each building has its own registers; pay in the building where you picked things up.",
+   "Manga are shrink-wrapped. Use Google Lens on the cover to check the volume number (巻) before buying.",
+   "Books are heavy: your return cabin limit is 10 kg total, so plan for the 32 kg checked bag."
+  ],
+  "eat": [
+   {
+    "name": "Hakata Furyu, Akihabara main shop (博多風龍 秋葉原本店)",
+    "what": "Cheap Hakata tonkotsu ramen with up to 2 free noodle refills",
+    "price": "about $5–6 (¥800–950) a bowl, approx. (not verified)",
+    "where": "Kanda-Sakumacho 2-18-5, east side of JR Akihabara, ~8 min",
+    "note": "11:00–22:00ish daily per third-party guides (unverified)"
+   },
+   {
+    "name": "Yodobashi Akiba restaurant floor (8F)",
+    "what": "Quick sit-down meals: Pepper Lunch (sizzling beef pepper rice), Densetsu no Sutadon-ya (garlic pork rice bowls), soba, eel",
+    "price": "Approx. $6–15 (¥1,000–2,500)",
+    "where": "Yodobashi Akiba, east side of JR Akihabara",
+    "note": "Many options in one place; check hours on the floor guide"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site (hours, floors)",
+    "url": "https://www.animate.co.jp/shop/akihabara/"
+   },
+   {
+    "label": "Floor guide",
+    "url": "https://www.animate.co.jp/shop/akihabara/floor/"
+   }
+  ],
+  "sources": [
+   "https://www.animate.co.jp/shop/akihabara/",
+   "https://www.animate.co.jp/shop/akihabara/floor/",
+   "https://www.tv-tokyo.co.jp/plus/external-pr/entry/205248.html"
+  ]
+ }
+}

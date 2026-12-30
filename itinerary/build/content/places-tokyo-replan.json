@@ -1,0 +1,617 @@
+{
+ "east_gardens": {
+  "tagline": "The old Edo Castle grounds: stone walls, gates and a quiet stroll garden, free",
+  "about": [
+   "The East Gardens are the part of the Imperial Palace grounds open to the public. They sit on the site of Edo Castle, the Tokugawa shoguns' seat, so you walk past huge stone walls, guardhouses and gates before reaching open lawns.",
+   "The Ninomaru garden is a classic Japanese stroll garden with a pond, a small waterfall and stepping stones. At the north end is the Tenshudai, the stone base of the castle keep, which you can climb for a view over the lawn."
+  ],
+  "november": "Thu 12 Nov, 09:00. Mostly green trees with first colour; quiet at opening on a weekday.",
+  "highlights": [
+   "Ote-mon gate: the main castle gate, with a box-shaped inner courtyard",
+   "Ninomaru garden pond and stepping stones",
+   "Tenshudai: the stone base of the old castle keep",
+   "Sannomaru Shozokan, the new museum of the imperial collections (opened Nov 3, 2026)"
+  ],
+  "facts": {
+   "hours": "Nov–Feb 09:00–16:00, last entry 15:30",
+   "cost": "Free; take a plastic token at the gate and return it when you leave",
+   "time": "1–1.5 h",
+   "best_time": "At the 09:00 opening",
+   "booking": "Not needed",
+   "getting_there": "Otemachi Sta. exit C13a, 5 min to the Ote-mon gate; JR Tokyo Marunouchi North exit ~15 min",
+   "closed": "Mondays and Fridays (so closed Mon 9 and Fri 13); can also close at short notice for court events"
+  },
+  "tips": [
+   "Check the Imperial Household Agency closure calendar that morning",
+   "Small bag check at the gate; no food stalls inside, so eat before",
+   "Leave via the Kikyo-mon gate to walk on to the outer plaza and Nijubashi"
+  ],
+  "links": [
+   {
+    "label": "Official (Imperial Household Agency)",
+    "url": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+   }
+  ],
+  "sources": [
+   "https://www.kunaicho.go.jp/visit/higashigyoen/index.html",
+   "https://www.kunaicho.go.jp/visit/higashigyoen/gyoen-close.html",
+   "https://shozokan.nich.go.jp/zh-hant/visit/calendar"
+  ]
+ },
+ "glitch_coffee": {
+  "tagline": "Award-winning light-roast coffee bar in Jimbocho",
+  "about": [
+   "A small third-wave roaster in a retro building between Jimbocho and Ogawamachi. They serve pour-over from 10+ single-origin beans and espresso drinks; each bean has a tasting card.",
+   "The baristas compete nationally (3rd at the 2024 Japan Brewers Cup) and are happy to explain the beans in English when it's quiet."
+  ],
+  "november": "Fri 13 Nov, 08:15: a weekday morning, the quietest time.",
+  "highlights": [
+   "Pour-over of whatever tops the bean card",
+   "Ask the barista to choose between two beans and explain the difference"
+  ],
+  "facts": {
+   "hours": "Mon–Fri 08:00–19:00, Sat–Sun 09:00–19:00, no regular closing day",
+   "cost": "~$5–8 (¥800–1,200) per cup; rare lots cost more",
+   "time": "30 min",
+   "best_time": "Weekday mornings from 08:00; weekend afternoons have queues",
+   "booking": "Not needed",
+   "getting_there": "1F Komura Bldg, 3-16 Kanda-Nishikicho; ~12 min walk from the hotel, 4 min from Jimbocho Sta."
+  },
+  "tips": [
+   "Queue times are not verified; if there's a line, take it to go"
+  ],
+  "links": [
+   {
+    "label": "Official store page",
+    "url": "https://shop.glitchcoffee.com/pages/store-jimbocho"
+   }
+  ],
+  "sources": [
+   "https://shop.glitchcoffee.com/pages/store-jimbocho",
+   "https://visit-chiyoda.tokyo/app/en/spot/detail/838",
+   "https://www.guide2japan.com/blog/best-coffee-in-tokyo"
+  ]
+ },
+ "jimbocho": {
+  "tagline": "Tokyo's book town: hundreds of used-book shops, curry and calm",
+  "about": [
+   "Jimbocho has the biggest cluster of used-book shops in Japan, mostly along Yasukuni-dori. Shops specialise: art books, old maps, film, manga and subculture, rare prints.",
+   "It's a working neighbourhood of students and office workers, with few tourists, and famous for its curry restaurants."
+  ],
+  "november": "Fri 13 Nov, late morning: shops just open, quiet weekday.",
+  "highlights": [
+   "Komiyama Shoten: six floors of art, photo books and subculture",
+   "The cheap carts of ¥100–300 books outside many shops",
+   "A Jimbocho curry lunch"
+  ],
+  "facts": {
+   "hours": "Most shops ~10:00–11:00 to 18:00; Komiyama 12:00–18:30, closed Tue and Wed",
+   "cost": "Free to browse",
+   "time": "1.5–2 h",
+   "best_time": "Weekday late morning or afternoon",
+   "getting_there": "Jimbocho Sta. (Mita / Shinjuku / Hanzomon lines); ~15 min walk from the hotel",
+   "closed": "Many shops close on Sundays and holidays"
+  },
+  "tips": [
+   "Most books are in Japanese; art and photo books work without the language",
+   "Some small shops are cash only"
+  ],
+  "links": [
+   {
+    "label": "Book Town Jimbou",
+    "url": "https://en.jimbou.info/"
+   }
+  ],
+  "sources": [
+   "https://en.jimbou.info/bookstores/ab0069",
+   "https://www.kanpai-japan.com/tokyo/jimbocho",
+   "https://honnomachi.jp/en/"
+  ]
+ },
+ "ochanomizu": {
+  "tagline": "Guitar Street: dozens of instrument shops, Disk Union and the Hijiri-bashi view",
+  "about": [
+   "Meidai-dori, the street from JR Ochanomizu down to Jimbocho, is lined with new and used instrument shops; locals call it Guitar Street. Shimokura has been here since 1937.",
+   "Disk Union's Ochanomizu-ekimae store is its biggest in Tokyo (100,000+ CDs and records). From Hijiri-bashi bridge you see trains crossing over the Kanda river valley."
+  ],
+  "november": "Fri 13 Nov, ~10:35: some shops are just opening; Disk Union opens later.",
+  "highlights": [
+   "Shimokura main store: B1F–1F guitars and basses",
+   "Hijiri-bashi bridge view of the trains",
+   "Disk Union Ochanomizu-ekimae (from 12:00 on weekdays)"
+  ],
+  "facts": {
+   "hours": "Shimokura Mon–Sat 10:45–19:15, Sun 10:30–18:30; Disk Union weekdays 12:00–20:00, weekends 11:00–20:00",
+   "cost": "Free to browse",
+   "time": "20–45 min",
+   "getting_there": "JR Ochanomizu Sta.; 10 min walk from the hotel"
+  },
+  "tips": [
+   "Half-optional on the plan: walk it on the way from Kanda Myojin to Jimbocho"
+  ],
+  "links": [
+   {
+    "label": "Shimokura",
+    "url": "http://www.shimokura-gakki.com/english"
+   },
+   {
+    "label": "Disk Union Ochanomizu",
+    "url": "https://diskunion-ochanomizuekimae.blog.jp/"
+   }
+  ],
+  "sources": [
+   "http://www.shimokura-gakki.com/english",
+   "https://diskunion-ochanomizuekimae.blog.jp/",
+   "https://www.kanpai-japan.com/tokyo/ochanomizu"
+  ]
+ },
+ "animate_ikebukuro": {
+  "tagline": "Animate's flagship: manga, light novels, anime goods and anime music",
+  "about": [
+   "The biggest Animate store, in Ikebukuro's otaku area off Sunshine-dori. Floors are split by type, so go straight to what you want.",
+   "6F is the music and video floor: anime, game and voice-actor CDs, Blu-rays and games. 7F hosts single-series pop-up shops that change every few weeks."
+  ],
+  "november": "Evening visit; weekday evenings are calmer than weekends.",
+  "highlights": [
+   "2F shonen/seinen manga and light novels",
+   "4F–5F character goods (Animate's largest selection)",
+   "6F anime and voice-actor CDs, Blu-rays, games",
+   "7F pop-up shops for one series"
+  ],
+  "facts": {
+   "hours": "10:00–21:00 daily",
+   "cost": "Free to enter",
+   "time": "2–3 h",
+   "getting_there": "Ikebukuro Sta. east exit, 5 min: along Sunshine-dori, left at the 3rd crossing. Marunouchi line direct from Awajicho (near the hotel) or Tokyo Station",
+   "payment": "Cards, Suica, tax-free with passport"
+  },
+  "tips": [
+   "The K-pop Animate Import Shop is next door (Plaza in Ikebukuro 4F)"
+  ],
+  "links": [
+   {
+    "label": "Floor guide",
+    "url": "https://www.animate.co.jp/en/shop/ikebukuro/floor"
+   }
+  ],
+  "sources": [
+   "https://www.animate.co.jp/shop/ikebukuro",
+   "https://www.animate.co.jp/shop/ikebukuro/floor",
+   "https://www.animate.co.jp/shop/ikebukuro/access"
+  ]
+ },
+ "koenji": {
+  "tagline": "Local west-Tokyo neighbourhood: used records, vintage clothes, covered arcades",
+  "about": [
+   "Koenji is a lived-in neighbourhood on the Chuo line, famous for punk history, used-record shops and around 150 small vintage shops. Almost nothing is designed for visitors.",
+   "The covered Pal arcade leads south from the station into Look street; side streets hide record shops, junk shops and cheap food. North of the station is quieter and more residential."
+  ],
+  "november": "Tue 10 Nov, 16:45–18:45: shops are open (most from 12:00–13:00) and the food alleys start to fill.",
+  "highlights": [
+   "Pal → Look shopping streets toward Shin-Koenji",
+   "Used-record shops (Be-In Records and others)",
+   "Cheap ramen, gyoza and curry by the tracks"
+  ],
+  "facts": {
+   "hours": "Most independent shops ~13:00–20:00; few open before 12:00",
+   "cost": "Free to wander",
+   "time": "2–3 h",
+   "getting_there": "JR Koenji Sta. (Chuo-Sobu local; weekday Chuo Rapid too), 1 stop from Nakano",
+   "payment": "Many small shops are cash only"
+  },
+  "tips": [
+   "On weekends and holidays the orange Chuo Rapid skips Koenji; take the yellow local",
+   "Come in the afternoon; mornings are shutters"
+  ],
+  "sources": [
+   "https://oshitripjapan.com/koenji-guide-records-vintage-and-tokyos-best-junk-shopping",
+   "https://thestandardjapan.com/guide/koenji-neighborhood-guide",
+   "https://www.japannakama.co.uk/travel/guides-travel/koenji-guide/"
+  ]
+ },
+ "kiyosumi_garden": {
+  "tagline": "Quiet Meiji-era stroll garden with a big pond and stepping stones",
+  "about": [
+   "A landscape garden built around a large pond, with stones brought from all over Japan, a teahouse on the water and stepping-stone paths (iso-watari) across the edge of the pond.",
+   "It's small enough to walk slowly in an hour and usually has few visitors."
+  ],
+  "facts": {
+   "hours": "09:00–17:00, last entry 16:30",
+   "cost": "~$1 (¥150)",
+   "time": "1–1.5 h",
+   "getting_there": "Kiyosumi-Shirakawa Sta. (Hanzomon / Oedo line) exit A3, 3 min",
+   "closed": "Open daily"
+  },
+  "links": [
+   {
+    "label": "Official",
+    "url": "https://www.tokyo-park.or.jp/park/kiyosumi/"
+   }
+  ],
+  "sources": [
+   "https://www.tokyo-park.or.jp/park/kiyosumi/"
+  ]
+ },
+ "kiyosumi_streets": {
+  "tagline": "Low-rise old-Tokyo streets with coffee roasters and small galleries",
+  "about": [
+   "Around Fukagawa Shiryokan-dori the streets are quiet and residential, with old shops, small galleries and several specialty coffee roasters, including Blue Bottle's first café in Japan.",
+   "No sights to tick off: walk, have lunch and a coffee."
+  ],
+  "facts": {
+   "hours": "Shop and café hours vary (unverified); many open ~10:00–11:00",
+   "cost": "Free",
+   "time": "1.5–2 h",
+   "getting_there": "Kiyosumi-Shirakawa Sta., next to Kiyosumi Garden"
+  },
+  "sources": [
+   "https://www.tokyo-park.or.jp/park/kiyosumi/"
+  ]
+ },
+ "tower_records": {
+  "tagline": "Ten-floor record store; 4F is anime, game and VTuber music",
+  "about": [
+   "Tower Records Shibuya has about 800,000 items over B1F–8F. 4F is anime, game music, Vocaloid, VTuber and idols; 3F is J-pop; 6F is new and used vinyl."
+  ],
+  "facts": {
+   "hours": "11:00–22:00, irregular closures",
+   "cost": "Free to enter",
+   "time": "30–60 min",
+   "getting_there": "JR Shibuya Hachiko exit, ~5 min: across the Scramble Crossing, along Koen-dori"
+  },
+  "links": [
+   {
+    "label": "Floor guide",
+    "url": "https://towershibuya.jp/floors"
+   }
+  ],
+  "sources": [
+   "https://tower.jp/store/kanto/Shibuya",
+   "https://towershibuya.jp/floors",
+   "https://gyukatsu-kyotokatsugyu.com/store/shibuyadogenzaka",
+   "https://menu-tokyo.jp/search/detail.php?shop_id=2300103"
+  ],
+  "eat": [
+   {
+    "name": "Gyukatsu Kyoto Katsugyu, Shibuya Dogenzaka (牛カツ京都勝牛 渋谷道玄坂店)",
+    "what": "Wagyu beef katsu, medium-rare, you finish it on a small hot stone; set with rice, miso soup, curry dip, onsen egg (from the Hugh Abroad Tokyo video)",
+    "price": "$10–23 (¥1,639–3,619)",
+    "where": "Century Shibuya B1F, Dogenzaka 1-19-14, ~8 min walk from Tower Records (past the crossing)",
+    "note": "Sirloin set $10.40 (¥1,639); Japanese beef sirloin $22.90 (¥3,619). 10:30–22:00 (L.O. 21:30), weekday lunch to 15:00; cards and Suica OK; solo counter seats. Same chain is next to the Kyoto hotel"
+   }
+  ]
+ },
+ "hirano_beach": {
+  "tagline": "Lake Yamanaka shore with Fuji reflected in the water on calm mornings",
+  "about": [
+   "The Hirano shore at the east end of Lake Yamanaka faces Fuji directly. On a calm, clear morning the mountain is mirrored in the lake. It's the first stop of the tour (~10:00)."
+  ],
+  "facts": {
+   "hours": "Open shore, always open",
+   "cost": "Free",
+   "time": "40 min (tour stop)"
+  },
+  "sources": [
+   "https://www.trip.com/things-to-do/detail/59580379"
+  ]
+ },
+ "kojima_expo": {
+  "tagline": "Kojima Productions' 10th-anniversary show: Death Stranding art, props and the next games",
+  "about": [
+   "\"KOJIMA PRODUCTIONS 10th ANNIVERSARY EXHIBITION BEYOND THE STRAND\" looks back at 10 years of Hideo Kojima's studio. It shows design art by Yoji Shinkawa, early prototype footage of Death Stranding, props, life-size figures, and a 360° room with Death Stranding 2 video on a 6 m screen.",
+   "The last part is about the new games, OD and Physint, including the red door from the OD trailer. There is also a Death Stranding AR game in the venue and a shop (you need an exhibition ticket to enter the shop)."
+  ],
+  "november": "Mon 9 Nov is a normal weekday of the run (Oct 31–Dec 20); weekday hours start at 12:00, so you arrive mid-afternoon.",
+  "facts": {
+   "hours": "Mon–Fri 12:00–20:00, Sat/Sun/holidays 10:00–20:00, last entry 19:30",
+   "cost": "$16.50 (¥2,600) advance, $17.70 (¥2,800) on the day. Klook $16.49",
+   "time": "1–1.5 h",
+   "booking": "Dated ticket from Lawson Ticket, Klook or Trip.com (links on the official site). No refund, no date change",
+   "getting_there": "Kamiyacho Sta. (Hibiya line) exit 5, ~4 min walk. Azabudai Hills Garden Plaza A, MB1 floor, next to teamLab",
+   "closed": "Open daily (Dec 16 closes 17:00)"
+  },
+  "eat": [
+   {
+    "name": "Azabudai Hills Gallery Café",
+    "what": "Seafood Pizza by Pizza ATAMI (Death Stranding 2 collab) $15.30 (¥2,420); free Kojima coaster",
+    "price": "$15.30 (¥2,420)",
+    "where": "Garden Plaza A B1, next to the gallery",
+    "note": "Food last order 19:00; walk-in is fine"
+   }
+  ],
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://beyondthestrand.kojimaproductions.jp/en/"
+   },
+   {
+    "label": "Tickets (Klook)",
+    "url": "https://www.klook.com/activity/235307-kojima-productions-10thanniversary-exhibition-beyond-the-strand-the-odyssey-of-creation-and-endeavor/"
+   }
+  ],
+  "sources": [
+   "https://beyondthestrand.kojimaproductions.jp/en/",
+   "https://www.kojimaproductions.jp/en/beyond_the_strand_exhibition",
+   "https://www.4gamer.net/games/759/G075951/20261030045/",
+   "https://prtimes.jp/main/html/rd/p/000000160.000031558.html"
+  ]
+ },
+ "parlor_yazawa": {
+  "tagline": "Wagyu hamburg steak and fried-food plates from the Meat Yazawa team",
+  "about": [
+   "A small counter restaurant (17 seats) inside Azabudai Hills Market. It comes from Yazawa Meat, the company behind Meat Yazawa in Gotanda, which often has 1-hour queues. Everything is cooked to order."
+  ],
+  "facts": {
+   "hours": "Eat-in 11:00–15:00 and 17:00–20:00 (last order 19:30); deli counter 10:00–20:00",
+   "cost": "$13–19 (¥2,000–3,000)",
+   "time": "40–50 min",
+   "booking": "No reservations; on a Monday at 17:00 the wait should be short",
+   "getting_there": "Azabudai Hills Garden Plaza C, B1 (Azabudai Hills Market), 2–3 min from the gallery and teamLab",
+   "payment": "Cashless only (a reviewer reports)"
+  },
+  "eat": [
+   {
+    "name": "Parlor Yazawa plate / \"Adult's kids' lunch\"",
+    "what": "Wagyu hamburg + fried shrimp + sides on one plate",
+    "price": "$13–19 (¥2,000–3,000)",
+    "where": "here, Garden Plaza C B1",
+    "note": "Eat-in 17:00–20:00, last order 19:30, no reservations, cashless"
+   },
+   {
+    "name": "Menson RAGE",
+    "what": "Ramen",
+    "price": "$6–13 (¥1,000–2,000)",
+    "where": "Garden Plaza D B1, ~3 min",
+    "note": "11:00–22:00, cards only"
+   },
+   {
+    "name": "Azabudai Torishiki (麻布台 鳥しき), takeout",
+    "what": "Yakitori snack from the takeout shop of Torishiki (Meguro), one of Tokyo's hardest-to-book yakitori bars: thigh, neck, Tokyo sansho-yaki, quail egg skewers; karaage",
+    "price": "$2.50–3.75 (¥390–591) a skewer; 3–4 skewers ≈ $10–14",
+    "where": "Azabudai Hills Market, Garden Plaza C B1, same floor as Parlor Yazawa",
+    "note": "10:00–20:00 daily (official). Skewers are grilled in batches; the last two are 17:40–18:40 and 19:00–20:00. Takeout only; eat at the market's public tables. Tabelog 3.26, so locals underrate it"
+   },
+   {
+    "name": "Kameido Gyoza (亀戸餃子), Azabudai",
+    "what": "Gyoza only, a Kameido shop since 1953",
+    "price": "$3.13 (¥495) for 6",
+    "where": "Azabudai Hills Market, Garden Plaza C B1",
+    "note": "Dine-in 11:00–20:00, last order 19:30, 5-seat counter (from a guide site, unverified). Good with Torishiki skewers for a cheap dinner"
+   },
+   {
+    "name": "Omitchan Kamiyacho (おみっちゃん 神谷町店)",
+    "what": "Sit-down yakitori and kushiyaki; lunch karaage and motsu-ni set meals $5.70 (¥900)",
+    "price": "$13–19 (¥2,000–3,000) dinner",
+    "where": "Toranomon 5-13-1, 40MT Bldg B1F, 1 min from Kamiyacho Station",
+    "note": "11:30–13:30, 17:00–23:00 (Tabelog). Closed days unverified. Izakaya: order oolong tea or corn tea. Fills up after 18:00 with office workers"
+   },
+   {
+    "name": "Kinsasori Kamiyacho (金蠍)",
+    "what": "Tantanmen (sesame chilli ramen)",
+    "price": "about $6–9 (¥1,000–1,400), unverified",
+    "where": "Toranomon 4-1-14, 2 min from Kamiyacho Station",
+    "note": "Weekdays 11:00–22:00, closed Sun and holidays (ramen guide, Dec 2025)"
+   },
+   {
+    "name": "Ganso Aburado Kamiyacho (元祖油堂)",
+    "what": "Abura soba (soupless ramen with oil and sauce)",
+    "price": "about $6 (¥900–1,000), unverified",
+    "where": "Toranomon 5-1-5, at Kamiyacho Station exit 4b",
+    "note": "11:00–23:00 (ramen guide, Dec 2025). The latest backup"
+   }
+  ],
+  "links": [
+   {
+    "label": "Official page",
+    "url": "https://www.azabudai-hills.com/shop_list/1021.html"
+   }
+  ],
+  "sources": [
+   "https://www.azabudai-hills.com/shop_list/1021.html",
+   "https://tabelog.com/en/tokyo/A1307/A130701/13294720/",
+   "https://www.azabudai-hills.com/shop_list/0058.html",
+   "https://www.azabudai-hills.com/shop_list/1015.html",
+   "https://magazine.tabelog.com/articles/370875",
+   "https://azabudaihillstokyo.com/market",
+   "https://tabelog.com/tokyo/A1307/A130704/13100902",
+   "https://cookpit.jp/station-ramen/station-ramen-89753"
+  ]
+ },
+ "arata": {
+  "tagline": "Charcoal-grilled chicken izakaya by Hongo-sanchome Station, with a cheap weekday lunch",
+  "about": [
+   "A yakitori and chicken restaurant opened in March 2024, 1 min from Hongo-sanchome Station, near the University of Tokyo. It grills Benifuji chicken over charcoal; the house dish is 'Arata-yaki', plus skewers like shiro-reba (white liver) and kashiwa-yaki.",
+   "Modern Japanese interior with semi-private rooms. At lunch it is a quick set-meal place for local office workers; at night an izakaya with sake and wine (you can skip the drinks)."
+  ],
+  "november": "Fri 13 Nov, weekday lunch: busy at 12:00–13:00 with office workers, so arrive just before noon.",
+  "highlights": [
+   "Charcoal-grilled chicken set lunch at a local price",
+   "Grilled chicken harami with spicy miso (dinner menu photo)",
+   "Kashiwa-yaki with grated daikon and ponzu"
+  ],
+  "facts": {
+   "hours": "Lunch Mon–Fri 11:30–14:00 (last order 13:30). Dinner Mon–Thu 17:00–23:00, Fri 17:00–23:30, Sat/Sun/holidays 17:00–22:00",
+   "cost": "Lunch about $7–13 (¥1,000–2,000); dinner about $33–53 (¥5,000–8,000) with drinks, less without",
+   "time": "45–60 min",
+   "best_time": "Weekday lunch, arrive before 12:00",
+   "booking": "Online reservations on Tabelog (mostly for dinner); lunch walk-in (unverified)",
+   "getting_there": "Hongo-sanchome Sta.: Oedo line exit 5 (1 min) or Marunouchi line exit 2 (2 min). From the hotel ~25 min walk; from Jimbocho ~20 min walk",
+   "payment": "Visa, Mastercard, JCB, AMEX, PayPay; no IC/e-money",
+   "closed": "No lunch on Sat/Sun/holidays"
+  },
+  "tips": [
+   "Lunch menu details are not on the English Tabelog page: point at what others are eating or ask 'osusume wa?' (what do you recommend?)",
+   "For the Shinkansen day: the Marunouchi line runs direct from Hongo-sanchome to Tokyo Station in ~8 min, so leave by 12:45"
+  ],
+  "links": [
+   {
+    "label": "Tabelog",
+    "url": "https://tabelog.com/en/tokyo/A1310/A131004/13293899/"
+   }
+  ],
+  "sources": [
+   "https://s.tabelog.com/en/tokyo/A1310/A131004/13293899/"
+  ]
+ },
+ "beams_japan": {
+  "tagline": "Six floors of Japanese brands, crafts and Japan-made goods by the select shop BEAMS",
+  "about": [
+   "BEAMS JAPAN is the BEAMS group's Japan-themed flagship in Shinjuku-sanchome. Each floor has a theme: food and souvenirs, regional crafts, fashion (BEAMS, BEAMS PLUS, Ray BEAMS, fennica), collaborations, culture and art."
+  ],
+  "november": "Tue 10 Nov, ~12:45, after Shinjuku Gyoen.",
+  "highlights": [],
+  "facts": {
+   "hours": "11:00–20:00 (1F–5F); irregular holidays (official beams.co.jp, checked Nov 3)",
+   "cost": "Shopping; tax-free with your passport (¥5,000+ in one shop on one day)",
+   "time": "20–45 min",
+   "best_time": "Weekday early afternoon",
+   "booking": "Not needed",
+   "getting_there": "Shinjuku 3-32-6, 5 min from the Shinjuku Gyoen Shinjuku Gate; Shinjuku-sanchome Sta. 2 min",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Start at the top floor and walk down",
+   "Fashion is on the upper floors; souvenirs and food lower down"
+  ]
+ },
+ "uniqlo_shinjuku": {
+  "tagline": "Uniqlo's big Shinjuku flagship: tops, HEATTECH and basics, tax-free",
+  "about": [
+   "The Shinjuku Main Store (新宿本店) is one of Uniqlo's largest Tokyo stores, on 3 floors of the MI Shinjuku building, with the full men's range, UTme! custom T-shirts and RE.UNIQLO repair."
+  ],
+  "november": "Tue 10 Nov, early afternoon.",
+  "highlights": [],
+  "facts": {
+   "hours": "10:00–22:00 daily (official map.uniqlo.com, checked Nov 3)",
+   "cost": "Shopping; tax-free with your passport (¥5,000+ in one shop on one day)",
+   "time": "20–45 min",
+   "best_time": "Weekday early afternoon",
+   "booking": "Not needed",
+   "getting_there": "Shinjuku 3-29-1, direct from Shinjuku-sanchome Sta. exit A5; 5 min from JR Shinjuku",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Japan-only items and sizes can differ from home; try on first",
+   "Tax-free at the till with your passport"
+  ]
+ },
+ "gu_shinjuku": {
+  "tagline": "GU, Uniqlo's cheaper and more trend-led sister brand",
+  "about": [
+   "GU Shinjuku Flags is a very large GU store on the 7th and 8th floors of Flags, right by the JR Shinjuku east-south exit. Men's and women's, no kids' items."
+  ],
+  "november": "Tue 10 Nov, early afternoon.",
+  "highlights": [],
+  "facts": {
+   "hours": "11:00–21:00 daily (official map.gu-global.com, checked Nov 3)",
+   "cost": "Shopping; tax-free with your passport (¥5,000+ in one shop on one day)",
+   "time": "20–45 min",
+   "best_time": "Weekday early afternoon",
+   "booking": "Not needed",
+   "getting_there": "Flags 7–8F, Shinjuku 3-37-1; JR Shinjuku east-south exit, 0 min",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Good for cheap trend tops to try a new style"
+  ]
+ },
+ "public_tokyo": {
+  "tagline": "PUBLIC TOKYO: simple, clean clothes made in Japan",
+  "about": [
+   "PUBLIC TOKYO is a Tokyo brand (TOKYO BASE group) that makes its clothes in Japan: knitwear, shirts and trousers in minimal styles. The men's store is in Lumine 2 at JR Shinjuku."
+  ],
+  "november": "Tue 10 Nov, ~14:30.",
+  "highlights": [],
+  "facts": {
+   "hours": "11:00–21:00 (official public-tokyo.com store list, checked Nov 3)",
+   "cost": "Shopping; tax-free with your passport (¥5,000+ in one shop on one day)",
+   "time": "20–45 min",
+   "best_time": "Weekday early afternoon",
+   "booking": "Not needed",
+   "getting_there": "Lumine Shinjuku 2, 3F (Shinjuku 3-38-2), at JR Shinjuku south / east-south exits",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Pricier than Uniqlo; good for one quality piece such as a sweater"
+  ]
+ },
+ "onitsuka_roppongi": {
+  "tagline": "Onitsuka Tiger sneakers (Mexico 66 and more) in Roppongi Hills",
+  "about": [
+   "Onitsuka Tiger is the Japanese sneaker brand behind the Mexico 66 (the yellow 'Kill Bill' shoe). Prices in Japan are often lower than abroad. This store is at Roppongi Hills, by the Hibiya line exit."
+  ],
+  "november": "Tue 10 Nov, ~15:05.",
+  "highlights": [],
+  "facts": {
+   "hours": "11:00–20:00 (official Onitsuka Tiger store list, checked Nov 3)",
+   "cost": "Shopping; tax-free with your passport (¥5,000+ in one shop on one day)",
+   "time": "20–45 min",
+   "best_time": "Weekday early afternoon",
+   "booking": "Not needed",
+   "getting_there": "Roppongi Hills Metro Hat / Hollywood Plaza B1F, Roppongi 6-4-1; Roppongi Sta. exit 1C",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Other Tokyo stores: Shinjuku 3-26-11, Shibuya (Jinnan), Ikebukuro Parco 2F, Tokyo Midtown Yaesu (NIPPON MADE line)"
+  ]
+ },
+ "kapital_roppongi": {
+  "tagline": "KAPITAL: hand-finished denim from Kojima, Okayama",
+  "about": [
+   "KAPITAL is a denim brand from Kojima in Okayama, Japan's jeans town, known for hand-made dyeing, washes and patchwork. SOHO Roppongi is one of its Tokyo shops (the others are in Ebisu, Shirokanedai and Ginza)."
+  ],
+  "november": "Tue 10 Nov, ~15:30.",
+  "highlights": [],
+  "facts": {
+   "hours": "11:00–20:00 (official kapital.jp, checked Nov 3)",
+   "cost": "Shopping; tax-free with your passport (¥5,000+ in one shop on one day)",
+   "time": "20–45 min",
+   "best_time": "Weekday early afternoon",
+   "booking": "Not needed",
+   "getting_there": "Roppongi Hills Hillside 1F, Roppongi 6-10-1; ~5 min from Roppongi Sta.",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Ask for the shop card: each store has its own"
+  ]
+ },
+ "yodobashi_akiba": {
+  "tagline": "Nine-floor electronics store by Akihabara Station: phone and tablet cases on 1F",
+  "about": [
+   "Yodobashi Camera Multimedia Akiba is one of Japan's biggest electronics stores, right next to JR Akihabara Station on the Showa-dori (east) side. The sales floors are 1F–6F; 7F has shops like Uniqlo and Daiso, and 8F is a restaurant floor.",
+   "For this trip it is the easy place for an iPhone case and an iPad case: 1F has smartphones, an Apple shop and a big wall of cases, screen protectors and chargers for every recent model."
+  ],
+  "november": "Open every day. Evenings after 20:00 are quieter than weekend afternoons.",
+  "highlights": [
+   "1F: iPhone and iPad cases, screen protectors, cables",
+   "6F: games, toys, model kits and capsule toys",
+   "8F: restaurant floor until 23:00"
+  ],
+  "facts": {
+   "hours": "Sales floors 09:30–22:00 daily; 8F restaurants 11:00–23:00",
+   "cost": "Free to enter",
+   "time": "30–45 min for cases",
+   "best_time": "Weekday evenings",
+   "booking": "Not needed",
+   "getting_there": "JR Akihabara Showa-dori exit, 1 min; Hibiya line Akihabara is next to it; ~6 min walk from the hotel",
+   "payment": "Cards, IC cards and QR payments. Tax-free with your passport (refund method from 1 Nov 2026)",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Check your exact iPad model first (Settings → General → About); cases are sorted by model.",
+   "Ask for tax-free if one receipt is ¥5,000 or more before tax; keep the goods unused for the KIX customs check."
+  ],
+  "eat": [],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.yodobashi-akiba.com/"
+   }
+  ],
+  "sources": [
+   "https://www.yodobashi-akiba.com/information",
+   "https://japaniche.org/places/yodobashi-camera-multimedia-akiba"
+  ]
+ }
+}

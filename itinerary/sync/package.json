@@ -1,0 +1,8 @@
+{
+  "name": "jp26-cards-sync",
+  "private": true,
+  "description": "Flashcard sync for the itinerary Words tab",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "pg": "^8.13.1" }
+}

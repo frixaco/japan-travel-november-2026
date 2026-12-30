@@ -1,0 +1,743 @@
+{
+ "bamboo": {
+  "tagline": "Arashiyama's famous path through towering bamboo – free, and quiet only at dawn",
+  "about": [
+   "The Arashiyama Bamboo Grove (Chikurin no Komichi) is a walking path lined with tall, thick green bamboo stalks that creak and rustle in the wind. It is free, has no gate and is open at all hours. It is short: you can walk the whole bamboo section in 10–15 minutes.",
+   "It is one of the most photographed places in Japan, which is the problem: from about 09:00 the path is shoulder-to-shoulder with tour groups and rickshaws. At 07:30 it is still calm enough to hear the bamboo and take photos with nobody in them.",
+   "The path links several other sights: the north gate of Tenryu-ji (your next stop), the small Nonomiya Shrine with its black, unpeeled-wood torii, the Okochi Sanso villa at the top."
+  ],
+  "november": "Bamboo stays green all year, so the grove itself looks the same; mid-November mornings are cool (around 8–12°C), so bring a light jacket. Sunday 15 Nov is in the busy leaf season – go at 07:00 as planned, because by 09:30 it will be packed.",
+  "highlights": [
+   "The densest, tallest stretch just uphill from the Tenryu-ji north gate junction – best for the classic photo",
+   "Nonomiya Shrine: tiny shrine with a black kuroki torii (unbarked wood) and moss garden, free",
+   "Brushwood (shiba-gaki) fences along the path – part of the classic look",
+   "Okochi Sanso villa at the top: gardens, mountain views and matcha + a sweet included, $6.30 (¥1,000), opens 09:00"
+  ],
+  "facts": {
+   "hours": "Always open (public path)",
+   "cost": "Free",
+   "time": "30–45 min (walk it slowly, both directions)",
+   "best_time": "Before 08:00; after 09:00 it is very crowded",
+   "booking": "Not needed",
+   "getting_there": "JR Sagano line Kyoto → Saga-Arashiyama, $1.50 (¥240), ~15 min; then ~10 min walk south-west. Take a train leaving Kyoto around 07:00.",
+   "payment": "Free; IC card (Suica) works on JR",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Walk uphill from the Tenryu-ji end towards Okochi Sanso, then turn back – the same stretch looks different in each direction and you end up next to Tenryu-ji's north gate (it opens only at 08:30; on 15 Nov the 07:30 early opening is at the main garden entrance, a 5–10 min walk round).",
+   "For an empty-path photo, stand still and wait for gaps; shoot upwards to make the bamboo look endless. Don't block the path with a tripod when people come.",
+   "Do not touch, carve or write on the bamboo – carved graffiti has damaged stalks here and it is treated as vandalism. Stay on the path; the fenced areas are private.",
+   "Rickshaw pullers will offer rides; they are pricey and you don't need one for this short path."
+  ],
+  "eat": [
+   {
+    "name": "Convenience store breakfast before the train",
+    "what": "Onigiri (rice ball), egg sandwich, hot canned coffee",
+    "price": "about $1–1.60 (¥150–250) per item",
+    "where": "Kyoto Station area konbini (7-Eleven, FamilyMart, Lawson) before your ~07:00 train",
+    "note": "Almost nothing in Arashiyama is open at 07:30; eat on the way, not on the bamboo path"
+   },
+   {
+    "name": "Okochi Sanso tea house",
+    "what": "Matcha and a small sweet – included in the villa ticket",
+    "price": "$6.30 (¥1,000) entry incl. tea",
+    "where": "Top of the bamboo path",
+    "note": "Opens 09:00, so only fits if you come back up after Tenryu-ji"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Arashiyama guide (japan-guide)",
+    "url": "https://www.japan-guide.com/e/e3912.html"
+   },
+   {
+    "label": "Arashiyama leaf status (tenki.jp)",
+    "url": "https://tenki.jp/kouyou/6/29/36562.html"
+   }
+  ],
+  "sources": [
+   "https://www.japan-guide.com/e/e3912.html",
+   "https://www.sagano-kanko.co.jp/faq/",
+   "https://tenki.jp/kouyou/6/29/36562.html"
+  ]
+ },
+ "tenryuji": {
+  "tagline": "Arashiyama's great Zen temple with a 700-year-old pond garden facing the mountains",
+  "about": [
+   "Tenryu-ji was founded in 1339 and is ranked among Kyoto's five great Zen temples; it is a UNESCO World Heritage site. The reason to come is the Sogenchi pond garden, designed by the Zen monk Muso Soseki: a pond with rocks and pines that 'borrows' the forested Arashiyama hills behind it as its backdrop.",
+   "There are two levels of ticket. The garden ticket lets you walk around the pond and up through the hillside flower garden (Hyakkaen) to the north gate. The extra 'buildings' ticket lets you inside the Daihojo (main hall) and Shoin, where you sit on the wooden veranda and look straight across the pond – the classic Tenryu-ji view.",
+   "A third, separate ticket is for the Hatto (Dharma Hall), whose ceiling has a huge Cloud Dragon painted by Kayama Matazo that seems to stare at you wherever you stand. During the autumn special period it is open every day from 09:00."
+  ],
+  "november": "Tenryu-ji is opening its garden early, at 07:30, from 14–30 Nov 2026 for the autumn colours (garden entrance only). On 15 Nov expect the maples around the pond to be starting to turn, with a mix of green, yellow and orange; forecasts put Arashiyama's peak between ~13 Nov (tenki.jp) and ~24 Nov (Weathernews).",
+  "highlights": [
+   "Sit on the Daihojo veranda and look across Sogenchi pond to the hills (needs the +$1.90 buildings ticket)",
+   "The stone 'dragon gate' waterfall arrangement on the far side of the pond, opposite the hall",
+   "Hyakkaen hillside garden on the walk up to the north gate – maples and moss",
+   "Cloud Dragon ceiling in the Hatto (separate $3.20 ticket, from 09:00) – walk around and watch its eyes follow you"
+  ],
+  "facts": {
+   "hours": "Garden 08:30–17:00 (last entry 16:50); special early opening 07:30 from 14–30 Nov 2026 at the garden entrance only – the north gate entrance opens 08:30. Buildings 08:30–16:45 (last entry 16:30). Hatto Cloud Dragon 09:00–16:30 daily, 19 Sep–6 Dec 2026",
+   "cost": "Garden $3.20 (¥500); garden + buildings $5.10 (¥800); Hatto Cloud Dragon extra $3.20 (¥500)",
+   "time": "1 h (garden + Daihojo); +15 min for the Cloud Dragon",
+   "best_time": "As soon as it opens; tour groups arrive from ~09:30",
+   "booking": "Not needed – buy at the gate",
+   "getting_there": "From the bamboo grove: north gate (Kitamon) is on the bamboo path, a few minutes' walk. Main gate is on the main street, 5 min from Randen Arashiyama station, 13 min from JR Saga-Arashiyama",
+   "payment": "Buy tickets at the garden, main building (kuri) or north gate counters; bring cash to be safe (card acceptance not stated on the official site)",
+   "closed": "Open daily; buildings can close without notice for ceremonies"
+  },
+  "tips": [
+   "Your plan: walk the bamboo grove from 07:00, then at ~07:30 walk round (5–10 min) to the main garden entrance, which opens at 07:30 on 14–30 Nov; the north gate by the bamboo opens only at 08:30. See the pond garden first, then climb through the hillside garden and leave by the north gate.",
+   "Pay the extra $1.90 (¥300) for the buildings. The view from the Daihojo veranda over the pond is the best part of the visit and it costs little. Shoes come off at the entrance – wear socks without holes.",
+   "The Cloud Dragon (Hatto) only opens at 09:00, so see the garden and halls first, then the Hatto on your way out to the main gate. Follow the signs on photography inside the Hatto.",
+   "Alternative if you want the garden at its quietest: on 15 Nov the main garden entrance opens at 07:30 – you could do Tenryu-ji first, then exit by the north gate into the bamboo grove. The trade-off is a busier bamboo path at ~08:30.",
+   "Exit through the main gate onto the main street; Togetsukyo Bridge is ~5 min walk south."
+  ],
+  "eat": [
+   {
+    "name": "Shigetsu (Tenryu-ji's own Zen vegetarian restaurant)",
+    "what": "Shojin ryori set 'Yuki': rice, soup and five vegetable dishes",
+    "price": "$24 (¥3,800) + $3.20 (¥500) garden ticket",
+    "where": "Inside the temple grounds",
+    "note": "11:00–14:00, closed Thursdays; reserve at least 2 days ahead on the official form. Michelin Bib Gourmand. It opens at 11:00 and you leave Arashiyama by ~11:30 for the 11:43 Randen tram, so it is too tight today – Yoshimura at 10:30 fits better."
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site – admission (EN)",
+    "url": "https://www.tenryuji.com/en/visit/"
+   },
+   {
+    "label": "Official 2026 events (autumn early opening)",
+    "url": "https://www.tenryuji.com/en/info/"
+   },
+   {
+    "label": "Cloud Dragon (Hatto)",
+    "url": "https://www.tenryuji.com/en/unryuzu/"
+   },
+   {
+    "label": "Shigetsu restaurant",
+    "url": "https://www.tenryuji.com/en/shigetsu/"
+   }
+  ],
+  "sources": [
+   "https://www.tenryuji.com/visit/",
+   "https://www.tenryuji.com/en/visit/",
+   "https://www.tenryuji.com/en/info/",
+   "https://www.tenryuji.com/en/unryuzu/",
+   "https://www.tenryuji.com/en/shigetsu/",
+   "https://www.japan-guide.com/e/e3912.html",
+   "https://tenki.jp/kouyou/6/29/36562.html",
+   "https://www.travelvoice.jp/20261008-160646"
+  ]
+ },
+ "togetsukyo": {
+  "tagline": "Arashiyama's landmark 'Moon Crossing Bridge' with the forested mountain behind",
+  "about": [
+   "Togetsukyo is the long, low bridge over the Katsura (Oi) river that you see in every Arashiyama photo. The name means 'Moon Crossing Bridge'. It was first built in the Heian period; today's version dates from the 1930s, with wooden-style railings so it still looks old from a distance.",
+   "It's free and takes a few minutes to cross. The point is the view: the bridge with Mt Arashiyama rising behind it, covered in maples and pines that turn orange and red in autumn. Rowing boats float on the calm water upstream.",
+   "Around it are the main shopping street, riverside paths, the small Nakanoshima park on the south bank and, uphill on the south side, the Iwatayama Monkey Park."
+  ],
+  "november": "At 09:15 on 15 Nov the mountain should be in its early colour stage – patches of orange and red on a mostly green-and-yellow slope (tenki.jp forecasts Arashiyama's peak from ~13 Nov, Weathernews ~24 Nov). Expect it to be busy by 10:00 on a Sunday in leaf season.",
+  "highlights": [
+   "Classic photo: from the north-bank riverside path just upstream (west) of the bridge, with the mountain behind",
+   "Walk to the middle of the bridge and look upstream at the river gorge and boats",
+   "Nakanoshima park (south end) for a side view of the whole bridge",
+   "Iwatayama Monkey Park on the south side: free-roaming macaques and a city view, $5.10 (¥800), 09:00–16:30 – only if you skip something else (about a 10 min uphill hike from the entrance)"
+  ],
+  "facts": {
+   "hours": "Always open",
+   "cost": "Free",
+   "time": "20–30 min",
+   "best_time": "Early morning (before 09:00) for few people; in autumn any time for colour",
+   "booking": "Not needed",
+   "getting_there": "~5 min walk south from Tenryu-ji's main gate; Randen Arashiyama station 3 min (your tram to Ryoan-ji leaves from here). JR Saga-Arashiyama is ~15 min on foot north",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "The bridge has narrow pavements and cars and buses cross it. Don't stop in the middle of the walkway or step into the road for photos.",
+   "The Hozugawa river boats from Kameoka finish just upstream – you may see them gliding in.",
+   "Plan: early lunch at 10:30 (Yoshimura opens 10:30 in tourist season – be at the door a few minutes early to beat the queue), then leave the bridge by ~11:30. Walk 3 min to Randen Arashiyama for the 11:43 tram to Ryoanji (change at Katabiranotsuji).",
+   "If Yoshimura has a long queue at 10:30, don't wait past ~10:45 – grab a snack on the main street instead. Missing the 11:43 tram is no drama: the Randen runs often, so just take the next one."
+  ],
+  "eat": [
+   {
+    "name": "Arashiyama Yoshimura",
+    "what": "Hand-made soba; Tenzaru-zen (cold soba + tempura + rice) or the cheaper Arashiyama-zen",
+    "price": "$16.20 (¥2,560) Tenzaru-zen; $12.50 (¥1,980) Arashiyama-zen (regular menu – a special autumn menu runs 23 Oct–7 Dec, prices may differ)",
+    "where": "North end of Togetsukyo, 2nd building west; upstairs windows face the bridge",
+    "note": "Tourist-season hours 10:30–17:00, open daily; English menu. Arrive at opening – queues build from late morning. Ideal early lunch before the 11:30 departure"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Arashiyama guide (japan-guide)",
+    "url": "https://www.japan-guide.com/e/e3912.html"
+   },
+   {
+    "label": "Arashiyama Yoshimura (shop info)",
+    "url": "https://yoshimura-gr.com/arashiyama/shop/"
+   }
+  ],
+  "sources": [
+   "https://www.japan-guide.com/e/e3912.html",
+   "https://yoshimura-gr.com/arashiyama/shop/",
+   "https://yoshimura-gr.com/arashiyama/menu/",
+   "https://tenki.jp/kouyou/6/29/36562.html",
+   "https://www.travelvoice.jp/20261008-160646"
+  ]
+ },
+ "ryoanji": {
+  "tagline": "Kyoto's famous Zen rock garden: 15 stones in raked white gravel, plus a quiet pond walk",
+  "about": [
+   "Ryoan-ji is a Zen temple (Rinzai school) founded in 1450 by the samurai lord Hosokawa Katsumoto. It is part of the UNESCO 'Historic Monuments of Ancient Kyoto' and is best known for one thing: the dry rock garden (karesansui) in front of the abbot's hall.",
+   "The garden is a walled rectangle of raked white gravel, about 25 m × 10 m, with 15 stones set in five groups on small moss islands. Nobody knows for sure who made it or what it means. A famous detail: from any spot on the veranda you can see at most 14 of the 15 stones at once.",
+   "You sit on the wooden veranda and just look; that is the whole visit to the garden. Behind the hall there is a stone water basin carved with four characters that read 'I only know contentment'. After that a path loops round Kyoyochi pond, the large pond in front of the temple, under maples and pines. It is greener and quieter than the rock garden.",
+   "It is a calm 45 min to 1 h stop and a good counterweight to the crowds at Kinkaku-ji, which is a ~25 min walk away."
+  ],
+  "november": "Sun 15 Nov, ~12:20 — the middle of the day on a leaf-season Sunday, so the veranda will be busy; people come and go, so wait a minute and a front spot opens. The maples are around Kyoyochi pond, not in the rock garden itself. With the forecasts disagreeing (Arashiyama peak from 13 Nov per tenki.jp, ~24 Nov per Weathernews), expect partly turned maples on the pond walk.",
+  "highlights": [
+   "The rock garden from the abbot's hall veranda: try to count all 15 stones",
+   "The low earthen wall behind the garden, stained by age into brown and orange bands",
+   "The 'I only know contentment' stone water basin behind the hall (a copy; the original is in a closed tea room)",
+   "Kyoyochi pond walk: water lilies, a small island shrine and maples on the far bank"
+  ],
+  "facts": {
+   "hours": "08:00–17:00 (1 Mar–30 Nov, official). 15 Nov is a normal open day",
+   "cost": "$3.80 (¥600) adults (official)",
+   "time": "45 min–1 h",
+   "best_time": "08:00 opening is quietest; midday on a Sunday is busy but still calm compared with Kinkaku-ji",
+   "booking": "Not needed — buy at the gate",
+   "getting_there": "From Arashiyama: Randen (Keifuku) tram from Arashiyama station (3 min from Togetsukyo), change at Katabiranotsuji to the Kitano line, get off at Ryoanji, then ~7 min walk north up the hill. $1.60 (¥250) for the whole trip, IC card OK. On 15 Nov the 11:43 from Arashiyama reaches Ryoanji at 12:05 (6 min wait at Katabiranotsuji). On to Kinkaku-ji: ~25 min walk east along Kinukake-no-michi road (about 2 km), or city bus 59 from Ryoanji-mae stop to Kinkakuji-michi",
+   "payment": "Bring cash for the ticket (card payment not confirmed)",
+   "closed": "Open every day"
+  },
+  "tips": [
+   "Your plan: leave Togetsukyo ~11:30, walk 4 min to Randen Arashiyama, 11:43 tram → change at Katabiranotsuji → Ryoanji 12:05, ~10 min walk up to the temple, leave ~13:15, walk to Kinkaku-ji ~13:45.",
+   "Shoes come off at the abbot's hall; bring socks (the wooden floor is cold in November).",
+   "The Randen is a small one- or two-car tram. Tap your IC card when you get off; at Katabiranotsuji just change platforms, the fare stays $1.60 (¥250) for the whole trip.",
+   "Do the pond loop after the rock garden. It is where the autumn colour is and has far fewer people.",
+   "Kinukake-no-michi, the road to Kinkaku-ji, is an ordinary road with pavement, gently up and down, easy to follow on Google Maps."
+  ],
+  "eat": [],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site (JP)",
+    "url": "http://www.ryoanji.jp/smph/"
+   },
+   {
+    "label": "Official site (EN)",
+    "url": "http://www.ryoanji.jp/smph/eng/"
+   }
+  ],
+  "sources": [
+   "http://www.ryoanji.jp/smph/",
+   "https://ekitan.com/transit/route/sf-4848/st-6147?dt=20261115&tm=1140"
+  ]
+ },
+ "kinkakuji": {
+  "tagline": "Kyoto's Golden Pavilion: a gold-leaf Zen relic hall reflected in a pond",
+  "about": [
+   "Kinkaku-ji (formally Rokuon-ji) began as the retirement villa of shogun Ashikaga Yoshimitsu and became a Zen temple after his death in 1408. The top two floors of the pavilion are covered in pure gold leaf and a golden phoenix sits on the roof. Each floor is a different style: palace style at the bottom, samurai-house style in the middle, Chinese Zen-hall style on top.",
+   "The building you see is a 1955 rebuild — a young monk burned the original in 1950 — and the gold was fully re-laid in 1987, which is why it looks so bright. You can't go inside; the visit is a one-way garden loop around the pond.",
+   "The first view, straight across Kyoko-chi pond, is the famous postcard shot and the busiest spot in the temple. After that the path passes right beside the pavilion, climbs past Anmintaku pond and the small Ryumon waterfall with its 'carp stone', reaches the Sekkatei tea house, and ends at souvenir stalls, a small outdoor tea spot and Fudo-do hall.",
+   "It's a short visit (30–45 min) and very crowded, but seeing the gold in sunshine is genuinely striking. Go in expecting a crowd, take your photo, then enjoy the quieter back half of the garden."
+  ],
+  "november": "Sun 15 Nov, ~13:45 — Sunday afternoon in leaf season, so expect the peak crowd of the week. Maples around the pond and on the hillside path should be just starting to turn: Weathernews forecasts nearby Kitano Tenmangu's peak around 25 Nov, so expect mostly green with some red/orange. Sunset is ~16:50, so at 13:45–15:00 the gold is still in direct sun if the day is clear.",
+  "highlights": [
+   "The first view across Kyoko-chi pond: the gold pavilion and its reflection, with Ashihara island in front",
+   "The golden phoenix on the roof — easiest to see from the path beside the pavilion",
+   "Rikushu-no-matsu: a pine trained into the shape of a ship, beside the old abbot's quarters (hojo)",
+   "Ryumon waterfall with the 'carp stone' that is trying to climb it and become a dragon",
+   "Sekkatei tea house (Edo period) on the hill, named for the evening view of the pavilion",
+   "Fudo-do hall at the exit, and the coin-tossing statues along the garden path"
+  ],
+  "facts": {
+   "hours": "09:00–17:00, open every day",
+   "cost": "$3.20 (¥500) adults. The ticket is a paper talisman (ofuda) — keep it as a souvenir",
+   "time": "40 min–1 h",
+   "best_time": "09:00 opening or after 16:00. Early afternoon on a Sunday you'll be in the thick of the crowd, but the afternoon sun is good on the gold",
+   "booking": "Not needed — buy at the gate",
+   "getting_there": "Kinkakuji-michi bus stop (city bus 12, 59, 204, 205, M1), then ~5 min walk. From the plan (after Ryoan-ji): ~25 min walk east along Kinukake-no-michi road, arriving ~13:45, or city bus 59 from Ryoanji-mae to Kinkakuji-michi. Back: bus 204/205 to Kitaoji, then Karasuma subway to Kyoto. A taxi Kitaoji ↔ Kinkaku-ji is ~10 min, ~$9.50 (¥1,500) per japan-guide",
+   "payment": "Cash, or the temple's cashless system (Omairi Pay) for tickets; charms and goshuin stamps excluded. Keep a ¥500 coin handy",
+   "closed": "Open daily (hours can change for special exhibitions)"
+  },
+  "tips": [
+   "At the first viewpoint, don't fight for the front-row rail. Take your photo, then move along — the path gives other good angles a minute later, and the crowd pushes you forward anyway.",
+   "The route is one-way and there's no going back once you pass the pavilion, so take your pond photos at the start.",
+   "Lunch is in Arashiyama before Ryoan-ji — good, because there's nowhere to eat inside the garden and no lockers. Carry a drink.",
+   "There are steps and slopes after the pavilion. Wheelchairs/strollers can only go as far as the pavilion and come back the same way.",
+   "City buses are packed in November. From Kinkaku-ji, the bus to Kitaoji subway is usually faster than a bus all the way to Kyoto Station. If the bus queue is huge, share or take a taxi to Kitaoji.",
+   "It closes at 17:00 (no separate last-entry time is listed), so a ~13:45 arrival leaves plenty of slack if you linger at Ryoan-ji — don't rush the Arashiyama morning. The temple's live camera (official site) shows the crowd."
+  ],
+  "eat": [
+   {
+    "name": "Tea spot by the exit (near Fudo-do)",
+    "what": "Matcha with a small sweet, sitting outdoors",
+    "price": "Not listed online — check the board",
+    "where": "Just after the paid garden exit, before the souvenir stalls",
+    "note": "Mentioned by japan-guide; price not verified. A good mid-afternoon break since lunch was in Arashiyama"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.shokoku-ji.jp/en/kinkakuji/"
+   },
+   {
+    "label": "Hours, fees, access",
+    "url": "https://www.shokoku-ji.jp/en/kinkakuji/access/"
+   },
+   {
+    "label": "Garden route guide",
+    "url": "https://www.shokoku-ji.jp/en/kinkakuji/guide/"
+   },
+   {
+    "label": "japan-guide",
+    "url": "https://www.japan-guide.com/e/e3908.html"
+   }
+  ],
+  "sources": [
+   "https://www.shokoku-ji.jp/en/kinkakuji/access/",
+   "https://www.shokoku-ji.jp/kinkakuji/access/",
+   "https://www.shokoku-ji.jp/en/kinkakuji/faq/",
+   "https://www.shokoku-ji.jp/en/kinkakuji/guide/",
+   "https://www.japan-guide.com/e/e3908.html",
+   "https://weathernews.jp/koyo/spot/26132/",
+   "https://tenki.jp/kouyou/expectation.html"
+  ]
+ },
+ "byodoin": {
+  "tagline": "Uji's 1,000-year-old Phoenix Hall — the temple on the ¥10 coin",
+  "about": [
+   "Byodo-in was a Fujiwara-clan villa turned temple in 1052. Its Phoenix Hall (Hoo-do), built in 1053, is one of the few wooden buildings left from the Heian period. It sits on an island in Aji-ike pond and was designed to look like the Pure Land paradise of Amida Buddha. It's the building on the ¥10 coin — bring one and compare.",
+   "The hall's two wings and tail corridor make it look like a bird spreading its wings, with two bronze phoenixes on the roof. From the far side of the pond you can see the gilded Amida Buddha's face through a round window in the door lattice.",
+   "Inside the Phoenix Hall (separate timed ticket) is the gilded wooden Amida Buddha by the sculptor Jocho, a National Treasure, and wooden bodhisattvas riding clouds and playing instruments high on the walls. There are 52 in the set; about half are in the hall and the rest are in the Hoshokan museum next door. The museum is modern and well done, and also shows the original bronze phoenixes and the temple bell up close.",
+   "It's calm, compact and easy to do well in about an hour. It pairs naturally with the tea shops on the approach street and Uji Bridge."
+  ],
+  "november": "Mon 16 Nov, from 08:45 — a weekday morning, so it's the quietest time you'll get. About 200 maples are on the grounds; tenki.jp says they usually colour from mid-Nov to early Dec and Weathernews forecasts the peak around 25 Nov. So expect early colour, partly red and mostly green, rather than full peak. Phoenix Hall interior waits are longer this autumn because the group size was cut to 35 from 16 Oct 2026.",
+  "highlights": [
+   "The classic view: Phoenix Hall and its reflection from the east bank of Aji-ike pond",
+   "Phoenix Hall interior: Jocho's gilded Amida Buddha and the cloud bodhisattvas on the walls (timed ticket)",
+   "Hoshokan museum: the original bronze phoenixes, the temple bell and the cloud bodhisattvas, at eye level",
+   "Amida's face through the round window in the hall's front lattice — look from across the pond",
+   "Pull out a ¥10 coin and match it to the real building"
+  ],
+  "facts": {
+   "hours": "Garden 08:45–17:30 (last entry 17:15). Hoshokan museum 09:00–17:00. Phoenix Hall interior tours 09:30–16:10, every 20 min (ticket desk in the garden opens 09:10)",
+   "cost": "$4.40 (¥700) garden + museum. Phoenix Hall interior +$1.90 (¥300), cash only",
+   "time": "1–1.5 h (add waiting time if you want the interior)",
+   "best_time": "Right at 08:45 opening on a weekday — that's exactly the plan",
+   "booking": "No advance booking. Buy the timed interior ticket at the desk inside the garden on the day — it can sell out for the day in busy seasons",
+   "getting_there": "JR Uji Sta. (JR Nara line from Kyoto, ~17–20 min by rapid) → ~10 min walk via Ujibashi-dori and the Byodo-in omotesando. Keihan Uji Sta. is also ~10 min, across Uji Bridge",
+   "payment": "Main admission: cards, QR codes and e-money OK. Phoenix Hall interior and goshuin stamp: cash only",
+   "closed": "Garden and museum open every day. The on-site tea room Toka is closed Mon–Wed, so it is closed on Mon 16 Nov. Night openings are suspended"
+  },
+  "tips": [
+   "Order of play: buy the garden ticket at 08:45, walk straight to the Phoenix Hall interior desk, and be there when it opens at 09:10 to get the 09:30 tour. Then see the pond views and the Hoshokan museum while you wait. A 09:30 tour (about 15 min) has you out by about 10:15 for the tea street.",
+   "Be at the hall entrance at least 5 minutes before your slot. Late arrivals can't change their time or get a refund.",
+   "Re-entry isn't normally allowed. Since Oct 2026, though, you can leave and come back by showing your unused interior ticket at the main gate — handy if you get a late slot and want tea outside first. Once your interior tour is done, no re-entry.",
+   "The tour inside is in Japanese only. Ask at the desk for the English leaflet, and read about the Amida statue and cloud bodhisattvas beforehand. No photos inside the hall or the museum.",
+   "The gravel paths are rough, so wear proper shoes. Coin lockers are at JR Uji station if you're carrying anything big (today your suitcase stays at the Kyoto hotel)."
+  ],
+  "eat": [
+   {
+    "name": "Nakamura Tokichi, Byodo-in branch",
+    "what": "Matcha drinks and sweets, self-service café plus to-go window",
+    "price": "Menu is only shown as photos online. A third-party listing gives the Byodo-in-only parfait at $11.40 (¥1,800) — unverified",
+    "where": "On the Byodo-in omotesando, about 100 m in from the junction near Uji Bridge (on the left coming from the bridge)",
+    "note": "Shop and café 10:00–17:00 (last order 16:30). No reservations"
+   },
+   {
+    "name": "Ito Kyuemon, Byodo-in branch",
+    "what": "Tea, matcha sweets and souvenirs (shop)",
+    "price": "Varies",
+    "where": "1 min walk from Byodo-in",
+    "note": "09:30–17:30, open Mondays — the first shop on the approach to open"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site",
+    "url": "https://www.byodoin.or.jp/en/"
+   },
+   {
+    "label": "Hours & fees",
+    "url": "https://www.byodoin.or.jp/en/guide/"
+   },
+   {
+    "label": "Phoenix Hall interior",
+    "url": "https://www.byodoin.or.jp/en/guide/internal-view/"
+   },
+   {
+    "label": "Capacity change notice (Oct 2026)",
+    "url": "https://www.byodoin.or.jp/en/news/cat23/20261016/"
+   }
+  ],
+  "sources": [
+   "https://www.byodoin.or.jp/en/guide/",
+   "https://www.byodoin.or.jp/en/guide/internal-view/",
+   "https://www.byodoin.or.jp/en/news/cat23/20261016/",
+   "https://www.byodoin.or.jp/en/faq/public/",
+   "https://www.byodoin.or.jp/en/",
+   "https://tenki.jp/kouyou/6/29/30842.html",
+   "https://weathernews.jp/koyo/spot/26136/",
+   "https://tokichi.jp/pages/byodo-in-store-page",
+   "https://www.itohkyuemon.co.jp/corporate/shop/byodoin/"
+  ]
+ },
+ "uji_bridge": {
+  "tagline": "Japan's tea town: an ancient bridge, the Tale of Genji, and matcha everything",
+  "about": [
+   "Uji has grown Japan's most prized green tea for about 800 years. 'Uji matcha' is the benchmark name across Japan. The short walk from JR Uji station along Ujibashi-dori, then down the Byodo-in omotesando approach, is lined with old tea merchants selling matcha, gyokuro and sencha, plus parfaits, soft-serve and green-tea soba.",
+   "Uji Bridge was first built in 646 and is counted among Japan's oldest bridges (today's bridge is modern). It's the setting of the last ten chapters of the Tale of Genji, and a statue of the author Murasaki Shikibu stands at the west end. Look for the small projecting balcony (san-no-ma) on the upstream side, where water for tea was traditionally drawn.",
+   "Right by the east end of the bridge is Tsuen, a tea shop founded in 1160 and claimed as one of Japan's oldest businesses. Across the river is Taiho-an, a city-run tea house where anyone can sit for a proper bowl of tea with a sweet, no experience needed.",
+   "This is the place to buy tea for your parents: real Uji tea in tins or bags, at fair prices, from shops that have done this for centuries."
+  ],
+  "november": "Mon 16 Nov, ~10:00–11:30 — a weekday, so calmer than weekends. The riverbank and the hills behind Uji should be just starting to colour; Koshoji temple's maple slope usually peaks late Nov–early Dec (tenki.jp). Shops open around 10:00, so this is perfect timing.",
+  "highlights": [
+   "Byodo-in omotesando: the 300 m tea street between the river and Byodo-in, smelling of roasting hojicha",
+   "Tsuen at the east end of Uji Bridge — tea shop since 1160, with a tea room overlooking the river",
+   "Uji Bridge and the Murasaki Shikibu statue at its west end",
+   "Ito Kyuemon's November-only momiji (autumn-leaf) matcha parfait",
+   "Taiho-an municipal tea house — a sit-down tea with a seasonal wagashi sweet"
+  ],
+  "facts": {
+   "hours": "Most shops 09:30/10:00–17:30. Nakamura Tokichi Byodo-in 10:00–17:00; Ito Kyuemon Byodo-in shop 09:30–17:30; Tsuen 10:30–17:30 (last order 16:00); Taiho-an 10:00–16:00",
+   "cost": "Free to walk. Matcha parfait ~$8.80–10.70 (¥1,390–1,690); Taiho-an tea + sweet $9.50 (¥1,500); tea to take home in all price ranges",
+   "time": "1–1.5 h",
+   "best_time": "10:00–11:30 on a weekday, before the lunchtime crowds",
+   "booking": "Not needed. Taiho-an takes same-day walk-ins (or book online); exchange for a ticket at the Uji tourist centre opposite",
+   "getting_there": "From Byodo-in's main gate you're already on the omotesando. Uji Bridge is at its north end. JR Uji Sta. is ~10 min walk back west along Ujibashi-dori",
+   "payment": "Big tea houses take cards; smaller stalls may be cash only",
+   "closed": "Tsuen, Ito Kyuemon and Nakamura Tokichi list no regular Monday closing (all checked Oct 2026). Byodo-in's own tea room Toka is closed Mon"
+  },
+  "tips": [
+   "Buying tea to take home: matcha goes stale fast once opened and must stay airtight and cool. For parents, sencha or hojicha in a sealed tin or bag is the safer gift; buy matcha in small tins (20–40 g). Bigger tea houses do tax-free (menzei) sales — bring your passport. From 1 Nov 2026 tax-free shops charge the full price including tax and refund it after customs confirms export at departure (NTA), so keep the goods to show at Kansai Airport.",
+   "Taiho-an note: on Mon 16 Nov its calendar shows a sencha service (Nijo school), not matcha. Sencha is $9.50 (¥1,500), takes ~40 min, and is served by a tea master. Choose it if you want the ceremony feel; for matcha, go to a café instead.",
+   "Ito Kyuemon's parfaits come as single (¥1,390) or a 'tea set' with matcha drink (¥1,890). The set is worth it if you've never had real Uji matcha.",
+   "Nakamura Tokichi's main store (Honten, by JR Uji station) is the famous one, with long waits by late morning. The Byodo-in branch is the faster, closer option. Neither takes reservations.",
+   "The omotesando is narrow. Finish soft-serve or snacks at the shop's counter or bench instead of eating while walking, which is frowned on here."
+  ],
+  "eat": [
+   {
+    "name": "Ito Kyuemon (JR Uji ekimae tea room, or Uji Honten tea room)",
+    "what": "Momiji matcha parfait (early–late Nov only) or Ito Kyuemon parfait; matcha soba at lunch",
+    "price": "Momiji parfait $8.80 (¥1,390), with matcha drink $12 (¥1,890); basic parfait $6.90 (¥1,090)",
+    "where": "Ekimae branch: 1 min from JR Uji south exit. Honten: ~5 min from Keihan Uji, across the bridge",
+    "note": "10:00–18:00, tea room last order 17:30. Live waiting time on their site"
+   },
+   {
+    "name": "Tsuen (通圓)",
+    "what": "Matcha with a sweet, or cold matcha drinks, by the river",
+    "price": "Check the menu at the door",
+    "where": "East end of Uji Bridge, opposite Keihan Uji Sta.",
+    "note": "10:30–17:30 (last order 16:00), open daily"
+   },
+   {
+    "name": "Nakamura Tokichi Honten",
+    "what": "Nama-cha jelly (matcha jelly with red bean and mochi balls) — the signature",
+    "price": "About $8.70 (¥1,380) per a third-party listing — unverified",
+    "where": "~2 min from JR Uji station",
+    "note": "10:00–17:30, café last order 16:30. Expect a queue; no reservations"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Uji tourism (Taiho-an)",
+    "url": "https://www.kyoto-uji-kankou.or.jp/taihoan.html"
+   },
+   {
+    "label": "Taiho-an calendar",
+    "url": "https://www.kyoto-uji-kankou.or.jp/taihoan-schedule.html"
+   },
+   {
+    "label": "Ito Kyuemon shops",
+    "url": "https://www.itohkyuemon.co.jp/corporate/shop/"
+   },
+   {
+    "label": "Nakamura Tokichi Byodo-in",
+    "url": "https://tokichi.jp/pages/byodo-in-store-page"
+   },
+   {
+    "label": "Tsuen",
+    "url": "https://tsuentea.com/"
+   }
+  ],
+  "sources": [
+   "https://tokichi.jp/pages/byodo-in-store-page",
+   "https://tokichi.jp/pages/honten-store-page",
+   "https://www.itohkyuemon.co.jp/corporate/shop/byodoin/",
+   "https://www.itohkyuemon.co.jp/corporate/shop/uji/",
+   "https://www.itohkyuemon.co.jp/corporate/shop/jruji/",
+   "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/",
+   "https://tsuentea.com/",
+   "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
+   "https://www.kyoto-uji-kankou.or.jp/images/taihoan/schedule11.jpg",
+   "https://tenki.jp/kouyou/6/29/36556.html",
+   "https://www.nta.go.jp/publication/pamph/shohi/menzei/202506/pdf/0025006-106.pdf",
+   "https://www.gltjp.com/ja/directory/item/14588/"
+  ]
+ },
+ "nishiki": {
+  "tagline": "Kyoto's 400-year-old covered food street: 390 m of pickles, tofu, fish and sweets",
+  "about": [
+   "Nishiki Market is one narrow covered street, about 390 m long, running east–west between Takakura-dori and Teramachi-dori, one block north of Shijo. Locals call it 'Kyoto's kitchen': the shops sell what Kyoto restaurants and home cooks use, like Kyoto vegetables and pickles, yuba (tofu skin), nama-fu (fresh wheat gluten), Lake Biwa fish and dashi-rolled omelettes.",
+   "It started because of cold groundwater (15–18°C all year), which shops used to keep fish fresh. The painter Ito Jakuchu was born here into a greengrocer family; there is a marker near the west entrance.",
+   "For a visitor it works as a grazing lunch: buy one or two small things at a shop, eat them standing at that shop, then move on. At the east end the street runs into Nishiki Tenmangu shrine and the Teramachi/Shinkyogoku covered shopping arcades.",
+   "It is busy and slow-moving at midday. Go in expecting a crowd, small portions and tourist prices, and it's a fun 1–2 hours."
+  ],
+  "november": "Mon 16 Nov at 12:30 is peak lunch crowd. The arcade roof keeps you dry if it rains. Autumn foods appear in the shops: chestnuts, persimmons, matsutake displays and new-season pickles (senmaizuke turnip pickles start around late autumn).",
+  "highlights": [
+   "Dashimaki tamago (Kyoto rolled omelette) cooked in long copper pans at Miki Keiran (since 1928) or Tanaka Keiran",
+   "Konnamonja's soy-milk doughnuts and soy-milk soft serve (run by a Kyoto tofu maker)",
+   "Sawawa's matcha warabimochi, stone-ground Uji matcha, cut fresh to order",
+   "Aritsugu, a knife maker founded in 1560: the shop wall of handmade knives and copper pots",
+   "Fresh fish skewers at Kimura and seafood bowls at Nishiki Daimaru, both with a few seats in the shop",
+   "Nishiki Tenmangu shrine at the east end, right where the market meets Teramachi"
+  ],
+  "facts": {
+   "hours": "Each shop sets its own hours. Most open about 10:00 and close 17:00–18:00. Some open at 09:00, e.g. Miki Keiran and Tanaka Keiran. Many shops close by 17:00, so lunchtime is ideal",
+   "cost": "Free to walk. Snacks are $2–6 (¥300–1,000) each. Lunch by grazing costs about $15–25 (¥2,400–4,000)",
+   "time": "1–2 h (plan: 12:30–14:30)",
+   "best_time": "10:00–11:30 has the fewest people. 12:00–14:00 is the most crowded",
+   "booking": "Not needed",
+   "getting_there": "Shijo Sta. (Karasuma subway) is about 3 min walk (official). Walk east along Shijo-dori and turn north at Takakura-dori; the arcade entrance is on the right",
+   "payment": "Many stalls take cards or IC cards, but not all. Carry ¥3,000–5,000 in coins and ¥1,000 notes",
+   "closed": "The market as a whole is open daily, but each shop has its own closed days. On Mon 16 Nov: Fuka (nama-fu) and Hamohide (pike eel) are closed. Aritsugu closes Wednesdays (open Monday). Kimura and Nishiki Daimaru close Sundays (open Monday)"
+  },
+  "tips": [
+   "The market officially asks visitors not to eat while walking. Eat in front of, or inside, the shop where you bought the food. Throw rubbish away at that same shop; there are almost no bins.",
+   "To sit down, a few eateries let you bring in food bought in the market if each person orders one drink or dish. The official list includes Kaisendokoro Kuwato (10:00–18:30), Tango TABLE (10:00–18:00), Nishiki Uoriki (10:00–18:00) and Hana yori Kiyoe (eat-in until 17:00). Nishiki Shokudo (10:00–18:00) is closed Tuesdays but open Monday. Hamohide is also on the list, but it is closed on Mondays.",
+   "Aritsugu's official site says it NO LONGER engraves names on knives, so don't plan on engraving there. Hours are 10:00–17:00 and it stops starting new sales at 16:30. If you buy a knife, it must go in your checked bag (the return flight allows 1 × 32 kg). Never put it in your carry-on.",
+   "Tax-free rules change from 1 Nov 2026. Shops now charge the full price including 10% tax, and you get the tax back after Japan Customs checks the goods when you leave. Keep the receipts and goods together for the airport (see the Kansai Airport stop).",
+   "Stay to the left and step into a shop doorway to stop or take photos. The street is about 3–5 m wide, and stopping in the middle blocks everyone.",
+   "Skip the expensive skewers (wagyu, giant scallops, seafood) unless you really want them; they are aimed at tourists. The traditional shops are the better buy: tsukemono pickles, yuba and dashimaki."
+  ],
+  "eat": [
+   {
+    "name": "Miki Keiran (三木鶏卵)",
+    "what": "Dashimaki tamago, the Kyoto dashi omelette; a small roll is ¥690",
+    "price": "$4.40 (¥690) small roll",
+    "where": "Nishiki-koji, west of Tominokoji-dori (middle of the market)",
+    "note": "Weekdays 09:00–16:30 per the market site (17:00 per the shop's own site); open daily. It is sold as a whole roll, so share it or keep the rest as a snack"
+   },
+   {
+    "name": "Konnamonja (こんなもんじゃ)",
+    "what": "Soy-milk mini doughnuts and soy-milk soft serve",
+    "price": "Not verified, roughly $3–4 (¥400–600)",
+    "where": "Northwest corner of Sakaimachi-dori and Nishiki-koji",
+    "note": "10:00–18:00, closes on some days without a fixed schedule. Queue moves fast"
+   },
+   {
+    "name": "Sawawa (茶和々)",
+    "what": "Matcha warabimochi; 2F café also serves matcha parfaits",
+    "price": "Not verified",
+    "where": "498-1 Naka-Uoya-cho (central Nishiki)",
+    "note": "Shop 10:00–18:00, café 10:30–17:30 (last order 17:00), no closed days"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Official site (English)",
+    "url": "https://www.kyoto-nishiki.or.jp/en/"
+   },
+   {
+    "label": "Visitor requests and bring-in eateries",
+    "url": "https://www.kyoto-nishiki.or.jp/en/manner/"
+   },
+   {
+    "label": "Shop list",
+    "url": "https://www.kyoto-nishiki.or.jp/en/stores/"
+   },
+   {
+    "label": "Aritsugu shop info",
+    "url": "https://aritsugu.co.jp/w/shop/"
+   }
+  ],
+  "sources": [
+   "https://www.kyoto-nishiki.or.jp/en/manner/",
+   "https://www.kyoto-nishiki.or.jp/en/about/",
+   "https://www.kyoto-nishiki.or.jp/en/access/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/mikikeiran/",
+   "http://mikikeiran.com/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/tanakakeiran/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/konnamonja/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/sawawa/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/kimura/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/nishikidaimaru/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/fuka/",
+   "https://www.kyoto-nishiki.or.jp/en/stores/aritsugu/",
+   "https://aritsugu.co.jp/w/shop/",
+   "https://aritsugu.co.jp/w/product/",
+   "https://www.nta.go.jp/publication/pamph/shohi/menzei/202506/pdf/0025006-106.pdf"
+  ]
+ },
+ "kix": {
+  "tagline": "Kansai Airport Terminal 1: evening check-in for the 00:15 Asiana OZ117 to Seoul",
+  "about": [
+   "Kansai International Airport (KIX) is built on an artificial island in Osaka Bay. Asiana Airlines (OZ117) uses Terminal 1, the big main terminal. The JR Haruka from Kyoto arrives at Kansai Airport station, connected to T1 by a short bridge.",
+   "Your evening: Haruka 49 leaves Kyoto at 18:00 and arrives at 19:25. Then customs for tax-free goods, check-in and bag drop, Japanese exit immigration and security. After that you wait airside until the 00:15 departure. Most of the shops and restaurants on the departure side close well before midnight, so plan to eat earlier.",
+   "Seoul is in the same time zone as Japan (UTC+9), so the 02:15 arrival at Incheon is two hours after take-off by the clock too."
+  ],
+  "november": "Mid-November evenings at KIX are cool (about 10–15°C outside), but you're indoors. Late-night departures from KIX are common, so the terminal is still busy at 22:00–23:30.",
+  "highlights": [
+   "Haruka 49, Kyoto 18:00 → Kansai Airport 19:25, car 2 seat D, booked (res. ••••, ¥2,200 paid)",
+   "Customs confirmation for tax-free purchases (new refund system from 1 Nov 2026). Do it BEFORE checking in the bags that hold the goods",
+   "Check in for both flights at once: the bag tag must say TAS, and get boarding passes for OZ117 AND HY512",
+   "Last chance to spend coins: airside vending machines and shops (before they close) take yen"
+  ],
+  "facts": {
+   "hours": "The terminal is open all night. Check-in for OZ117: Asiana's KIX counter opening time was NOT verified. Late-night Asiana flights usually open about 3 h before departure, i.e. about 21:15. Confirm in the Asiana app or on your e-ticket",
+   "cost": "Haruka Kyoto → KIX $14.39 (¥2,200), paid. Japan's departure tax is already in your ticket price",
+   "time": "About 4h50 from arrival (19:25) to departure (00:15). Allow about 1 h for customs, check-in, immigration and security",
+   "best_time": "Be in the check-in queue as soon as the counter opens (about 21:15, unverified). Be through security by about 23:00",
+   "booking": "Haruka booked (JR-WEST Online HARUKA, res. ••••; ticket collected at Kyoto Station on 13 Nov). OZ117 seat: pick it at online check-in (24–48 h before) or at the counter",
+   "getting_there": "JR Haruka 49 from Kyoto (platform 30), 18:00 → Kansai Airport 19:25; walk across the bridge into T1. Backups: later Haruka 18:30 → 19:59 and 19:00 → 20:25; the airport limousine bus from the Hachijo exit (reservation required)",
+   "payment": "Cards accepted almost everywhere in the airport",
+   "closed": "Open daily"
+  },
+  "tips": [
+   "Tax-free shopping changed on 1 Nov 2026, so all your trip purchases use the new 'refund method'. Shops charge the full price including tax and record your passport. At departure, Japan Customs must see the goods; after that the shop refunds the tax. If any item from one receipt is missing at the check, NONE of that receipt is confirmed. So keep tax-free goods together with your passport, and see customs before you check in the suitcase they are packed in. Ask at the T1 information counter where the customs tax-free check is; the KIX site blocked automated access, so the location wasn't verified.",
+   "Tell the check-in agent your final destination is Tashkent. Make sure the bag tag says TAS and that you get two boarding passes (OZ117 and HY512). The return allows only 1 checked bag of 32 kg. Cabin limit is 10 kg total: an 8 kg carry-on plus a 5 kg personal item. Knives (e.g. from Aritsugu or Kappabashi) go in the checked bag.",
+   "Liquids: Incheon transfer security allows only 100 ml containers in a 1 L clear bag. Duty-free liquids are allowed ONLY in a sealed duty-free liquids bag. Pack soy sauce, matcha drinks and similar in the checked bag, or buy them airside at KIX in a sealed bag with the receipt inside.",
+   "Eat a proper dinner in Kyoto (Kyoto Station, 17:30–18:30) or buy a bento and onigiri there for the train. KIX food outlet hours couldn't be verified (the airport website blocks automated checks), and you shouldn't rely on restaurants after security being open close to midnight. Convenience-store-style snacks and vending machines are the safe fallback.",
+   "Japanese exit immigration for foreigners is quick; don't skip the passport stamp/face check. Arrive at the gate 30–40 min before departure. The gate area is where you'll spend the last hour; charge your phone there.",
+   "Save some yen coins for drinks from vending machines. Leftover notes can be changed at Incheon T1 (Woori Bank exchange near Gate 11, 3F, open 24 h)."
+  ],
+  "eat": [
+   {
+    "name": "Kyoto Station before the train",
+    "what": "Dinner, or a bento/ekiben + onigiri to carry",
+    "price": "$6–15 (¥1,000–2,400)",
+    "where": "Kyoto Station (Hachijo side and the station building)",
+    "note": "Eat by about 17:15 and collect your bags from the hotel at about 17:30. Specific restaurant hours were not re-verified"
+   },
+   {
+    "name": "KIX T1 airside",
+    "what": "Last snacks and drinks after security",
+    "price": "$3–10 (¥500–1,500)",
+    "where": "T1 departures, after security",
+    "note": "Late-night opening hours NOT verified; assume most food outlets close before midnight. Vending machines are always available"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Kyoto ⇄ KIX limousine bus timetable (backup)",
+    "url": "https://www.kate.co.jp/en/timetable/detail/KY"
+   },
+   {
+    "label": "Kansai Airport official",
+    "url": "https://www.kansai-airport.or.jp/en/"
+   },
+   {
+    "label": "Tax-free refund method from Nov 2026 (NTA PDF)",
+    "url": "https://www.nta.go.jp/publication/pamph/shohi/menzei/202506/pdf/0025006-106.pdf"
+   },
+   {
+    "label": "Asiana Airlines",
+    "url": "https://flyasiana.com/"
+   }
+  ],
+  "sources": [
+   "https://www.kate.co.jp/en/timetable/detail/KY",
+   "https://www.nta.go.jp/publication/pamph/shohi/menzei/202506/pdf/0025006-106.pdf",
+   "https://www.airport.kr/ap_en/1468/subview.do"
+  ]
+ },
+ "icn": {
+  "tagline": "Seoul Incheon overnight airside transfer: land T2 at 02:15, fly from T1 at 10:00",
+  "about": [
+   "You land at Incheon Terminal 2 (Asiana) at about 02:15 and leave from Terminal 1 (Uzbekistan Airways HY512) at 10:00. That's almost 8 hours, all of it on the airside (international transfer) side. You don't have a Korean visa, so NEVER go through immigration ('Arrival' / 'Entry' signs). Follow only the green 'Transfer' signs.",
+   "The official T2 → T1 route: follow the green Transfer signs to the shuttle train on B1. Ride to the Concourse, change to the train for Terminal 1 (each runs about every 5 minutes, and once you board you can't go back). In T1 go up two floors to transfer security (2F), then up to the gates (3F). The transfer lounges with free rest areas, paid showers and the transit hotel are on 4F.",
+   "Overnight, T1's airside has free 24-hour rest zones with beds and loungers, paid showers from 05:00, a 24-hour transit hotel and a few 24-hour food outlets. Incheon is one of the better airports to spend a night in."
+  ],
+  "november": "Tue 17 Nov 02:00–10:00 KST (same clock as Japan). The airport is quiet until about 05:00–06:00, when shops and most restaurants open (many are 06:00–22:00).",
+  "highlights": [
+   "Free NAP Zone with sleeping beds (T1 4F, East transfer lounge, 24 h). Get there early, before the beds fill",
+   "Free Relax Zone (T1 West) and Refresh/Cozy Zones (T1 East), 4F, 24 h: loungers and phone chargers",
+   "Paid showers with towel and toiletries, 30-minute sessions, 05:00–23:00, T1 4F near Gate 25 (East) and Gate 29 (West)",
+   "Transit Hotel (T1), 4F near Gate 11, 24 h: real beds inside the airside zone",
+   "SKY HUB Lounge, T1 4F East (near Gate 11) and West (near Gate 42), open 24 h (break 21:30–22:00)"
+  ],
+  "facts": {
+   "hours": "Airside rest zones, transit hotel, SKY HUB lounges: 24 h. Showers 05:00–23:00. Many shops and food outlets 06:00–22:00, some 24 h",
+   "cost": "Rest zones are free. Showers, the transit hotel and SKY HUB Lounge are paid; current prices were not verified (check the operators before booking). Paid in KRW; cards are fine",
+   "time": "About 7h45 on the ground (02:15 → 10:00)",
+   "best_time": "Transfer to T1 right after landing, take a NAP Zone bed, shower after 05:00, eat breakfast, be at the gate by 09:15",
+   "booking": "Optional: book the Transit Hotel (T1) in advance for the night (tel +82-32-743-3000). Rest zones can't be booked",
+   "getting_there": "T2 arrival → green 'Transfer' signs → shuttle train (B1) → Concourse → shuttle train to T1 → T1 transfer security (2F) → gates (3F) / transfer lounges (4F)",
+   "payment": "Korean won. Visa/Mastercard accepted widely. 24 h Woori Bank exchange near Gate 11, 3F, T1 if you need cash",
+   "closed": "Open 24 h"
+  },
+  "tips": [
+   "Check-in at KIX should give you both boarding passes. If you don't have the HY512 pass, the T1 transfer desks are on 2F before transfer security and 4F after security. They may only be staffed closer to departure, so rest airside and ask at about 07:00–08:00.",
+   "The official page doesn't publish the shuttle train's night hours. If the train or transfer security isn't running at 02:30, T2's airside also has 24 h options: NAP Zones near Gates 231 and 268 (4F), public lounges, SKY HUB lounges and a T2 Transit Hotel. Ask the T2 transfer information desk (2F, inside the transfer gate near security).",
+   "Ignore 'Darakhyu' capsule hotel and 'SPA at Home'. They are on the landside (B1, transportation centre), so you would have to pass immigration to reach them.",
+   "Transfer security applies the 100 ml liquids rule again. Duty-free liquids from KIX are allowed only in the sealed duty-free bag. Water bought before security will be taken; refill after.",
+   "24 h airside food in T1: KFC near Gates 10–11 (3F); Lotteria and Ontangjip (Korean soups) near Gate 30 (4F); the food court near Gate 12 (4F) has a 24 h pork cutlet counter and a 24 h Korean counter; Paris Baguette near Gate 12 (3F); Tous Les Jours near Gate 30 (3F); Starbucks near Gate 28 (3F, short break 23:50–00:30).",
+   "Prayer rooms (24 h) are in the T1 West transfer lounge, 4F, and at T2 near Gates 231/268 (3F). Set an alarm. The T1 rest zones are quiet and it's easy to oversleep a 10:00 departure."
+  ],
+  "eat": [
+   {
+    "name": "Ontangjip (온탕집)",
+    "what": "Hot Korean soup/rice set, a good meal at 3 am",
+    "price": "Not verified, roughly $8–12",
+    "where": "T1 4F food court near Gate 30",
+    "note": "Open 24 h"
+   },
+   {
+    "name": "Paris Baguette (T1 near Gate 12)",
+    "what": "Pastries, sandwiches, coffee for breakfast",
+    "price": "Not verified, roughly $3–8",
+    "where": "T1 3F near Gate 12",
+    "note": "Open 24 h"
+   },
+   {
+    "name": "KFC (T1 near Gates 10–11)",
+    "what": "Fried chicken if you want something familiar",
+    "price": "Not verified, roughly $6–10",
+    "where": "T1 3F near Gates 10–11",
+    "note": "Open 24 h"
+   }
+  ],
+  "reddit": [],
+  "links": [
+   {
+    "label": "Transferring at Terminal 2 (official)",
+    "url": "https://www.airport.kr/ap_en/1464/subview.do"
+   },
+   {
+    "label": "Facilities and hours (official)",
+    "url": "https://www.airport.kr/ap_en/1536/subview.do"
+   },
+   {
+    "label": "Food & beverage (official)",
+    "url": "https://www.airport.kr/ap_en/1534/subview.do"
+   },
+   {
+    "label": "Transfer security rules",
+    "url": "https://www.airport.kr/ap_en/1468/subview.do"
+   }
+  ],
+  "sources": [
+   "https://www.airport.kr/ap_en/1464/subview.do",
+   "https://www.airport.kr/ap_en/1460/subview.do",
+   "https://www.airport.kr/ap_en/1453/subview.do",
+   "https://www.airport.kr/ap_en/1468/subview.do",
+   "https://www.airport.kr/ap_en/1536/subview.do",
+   "https://www.airport.kr/ap_en/1534/subview.do",
+   "https://www.airport.kr/facilityInfo/ap_en/59/jsonDetailInfo.do",
+   "https://www.airport.kr/facilityInfo/ap_en/2089/jsonDetailInfo.do",
+   "https://www.airport.kr/facilityInfo/ap_en/2060/jsonDetailInfo.do"
+  ]
+ }
+}

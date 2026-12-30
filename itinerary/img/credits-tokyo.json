@@ -1,0 +1,281 @@
+{
+  "hnd": {
+    "file": "img/hnd.jpg",
+    "title": "File:Shopping area terminal 3 haneda airport tokyo.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Shopping_area_terminal_3_haneda_airport_tokyo.jpg",
+    "autumn": false,
+    "note": "Edo-style shopping street inside Haneda Terminal 3"
+  },
+  "akihabara": {
+    "file": "img/akihabara.jpg",
+    "title": "File:Akihabara Night.jpg",
+    "author": "ElHeineken",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+    "autumn": false,
+    "note": "Chuo-dori Electric Town signs at dusk"
+  },
+  "radio_kaikan": {
+    "file": "img/radio_kaikan.jpg",
+    "title": "File:Akihabara Radio Kaikan (52497450673).jpg",
+    "author": "Dick Thomas Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Kaikan_(52497450673).jpg",
+    "autumn": false,
+    "note": "Radio Kaikan yellow sign and entrance"
+  },
+  "mandarake": {
+    "file": "img/mandarake.jpg",
+    "title": "File:MANDARAKE COMPLEX AKIHABARA.JPG",
+    "author": "正和",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MANDARAKE_COMPLEX_AKIHABARA.JPG",
+    "autumn": false,
+    "note": "Mandarake Complex black building with vertical banner"
+  },
+  "sensoji": {
+    "file": "img/sensoji.jpg",
+    "title": "File:Hozomon, Sensoji Temple, Asakusa, Tokyo - Dec 2019.jpg",
+    "author": "Cabeza2000",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hozomon,_Sensoji_Temple,_Asakusa,_Tokyo_-_Dec_2019.jpg",
+    "autumn": true,
+    "note": "Hozomon gate with yellow ginkgo, early December"
+  },
+  "kappabashi": {
+    "file": "img/kappabashi.jpg",
+    "title": "File:Kappabashi-dori streetcorner (Kitchen town - southern end) a sunny morning in Tokyo Japan.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kappabashi-dori_streetcorner_(Kitchen_town_-_southern_end)_a_sunny_morning_in_Tokyo_Japan.jpg",
+    "autumn": false,
+    "note": "Niimi building giant chef head, Kappabashi corner"
+  },
+  "ueno_park": {
+    "file": "img/ueno_park.jpg",
+    "title": "File:Ueno Park (11096068456).jpg",
+    "author": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ueno_Park_(11096068456).jpg",
+    "autumn": true,
+    "note": "Fountain pond and National Museum with autumn trees"
+  },
+  "ameyoko": {
+    "file": "img/ameyoko.jpg",
+    "title": "File:Ameya-Yokochō Entrance.jpg",
+    "author": "AugustGresh",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ameya-Yokoch%C5%8D_Entrance.jpg",
+    "autumn": false,
+    "note": "Ameyoko entrance arch and crowded street"
+  },
+  "kanda_myojin": {
+    "file": "img/kanda_myojin.jpg",
+    "title": "File:KandaMyojin Zuishinmon.JPG",
+    "author": "Dennis Boller",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KandaMyojin_Zuishinmon.JPG",
+    "autumn": false,
+    "note": "Kanda Myojin Zuishinmon gate under blue sky"
+  },
+  "tmg": {
+    "file": "img/tmg.jpg",
+    "title": "File:Skyscrapers of Shinjuku 2009 January (revised).jpg",
+    "author": "Morio",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg",
+    "autumn": false,
+    "note": "Shinjuku skyline incl. TMG towers with snowy Mt Fuji"
+  },
+  "nakano_broadway": {
+    "file": "img/nakano_broadway.jpg",
+    "title": "File:Nakano Broadway (53146685677).jpg",
+    "author": "Dick Thomas Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nakano_Broadway_(53146685677).jpg",
+    "autumn": false,
+    "note": "Mandarake manga shelves inside Nakano Broadway arcade"
+  },
+  "omoide_yokocho": {
+    "file": "img/omoide_yokocho.jpg",
+    "title": "File:Omoide yokocho 2024 various 05.jpg",
+    "author": "Nesnad",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Omoide_yokocho_2024_various_05.jpg",
+    "autumn": false,
+    "note": "Omoide Yokocho entrance sign and lantern alley at night"
+  },
+  "kinokuniya": {
+    "file": "img/kinokuniya.jpg",
+    "title": "File:紀伊國屋書店 (3574888639).jpg",
+    "author": "柏強 趙",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%B4%80%E4%BC%8A%E5%9C%8B%E5%B1%8B%E6%9B%B8%E5%BA%97_(3574888639).jpg",
+    "autumn": false,
+    "note": "Kinokuniya main store Shinjuku facade, rainy day"
+  },
+  "shibuya_parco": {
+    "file": "img/shibuya_parco.jpg",
+    "title": "File:Shibuya Parco 200220b.jpg",
+    "author": "江戸村のとくぞう",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Parco_200220b.jpg",
+    "autumn": false,
+    "note": "New Shibuya PARCO entrance from street"
+  },
+  "meiji_jingu": {
+    "file": "img/meiji_jingu.jpg",
+    "title": "File:Approaching Meiji Shrine 01 (15545925937).jpg",
+    "author": "Joe Mabel on Flickr as Joe Mabel from Seattle, US",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Approaching_Meiji_Shrine_01_(15545925937).jpg",
+    "autumn": false,
+    "note": "Large wooden torii in forest approach"
+  },
+  "takeshita": {
+    "file": "img/takeshita.jpg",
+    "title": "File:竹下通り 2015 (16808487371).jpg",
+    "author": "~Bani~",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A_2015_(16808487371).jpg",
+    "autumn": false,
+    "note": "Takeshita Street gate looking down crowded street"
+  },
+  "cosme": {
+    "file": "img/cosme.jpg",
+    "title": "File:@cosme TOKYO in front of Harajuku station, Jingūmae, Shibuya - May 21, 2022.jpg",
+    "author": "nakashi",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:@cosme_TOKYO_in_front_of_Harajuku_station,_Jing%C5%ABmae,_Shibuya_-_May_21,_2022.jpg",
+    "autumn": false,
+    "note": "@cosme TOKYO store facade opposite Harajuku station"
+  },
+  "shibuya_sky": {
+    "file": "img/shibuya_sky.jpg",
+    "title": "File:Shibuya Scramble Square - SHIBUYA SKY 13.jpg",
+    "author": "Kakidai",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_-_SHIBUYA_SKY_13.jpg",
+    "autumn": false,
+    "note": "Shibuya Sky rooftop deck at sunset"
+  },
+  "shibuya_crossing": {
+    "file": "img/shibuya_crossing.jpg",
+    "title": "File:Shibuya Scramble Crossing (31000739560).jpg",
+    "author": "Yoshikazu TAKADA from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Crossing_(31000739560).jpg",
+    "autumn": true,
+    "note": "Scramble crossing from above, autumn trees, early December"
+  },
+  "tokyo_station": {
+    "file": "img/tokyo_station.jpg",
+    "title": "File:Tokyo-STA Marunouchi-Entrance 2023.jpg",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo-STA_Marunouchi-Entrance_2023.jpg",
+    "autumn": false,
+    "note": "Red-brick Marunouchi station building from front plaza"
+  },
+  "character_street": {
+    "file": "img/character_street.jpg",
+    "title": "File:San-x.jpg",
+    "author": "Guilhem Vellut",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San-x.jpg",
+    "autumn": false,
+    "note": "Rilakkuma store in Tokyo Character Street"
+  },
+  "donki_akiba": {
+    "file": "img/donki_akiba.jpg",
+    "title": "File:Don Quijote Akiba at Night - 2019.11.27.jpg",
+    "author": "Farrell010427",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Akiba_at_Night_-_2019.11.27.jpg",
+    "autumn": false,
+    "note": "Don Quijote Akihabara building lit at night"
+  },
+  "teamlab": {
+    "file": "img/teamlab.jpg",
+    "title": "File:TeamLab Borderless Azabudai Hills.jpg",
+    "author": "DannyWithLove",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TeamLab_Borderless_Azabudai_Hills.jpg",
+    "autumn": false,
+    "note": "Light-sculpture room inside teamLab Borderless, Azabudai Hills (Feb 2024)"
+  },
+  "shinjuku_gyoen": {
+    "file": "img/shinjuku_gyoen.jpg",
+    "title": "File:Shinjuku Gyoen National Garden (10960080823).jpg",
+    "author": "Guilhem Vellut from Annecy, France",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Gyoen_National_Garden_(10960080823).jpg",
+    "autumn": true,
+    "note": "Autumn colours around a pond, Shinjuku skyscrapers behind (16 Nov 2013)"
+  },
+  "gaien_ginkgo": {
+    "file": "img/gaien_ginkgo.jpg",
+    "title": "File:Avenue of ginkgo trees, Meiji Shrine Outer Garden 20211129-2.jpg",
+    "author": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_ginkgo_trees,_Meiji_Shrine_Outer_Garden_20211129-2.jpg",
+    "autumn": true,
+    "note": "The cone-clipped ginkgo avenue at peak yellow, 29 Nov 2021"
+  },
+  "imperial_palace": {
+    "file": "img/imperial_palace.jpg",
+    "title": "File:Seimon Ishibashi Bridge, Imperial Palace, Tokyo.jpg",
+    "author": "Ray in Manila",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seimon_Ishibashi_Bridge,_Imperial_Palace,_Tokyo.jpg",
+    "autumn": false,
+    "note": "Seimon Ishibashi stone bridge over the moat, Fushimi-yagura turret behind (the classic 'Nijubashi' view)"
+  },
+  "enoshima": {
+    "file": "img/enoshima.jpg",
+    "title": "File:Enoshima from Honshu.JPG",
+    "author": "Dr. Koto",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Enoshima_from_Honshu.JPG",
+    "autumn": false,
+    "note": "Enoshima island from the start of Benten Bridge, Sea Candle tower on the summit"
+  },
+  "chigogafuchi": {
+    "file": "img/chigogafuchi.jpg",
+    "title": "File:The sunset from Chigogafuchi in Enoshima island.png",
+    "author": "Ktjava",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_sunset_from_Chigogafuchi_in_Enoshima_island.png",
+    "autumn": false,
+    "note": "Sunset over Sagami Bay from the Chigogafuchi rocks, Mt Fuji silhouetted on the horizon (May 2020)"
+  },
+  "sea_candle": {
+    "file": "img/sea_candle.jpg",
+    "title": "File:EnoshimaSeaCandle.jpg",
+    "author": "Maksym Grinenko",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EnoshimaSeaCandle.jpg",
+    "autumn": false,
+    "note": "Enoshima Sea Candle observation lighthouse above the island's trees, Sagami Bay behind (Sep 2018)"
+  },
+  "shogun_burger": {
+    "file": "img/shogun_burger.jpg",
+    "title": "File:Wagyu Burger.jpg",
+    "author": "Ceeseven",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wagyu_Burger.jpg",
+    "autumn": false,
+    "note": "Generic wagyu burger (not Shogun Burger; no photo of the restaurant on Commons)"
+  },
+  "animate_akiba": {
+    "file": "img/animate_akiba.jpg",
+    "title": "File:Animate Akihabara (53443771814).jpg",
+    "author": "Dick Thomas Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Animate_Akihabara_(53443771814).jpg",
+    "autumn": false,
+    "note": "Animate's blue sign and busy Chuo-dori entrance"
+  }
+}

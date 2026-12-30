@@ -1,0 +1,47 @@
+{
+  "east_gardens": {
+    "file": "img/east_gardens.jpg",
+    "title": "File:Scene in Ninomaru Garden VI.jpg",
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scene_in_Ninomaru_Garden_VI.jpg",
+    "autumn": false,
+    "note": "Ninomaru garden pond ringed by pines and trees"
+  },
+  "glitch_coffee": {
+    "file": "img/glitch_coffee.jpg",
+    "title": "File:Manual drip (pour-over) coffee.jpg",
+    "author": "Kim Sanso",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manual_drip_(pour-over)_coffee.jpg",
+    "autumn": false,
+    "note": "Generic pour-over coffee being brewed, not taken at Glitch"
+  },
+  "jimbocho": {
+    "file": "img/jimbocho.jpg",
+    "title": "File:Jimbōchō Book Town 2025 02.jpg",
+    "author": "Olaf2",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jimb%C5%8Dch%C5%8D_Book_Town_2025_02.jpg",
+    "autumn": false,
+    "note": "Yaguchi Shoten used-book shelves on the Jimbocho pavement"
+  },
+  "ochanomizu": {
+    "file": "img/ochanomizu.jpg",
+    "title": "File:Ochanomizu, an area packed with musical instrument stores - Oct 29, 2020.jpg",
+    "author": "nakashi",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ochanomizu,_an_area_packed_with_musical_instrument_stores_-_Oct_29,_2020.jpg",
+    "autumn": false,
+    "note": "Ochanomizu street lined with guitar and instrument shop signs"
+  },
+  "animate_ikebukuro": {
+    "file": "img/animate_ikebukuro.jpg",
+    "title": "File:Animate Ikebukuro 20120613 1.jpg",
+    "author": "Dick Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Animate_Ikebukuro_20120613_1.jpg",
+    "autumn": false,
+    "note": "Animate's old Ikebukuro flagship building in 2012, now Animate Sunshine"
+  }
+}

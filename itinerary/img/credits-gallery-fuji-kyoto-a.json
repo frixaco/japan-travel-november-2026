@@ -1,0 +1,437 @@
+{
+  "chureito": [
+    {
+      "file": "img/g/chureito-1.jpg",
+      "title": "File:Going up to Chureito Pagoda, Fujiyoshida (33414915794).jpg",
+      "author": "Olivier Bruchez from Lausanne, Switzerland",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Going_up_to_Chureito_Pagoda,_Fujiyoshida_(33414915794).jpg",
+      "caption": "The steep stairway of roughly 400 steps climbing through the woods to the pagoda",
+      "autumn": false
+    },
+    {
+      "file": "img/g/chureito-2.jpg",
+      "title": "File:Fujiyoshida - Fujiyoshida6761.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fujiyoshida_-_Fujiyoshida6761.jpg",
+      "caption": "The five-storey pagoda up close, snow-capped Fuji behind, mid-November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/chureito-3.jpg",
+      "title": "File:Fujiyoshida - Fujiyoshida6774.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fujiyoshida_-_Fujiyoshida6774.jpg",
+      "caption": "View from the hill: Fujiyoshida town and Mt Fuji framed by autumn leaves",
+      "autumn": true
+    }
+  ],
+  "honcho": [
+    {
+      "file": "img/g/honcho-1.jpg",
+      "title": "File:Street towards Fuji in Shimoyoshida 3 in Fujiyoshida, Yamanashi, Japan, 2024 May - 3.jpg",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_towards_Fuji_in_Shimoyoshida_3_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_3.jpg",
+      "caption": "A quiet Shimoyoshida side street near Honcho, Fuji filling the end of the road",
+      "autumn": false
+    },
+    {
+      "file": "img/g/honcho-2.jpg",
+      "title": "File:-i---i- (53075361012).jpg",
+      "author": "Vitor Coelho Nisida from São Paulo, Brasil",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:-i---i-_(53075361012).jpg",
+      "caption": "Weathered old shopfronts with snowy Fuji looming over the rooftops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/honcho-3.jpg",
+      "title": "File:Fujiyoshida Benkei Yoshida-no-Udon 2021-05 ac.jpg",
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fujiyoshida_Benkei_Yoshida-no-Udon_2021-05_ac.jpg",
+      "caption": "Yoshida udon, the town's thick, chewy local noodles, at Benkei in Shimoyoshida",
+      "autumn": false
+    }
+  ],
+  "oshino_hakkai": [
+    {
+      "file": "img/g/oshino_hakkai-1.jpg",
+      "title": "File:Naka Pond, Oshino, Yamanashi.jpg",
+      "author": "くろふね",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Naka_Pond,_Oshino,_Yamanashi.jpg",
+      "caption": "Naka-ike pond: crystal-clear blue spring water beside thatched-roof shops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/oshino_hakkai-2.jpg",
+      "title": "File:Oshino Hakkai - Oshino6874.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oshino_Hakkai_-_Oshino6874.jpg",
+      "caption": "One of the eight spring pools, deep blue and ringed by fallen autumn leaves and moss",
+      "autumn": true
+    },
+    {
+      "file": "img/g/oshino_hakkai-3.jpg",
+      "title": "File:231028 Waku-ike Oshino Hakkai springs Oshino Yamanashi pref Japan03s3.jpg",
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:231028_Waku-ike_Oshino_Hakkai_springs_Oshino_Yamanashi_pref_Japan03s3.jpg",
+      "caption": "Taste Fuji snowmelt spring water from the fountain by Waku-ike, late October",
+      "autumn": true
+    }
+  ],
+  "lawson": [
+    {
+      "file": "img/g/lawson-1.jpg",
+      "title": "File:河口湖駅前店 (54217772941).jpg",
+      "author": "Jeffrey Hayes",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85%E5%89%8D%E5%BA%97_(54217772941).jpg",
+      "caption": "The wider scene: the Lawson, its car park and Fuji rising behind, seen from across the road",
+      "autumn": false
+    },
+    {
+      "file": "img/g/lawson-2.jpg",
+      "title": "File:河口湖駅前店 (54218169430).jpg",
+      "author": "Jeffrey Hayes",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85%E5%89%8D%E5%BA%97_(54218169430).jpg",
+      "caption": "The classic telephoto shot: Fuji's snowy cone sitting right on the Lawson roof",
+      "autumn": false
+    },
+    {
+      "file": "img/g/lawson-3.jpg",
+      "title": "File:Kawaguchiko Japan (54216885522).jpg",
+      "author": "Jeffrey Hayes",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kawaguchiko_Japan_(54216885522).jpg",
+      "caption": "Expect company: visitors lined up along the opposite pavement waiting for the shot",
+      "autumn": false
+    }
+  ],
+  "momiji_corridor": [
+    {
+      "file": "img/g/momiji_corridor-1.jpg",
+      "title": "File:河口湖畔もみじ回廊 - panoramio (1).jpg",
+      "author": "小林俊通",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8F%A3%E6%B9%96%E7%95%94%E3%82%82%E3%81%BF%E3%81%98%E5%9B%9E%E5%BB%8A_-_panoramio_(1).jpg",
+      "caption": "The corridor's path along a small stone canal under pink and red maples",
+      "autumn": true
+    },
+    {
+      "file": "img/g/momiji_corridor-2.jpg",
+      "title": "File:Kawaguchiko, Part II - Kawaguchiko6811.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kawaguchiko,_Part_II_-_Kawaguchiko6811.jpg",
+      "caption": "Red maples and golden ginkgo illuminated after dark, mid-November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/momiji_corridor-3.jpg",
+      "title": "File:Kawaguchiko, Part III - Kawaguchiko6783.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kawaguchiko,_Part_III_-_Kawaguchiko6783.jpg",
+      "caption": "Lakeside path on Lake Kawaguchi with autumn maples and Fuji across the water",
+      "autumn": true
+    }
+  ],
+  "kyoto_station": [
+    {
+      "file": "img/g/kyoto_station-1.jpg",
+      "title": "File:Kyoto-STA Hachijo-guchi Side.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyoto-STA_Hachijo-guchi_Side.jpg",
+      "caption": "The south (Hachijo) side of the station, the exit nearest the hotel",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kyoto_station-2.jpg",
+      "title": "File:Kyoto Tower 20230805.jpg",
+      "author": "Mink1809",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyoto_Tower_20230805.jpg",
+      "caption": "Kyoto Tower rising above the bus terminal in front of the north (Karasuma) exit",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kyoto_station-3.jpg",
+      "title": "File:Kyoto Station, Kyoto, Japan (48876443488).jpg",
+      "author": "dconvertini",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyoto_Station,_Kyoto,_Japan_(48876443488).jpg",
+      "caption": "The station's huge Grand Staircase lit up with LED patterns after dark",
+      "autumn": false
+    }
+  ],
+  "gion": [
+    {
+      "file": "img/g/gion-1.jpg",
+      "title": "File:Gion.jpg",
+      "author": "Andreas Tack",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Gion.jpg",
+      "caption": "Tatsumi Bridge over the Shirakawa canal, with willows and the little Tatsumi shrine fence",
+      "autumn": false
+    },
+    {
+      "file": "img/g/gion-2.jpg",
+      "title": "File:Streets of Gion, Kyoto - Gion7709.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Streets_of_Gion,_Kyoto_-_Gion7709.jpg",
+      "caption": "The stone-paved Shirakawa lane at night, willows and autumn maples lit by lanterns",
+      "autumn": true
+    },
+    {
+      "file": "img/g/gion-3.jpg",
+      "title": "File:JP-Kyoto-Gion-Area-Traditional-House-Night-View.JPG",
+      "author": "Kanchi1979",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JP-Kyoto-Gion-Area-Traditional-House-Night-View.JPG",
+      "caption": "Wooden teahouses glowing after dark on a Gion corner, late November",
+      "autumn": true
+    }
+  ],
+  "yasaka": [
+    {
+      "file": "img/g/yasaka-1.jpg",
+      "title": "File:Kyoto, tempio Yasaka con le lanterne accese.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyoto,_tempio_Yasaka_con_le_lanterne_accese.jpg",
+      "caption": "The Buden dance hall with its hundreds of paper lanterns lit at dusk, November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/yasaka-2.jpg",
+      "title": "File:Honden, Yasaka-jinja, Kyoto, 20240820 1700 5154.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honden,_Yasaka-jinja,_Kyoto,_20240820_1700_5154.jpg",
+      "caption": "The vermilion-and-white main hall (honden), where visitors line up to pray",
+      "autumn": false
+    },
+    {
+      "file": "img/g/yasaka-3.jpg",
+      "title": "File:Yasaka Shrine @ Kyoto (13310449215).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yasaka_Shrine_@_Kyoto_(13310449215).jpg",
+      "caption": "Street-food stalls (yatai) set up along the shrine's approach",
+      "autumn": false
+    }
+  ],
+  "pontocho": [
+    {
+      "file": "img/g/pontocho-1.jpg",
+      "title": "File:Friday evening in Pontocho Alley, Kyoto (52270424607).jpg",
+      "author": "Sergiy Galyonkin from Raleigh, USA",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Friday_evening_in_Pontocho_Alley,_Kyoto_(52270424607).jpg",
+      "caption": "The narrow alley on a Friday evening, glowing lanterns over restaurant doorways",
+      "autumn": false
+    },
+    {
+      "file": "img/g/pontocho-2.jpg",
+      "title": "File:Pontocho paper lantern by James Disley in Kyoto.jpg",
+      "author": "James Disley from Pontocho street in Nakagyo, Kyoto",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pontocho_paper_lantern_by_James_Disley_in_Kyoto.jpg",
+      "caption": "A red Pontocho lantern bearing the district's plover (chidori) emblem",
+      "autumn": false
+    },
+    {
+      "file": "img/g/pontocho-3.jpg",
+      "title": "File:Kyoto, Japan (32055172965).jpg",
+      "author": "Pedro Szekely from Los Angeles, USA",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyoto,_Japan_(32055172965).jpg",
+      "caption": "Pontocho's riverside restaurants along the Kamo River at dusk, people relaxing on the bank",
+      "autumn": true
+    }
+  ],
+  "fushimi_inari": [
+    {
+      "file": "img/g/fushimi_inari-1.jpg",
+      "title": "File:Fushimi Inari Shrine, Kyoto City; November 2013 (01).jpg",
+      "author": "chee.hong",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari_Shrine,_Kyoto_City;_November_2013_(01).jpg",
+      "caption": "The great vermilion torii and the Romon tower gate at the shrine entrance",
+      "autumn": true
+    },
+    {
+      "file": "img/g/fushimi_inari-2.jpg",
+      "title": "File:20181110 Fushimi Inari shrine 9.jpg",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:20181110_Fushimi_Inari_shrine_9.jpg",
+      "caption": "A moss-covered stone fox (kitsune), Inari's messenger, in a red bib among the torii",
+      "autumn": true
+    },
+    {
+      "file": "img/g/fushimi_inari-3.jpg",
+      "title": "File:キツネ絵馬.jpg",
+      "author": "M338",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%82%AD%E3%83%84%E3%83%8D%E7%B5%B5%E9%A6%AC.jpg",
+      "caption": "Fox-face ema prayer plaques, each drawn with its own face by visitors",
+      "autumn": false
+    }
+  ],
+  "yotsutsuji": [
+    {
+      "file": "img/g/yotsutsuji-1.jpg",
+      "title": "File:Fushimi Inari Taisha (50911021012).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari_Taisha_(50911021012).jpg",
+      "caption": "The Yotsutsuji crossroads lookout: hikers pause by the torii to take in the city below",
+      "autumn": false
+    },
+    {
+      "file": "img/g/yotsutsuji-2.jpg",
+      "title": "File:にしむら亭@伏見稲荷 (50654722253).jpg",
+      "author": "Nori Norisa from 熊谷市, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%81%AB%E3%81%97%E3%82%80%E3%82%89%E4%BA%AD@%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7_(50654722253).jpg",
+      "caption": "Hot udon at Nishimura-tei, one of the teahouses at the crossroads, late November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/yotsutsuji-3.jpg",
+      "title": "File:-i---i- (53001666648).jpg",
+      "author": "Vitor Coelho Nisida from São Paulo, Brasil",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:-i---i-_(53001666648).jpg",
+      "caption": "Sunset glow over Kyoto behind the torii at the Yotsutsuji viewpoint",
+      "autumn": false
+    }
+  ],
+  "kiyomizu": [
+    {
+      "file": "img/g/kiyomizu-1.jpg",
+      "title": "File:Three-storied Pagoda, Kiyomizu-dera 20211123.jpg",
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Three-storied_Pagoda,_Kiyomizu-dera_20211123.jpg",
+      "caption": "The vermilion three-storey pagoda rising above blazing maples, 23 November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/kiyomizu-2.jpg",
+      "title": "File:Kiyomizudera Temple @ Kyoto (13310849224).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiyomizudera_Temple_@_Kyoto_(13310849224).jpg",
+      "caption": "Otowa waterfall: visitors use long-handled cups to drink from one of the three streams",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kiyomizu-3.jpg",
+      "title": "File:Kiyomizu-dera (2109565379).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_(2109565379).jpg",
+      "caption": "Illuminated maples mirrored in the temple pond during the autumn night viewing",
+      "autumn": true
+    }
+  ],
+  "sannenzaka": [
+    {
+      "file": "img/g/sannenzaka-1.jpg",
+      "title": "File:Street view in Sannei-zaka, Kyoto, Japan (2019) - 217.jpg",
+      "author": "Another Believer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_view_in_Sannei-zaka,_Kyoto,_Japan_(2019)_-_217.jpg",
+      "caption": "Looking over Sannenzaka's tiled rooftops and the crowd on the slope, late November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/sannenzaka-2.jpg",
+      "title": "File:Sannei-zaka, Road to Kiyomizu-dera, Kyoto - Jul 28, 2022.jpg",
+      "author": "Sergiy Galyonkin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sannei-zaka,_Road_to_Kiyomizu-dera,_Kyoto_-_Jul_28,_2022.jpg",
+      "caption": "The stone steps of Sannenzaka lined with souvenir and sweet shops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/sannenzaka-3.jpg",
+      "title": "File:Illuminated Sanneizaka near Kiyomizudera Temple.jpg",
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Illuminated_Sanneizaka_near_Kiyomizudera_Temple.jpg",
+      "caption": "Sannenzaka's stone stairway lit up at night during the Hanatoro lantern event",
+      "autumn": false
+    }
+  ],
+  "ninenzaka": [
+    {
+      "file": "img/g/ninenzaka-1.jpg",
+      "title": "File:Pedestrian road with pavements and paper umbrellas, Higashiyama-ku, Kyoto, Japan, early morning.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas,_Higashiyama-ku,_Kyoto,_Japan,_early_morning.jpg",
+      "caption": "Ninenzaka almost empty at 5:40 am: stone paving, paper parasols and wooden shopfronts",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ninenzaka-2.jpg",
+      "title": "File:Starbucks coffee shop in Ninen-zaka, Kyoto, Japan (2019) - 212.jpg",
+      "author": "Another Believer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Starbucks_coffee_shop_in_Ninen-zaka,_Kyoto,_Japan_(2019)_-_212.jpg",
+      "caption": "Ninenzaka's Starbucks in a traditional townhouse: wooden hanging sign, round window, tiled roofs",
+      "autumn": true
+    },
+    {
+      "file": "img/g/ninenzaka-3.jpg",
+      "title": "File:Street view in Ninen-zaka, Kyoto, Japan (2019) - 210.jpg",
+      "author": "Another Believer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_view_in_Ninen-zaka,_Kyoto,_Japan_(2019)_-_210.jpg",
+      "caption": "Visitors in rental kimono strolling past the shops on a late-November morning",
+      "autumn": true
+    }
+  ],
+  "gojozaka": [
+    {
+      "file": "img/g/gojozaka-1.jpg",
+      "title": "File:茶わん坂 Chawanzaka street, Kyoto - Oct 31. 2012 (cropped).jpg",
+      "author": "CoCreatr",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%B6%E3%82%8F%E3%82%93%E5%9D%82_Chawanzaka_street,_Kyoto_-_Oct_31._2012_(cropped).jpg",
+      "caption": "Chawanzaka ('teacup slope') climbing toward Kiyomizu-dera's pagoda, end of October",
+      "autumn": true
+    },
+    {
+      "file": "img/g/gojozaka-2.jpg",
+      "title": "File:茶わん坂 (11882863284).jpg",
+      "author": "Richard, enjoy my life! from 台北市, ROC Taiwan",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%B6%E3%82%8F%E3%82%93%E5%9D%82_(11882863284).jpg",
+      "caption": "The Chawanzaka stone marker where the pottery lane branches off Gojozaka, late November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/gojozaka-3.jpg",
+      "title": "File:清水焼小売店3172115.jpg",
+      "author": "NS-690Ⅲ",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%B0%B4%E7%84%BC%E5%B0%8F%E5%A3%B2%E5%BA%973172115.jpg",
+      "caption": "Shelves of Kiyomizu-yaki teacups and bowls in a pottery shop on the slope up to the temple",
+      "autumn": false
+    }
+  ]
+}

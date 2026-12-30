@@ -1,0 +1,147 @@
+{
+  "koenji": [
+    {
+      "file": "img/g/koenji-1.jpg",
+      "title": "File:Pedestrian alley under the elevated Chuo-Sobu Line railway in Koenji, Suginami, Tokyo, Japan, 2024 May.jpg",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pedestrian_alley_under_the_elevated_Chuo-Sobu_Line_railway_in_Koenji,_Suginami,_Tokyo,_Japan,_2024_May.jpg",
+      "caption": "Pedestrian passage under the elevated JR Chuo-Sobu tracks, lined with small shops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/koenji-2.jpg",
+      "title": "File:Streetviews in Koenji 3.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Streetviews_in_Koenji_3.jpg",
+      "caption": "Antique and second-hand goods shop spilling onto the pavement in Koenji",
+      "autumn": false
+    },
+    {
+      "file": "img/g/koenji-3.jpg",
+      "title": "File:Izakaya alley near by Kōenji Station in Kōenji, Suginami, Tokyo, Japan, 2024 May.jpg",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Izakaya_alley_near_by_K%C5%8Denji_Station_in_K%C5%8Denji,_Suginami,_Tokyo,_Japan,_2024_May.jpg",
+      "caption": "Narrow bar and izakaya alley near Koenji Station at dusk",
+      "autumn": false
+    }
+  ],
+  "kiyosumi_garden": [
+    {
+      "file": "img/g/kiyosumi_garden-1.jpg",
+      "title": "File:Kiyosumi-2.JPG",
+      "author": "Irina Gelbukh",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiyosumi-2.JPG",
+      "caption": "Iso-watari stepping stones winding along the pond edge",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kiyosumi_garden-2.jpg",
+      "title": "File:Kiyosumi Garden (11302004175).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiyosumi_Garden_(11302004175).jpg",
+      "caption": "Ryotei teahouse standing over the pond, autumn colours behind (early December)",
+      "autumn": true
+    },
+    {
+      "file": "img/g/kiyosumi_garden-3.jpg",
+      "title": "File:Kiyosumi Teien 4.jpg",
+      "author": "René Haas",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiyosumi_Teien_4.jpg",
+      "caption": "Red maple on the pond island, early November",
+      "autumn": true
+    }
+  ],
+  "kiyosumi_streets": [
+    {
+      "file": "img/g/kiyosumi_streets-1.jpg",
+      "title": "File:Fukagawa Edo Museum on the 30th of october 2010 - 03.jpg",
+      "author": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_03.jpg",
+      "caption": "Old tiled-roof wooden houses among low-rise buildings, seen from the Fukagawa Edo Museum forecourt",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kiyosumi_streets-2.jpg",
+      "title": "File:廣田たばこ店 (6301860750).jpg",
+      "author": "Andrew K. Smith",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E7%94%B0%E3%81%9F%E3%81%B0%E3%81%93%E5%BA%97_(6301860750).jpg",
+      "caption": "Hirota tobacco shop, an old-style corner shop in Shirakawa 3-chome",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kiyosumi_streets-3.jpg",
+      "title": "File:Fukagawa Edo Museum on the 30th of october 2010 - 30.jpg",
+      "author": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fukagawa_Edo_Museum_on_the_30th_of_october_2010_-_30.jpg",
+      "caption": "Life-size Edo-period street replica inside the Fukagawa Edo Museum",
+      "autumn": false
+    }
+  ],
+  "tower_records": [
+    {
+      "file": "img/g/tower_records-1.jpg",
+      "title": "File:Tower Records Building, Shibuya, Tokyo, Northwest view 20190418 1.jpg",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_Records_Building,_Shibuya,_Tokyo,_Northwest_view_20190418_1.jpg",
+      "caption": "The whole Tower Records building seen from the northwest",
+      "autumn": false
+    },
+    {
+      "file": "img/g/tower_records-2.jpg",
+      "title": "File:タワーレコード渋谷店 2026年2月3日の渋谷 202602031658 IMG 6994.jpg",
+      "author": "ウィ貴公子",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E6%B8%8B%E8%B0%B7%E5%BA%97_2026%E5%B9%B42%E6%9C%883%E6%97%A5%E3%81%AE%E6%B8%8B%E8%B0%B7_202602031658_IMG_6994.jpg",
+      "caption": "Ground-floor entrance with big video screens and release posters (Feb 2026)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/tower_records-3.jpg",
+      "title": "File:GLAYの衣装 タワーレコード渋谷店 2024年10月9日の渋谷 202410091732 IMG 2780.jpg",
+      "author": "ウィ貴公子",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GLAY%E3%81%AE%E8%A1%A3%E8%A3%85_%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E6%B8%8B%E8%B0%B7%E5%BA%97_2024%E5%B9%B410%E6%9C%889%E6%97%A5%E3%81%AE%E6%B8%8B%E8%B0%B7_202410091732_IMG_2780.jpg",
+      "caption": "Inside the store: stage costumes of the band GLAY on display",
+      "autumn": false
+    }
+  ],
+  "hirano_beach": [
+    {
+      "file": "img/g/hirano_beach-1.jpg",
+      "title": "File:Yamanakako - Yamanaka6743.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yamanakako_-_Yamanaka6743.jpg",
+      "caption": "Lakeside gazebo viewpoint framed by red maples, Fuji behind (Nov 2025)",
+      "autumn": true
+    },
+    {
+      "file": "img/g/hirano_beach-2.jpg",
+      "title": "File:01 Fujisan from Yamanakako 2004-2-7.jpg",
+      "author": "Alpsdake",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:01_Fujisan_from_Yamanakako_2004-2-7.jpg",
+      "caption": "Snow-capped Fuji mirrored in calm Lake Yamanaka at dawn (February)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/hirano_beach-3.jpg",
+      "title": "File:Mount Fuji from Lake Yamanaka.JPG",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Lake_Yamanaka.JPG",
+      "caption": "Snowy Mt Fuji over the blue lake on a clear December day",
+      "autumn": false
+    }
+  ]
+}

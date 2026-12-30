@@ -1,0 +1,6 @@
+[out:json][timeout:90];
+(
+  relation["type"="route"]["route"="train"]["name"~"新幹線"]["name"~"東海道"];
+  relation["type"="route"]["route"~"train|light_rail"]["operator"~"京阪"];
+);
+out tags;

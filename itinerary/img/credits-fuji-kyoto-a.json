@@ -1,0 +1,155 @@
+{
+  "chureito": {
+    "file": "img/chureito.jpg",
+    "title": "File:Chureito Pagoda and Mount Fuji 20241022.jpg",
+    "author": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_20241022.jpg",
+    "autumn": true,
+    "note": "Chureito Pagoda above Fujiyoshida, Fuji behind, early autumn leaves"
+  },
+  "honcho": {
+    "file": "img/honcho.jpg",
+    "title": "File:Fujiyoshida - Fujiyoshida6763.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fujiyoshida_-_Fujiyoshida6763.jpg",
+    "autumn": true,
+    "note": "Honcho-dori with snow-capped Fuji, Hikawa clock shop, Nov 2025"
+  },
+  "oshino_hakkai": {
+    "file": "img/oshino_hakkai.jpg",
+    "title": "File:Oshino Hakkai - Oshino6878.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oshino_Hakkai_-_Oshino6878.jpg",
+    "autumn": true,
+    "note": "Thatched houses, pond and snowy Fuji amid autumn colours"
+  },
+  "lawson": {
+    "file": "img/lawson.jpg",
+    "title": "File:Lawson Fuji.jpg",
+    "author": "Gabriel Hutchinson Photography",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lawson_Fuji.jpg",
+    "autumn": false,
+    "note": "The famous Kawaguchiko Lawson with snowy Fuji above, dusk"
+  },
+  "momiji_corridor": {
+    "file": "img/momiji_corridor.jpg",
+    "title": "File:Momiji matsuri 2018b.jpg",
+    "author": "江戸村のとくぞう",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Momiji_matsuri_2018b.jpg",
+    "autumn": true,
+    "note": "Momiji Corridor red maples at dusk, festival lanterns"
+  },
+  "lake_kawaguchi": {
+    "file": "img/lake_kawaguchi.jpg",
+    "title": "File:Autumn leaf color and Mount Fuji from Lake Kawaguchi.jpg",
+    "author": "Alpsdake",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg",
+    "autumn": true,
+    "note": "Red maple, Lake Kawaguchi and lightly snowed Fuji"
+  },
+  "kyoto_station": {
+    "file": "img/kyoto_station.jpg",
+    "title": "File:Kyoto Station November 2016 -02.jpg",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kyoto_Station_November_2016_-02.jpg",
+    "autumn": false,
+    "note": "Kyoto Station main hall steel-and-glass atrium"
+  },
+  "gion": {
+    "file": "img/gion.jpg",
+    "title": "File:Hanamikoji Dori.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanamikoji_Dori.jpg",
+    "autumn": false,
+    "note": "Empty Hanamikoji street with wooden teahouses and lanterns"
+  },
+  "yasaka": {
+    "file": "img/yasaka.jpg",
+    "title": "File:JP-Kyoto-Gion-Yasaka-Shrine-Main-Gate-Night.JPG",
+    "author": "Kanchi1979",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:JP-Kyoto-Gion-Yasaka-Shrine-Main-Gate-Night.JPG",
+    "autumn": false,
+    "note": "Yasaka Shrine west gate (romon) lit up at night"
+  },
+  "pontocho": {
+    "file": "img/pontocho.jpg",
+    "title": "File:Pontocho by Wolfiewolf in Nabeyacho, Kyoto.jpg",
+    "author": "Wolfiewolf",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pontocho_by_Wolfiewolf_in_Nabeyacho,_Kyoto.jpg",
+    "autumn": false,
+    "note": "Narrow Pontocho alley with bamboo fences and lanterns, daytime"
+  },
+  "fushimi_inari": {
+    "file": "img/fushimi_inari.jpg",
+    "title": "File:Fushimi-Inari-Shrine-Senbon-Torii-2016-Luka-Peternel.jpg",
+    "author": "Luka Peternel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari-Shrine-Senbon-Torii-2016-Luka-Peternel.jpg",
+    "autumn": false,
+    "note": "Senbon Torii tunnel of vermilion gates"
+  },
+  "yotsutsuji": {
+    "file": "img/yotsutsuji.jpg",
+    "title": "File:View of Kyoto from Mount Inari.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Kyoto_from_Mount_Inari.jpg",
+    "autumn": false,
+    "note": "Kyoto city view from Mt Inari near Yotsutsuji, torii"
+  },
+  "kiyomizu": {
+    "file": "img/kiyomizu.jpg",
+    "title": "File:Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+    "autumn": true,
+    "note": "Kiyomizu-dera stage and pagoda surrounded by autumn maples"
+  },
+  "sannenzaka": {
+    "file": "img/sannenzaka.jpg",
+    "title": "File:Desolation of Sannenzaka by Covid19 (1).jpg",
+    "author": "京都新観光提言懇談会メンバー",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Desolation_of_Sannenzaka_by_Covid19_(1).jpg",
+    "autumn": false,
+    "note": "Empty Sannenzaka stone slope and wooden shops, spring green"
+  },
+  "ninenzaka": {
+    "file": "img/ninenzaka.jpg",
+    "title": "File:HigashiyamaStreets7226.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:HigashiyamaStreets7226.jpg",
+    "autumn": true,
+    "note": "Ninenzaka at dusk, lit shops, red maples beyond"
+  },
+  "shinkansen_fuji": {
+    "file": "img/shinkansen_fuji.jpg",
+    "title": "File:N700 in Tokaido Shinkansen &Mt.Fuji.jpg",
+    "author": "Charlie fong",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:N700_in_Tokaido_Shinkansen_%26Mt.Fuji.jpg",
+    "autumn": true,
+    "note": "N700 Shinkansen below lightly snowed Fuji, autumn fields"
+  },
+  "gojozaka": {
+    "file": "img/gojozaka.jpg",
+    "title": "File:Kiyomizudera Slope of around No,1.JPG",
+    "author": "Mti",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyomizudera_Slope_of_around_No,1.JPG",
+    "autumn": false,
+    "note": "Gojozaka, the wide slope up to Kiyomizu-dera, lined with shops and visitors"
+  }
+}

@@ -1,0 +1,893 @@
+{
+  "hnd": [
+    {
+      "file": "img/g/hnd-1.jpg",
+      "title": "File:Tokyo-International-Airport T3 Departure-lobby.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo-International-Airport_T3_Departure-lobby.jpg",
+      "caption": "Terminal 3's main hall under its wave-shaped roof, with check-in rows and flight boards",
+      "autumn": false
+    },
+    {
+      "file": "img/g/hnd-2.jpg",
+      "title": "File:Haneda Airport Terminal 3 Observation Deck.jpg",
+      "author": "BWard 1997",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Haneda_Airport_Terminal_3_Observation_Deck.jpg",
+      "caption": "Free rooftop observation deck of Terminal 3, overlooking the runways",
+      "autumn": false
+    },
+    {
+      "file": "img/g/hnd-3.jpg",
+      "title": "File:Haneda-Airport-T3-STA Monorail-Gate.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Haneda-Airport-T3-STA_Monorail-Gate.jpg",
+      "caption": "Tokyo Monorail ticket gates and fare machines at the Terminal 3 station (your train to Hamamatsucho)",
+      "autumn": false
+    }
+  ],
+  "akihabara": [
+    {
+      "file": "img/g/akihabara-1.jpg",
+      "title": "File:Akihabara Main Street open for pedestrians, Chiyoda, Tokyo, 2024 May.jpg",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Main_Street_open_for_pedestrians,_Chiyoda,_Tokyo,_2024_May.jpg",
+      "caption": "Chuo-dori closed to cars on a Sunday (pedestrian paradise)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/akihabara-2.jpg",
+      "title": "File:Gashapon Shop in Akihabara, Tokyo, Japan.jpg",
+      "author": "Ubahnverleih",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gashapon_Shop_in_Akihabara,_Tokyo,_Japan.jpg",
+      "caption": "A gashapon shop lined floor to ceiling with capsule-toy machines",
+      "autumn": false
+    },
+    {
+      "file": "img/g/akihabara-3.jpg",
+      "title": "File:Akiba-kei black down-jacket crowds & \"concept-café\" promotion girls - Akiba South Ura street, Akihabara (2022-01-15 15.10.20 by Dick Thomas Johnson).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akiba-kei_black_down-jacket_crowds_%26_%22concept-caf%C3%A9%22_promotion_girls_-_Akiba_South_Ura_street,_Akihabara_(2022-01-15_15.10.20_by_Dick_Thomas_Johnson).jpg",
+      "caption": "Ura-Akiba back street with small shops, SEGA arcade and café promoters",
+      "autumn": false
+    }
+  ],
+  "radio_kaikan": [
+    {
+      "file": "img/g/radio_kaikan-1.jpg",
+      "title": "File:Akihabara Radio Kaikan Shopping Building (53416976349).jpg",
+      "author": "Stephen Kelly from San Francisco, CA, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Kaikan_Shopping_Building_(53416976349).jpg",
+      "caption": "The full Radio Kaikan tower lit at night; each floor is a different hobby shop (AmiAmi, K-BOOKS and more)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/radio_kaikan-2.jpg",
+      "title": "File:Akihabara 20211126 01.jpg",
+      "author": "先従隗始",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akihabara_20211126_01.jpg",
+      "caption": "Late-November afternoon on the short walk from the station's Electric Town exit, Radio Kaikan's yellow sign on the left",
+      "autumn": false
+    },
+    {
+      "file": "img/g/radio_kaikan-3.jpg",
+      "title": "File:Akihabara (38525160246).jpg",
+      "author": "pohjolanpoluilla",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akihabara_(38525160246).jpg",
+      "caption": "Ground-floor entrance in the evening, with the first shops visible just inside",
+      "autumn": false
+    }
+  ],
+  "donki_akiba": [
+    {
+      "file": "img/g/donki_akiba-1.jpg",
+      "title": "File:ツクモ ドンキ ラムタラ (18564961163).jpg",
+      "author": "Franklin Heijnen",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%83%84%E3%82%AF%E3%83%A2_%E3%83%89%E3%83%B3%E3%82%AD_%E3%83%A9%E3%83%A0%E3%82%BF%E3%83%A9_(18564961163).jpg",
+      "caption": "The Don Quijote Akihabara building (penguin logo, AKB48 Theater on the 8th floor) at dusk on Chuo-dori",
+      "autumn": false,
+      "note": "cropped from original"
+    },
+    {
+      "file": "img/g/donki_akiba-2.jpg",
+      "title": "File:おみやげ処 (52821897612).jpg",
+      "author": "Michael Ocampo from United States",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E3%81%BF%E3%82%84%E3%81%92%E5%87%A6_(52821897612).jpg",
+      "caption": "Souvenir corner inside Don Quijote Akihabara: Japanese snacks and gift boxes",
+      "autumn": false
+    },
+    {
+      "file": "img/g/donki_akiba-3.jpg",
+      "title": "File:Product display in Don Quijote Shibuya branch.jpg",
+      "author": "毒島みるく",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Product_display_in_Don_Quijote_Shibuya_branch.jpg",
+      "caption": "Typical Don Quijote aisle packed floor to ceiling with cosmetics and daily goods (Shibuya branch)",
+      "autumn": false
+    }
+  ],
+  "mandarake": [
+    {
+      "file": "img/g/mandarake-1.jpg",
+      "title": "File:Interiors of Mandarake, Akibahara.jpg",
+      "author": "PhilaSiti",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Interiors_of_Mandarake,_Akibahara.jpg",
+      "caption": "Inside Mandarake Complex: narrow aisles of second-hand manga and doujinshi, floor to ceiling",
+      "autumn": false
+    },
+    {
+      "file": "img/g/mandarake-2.jpg",
+      "title": "File:Floor Directory of Mandarake, Akibahara.jpg",
+      "author": "PhilaSiti",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Floor_Directory_of_Mandarake,_Akibahara.jpg",
+      "caption": "Floor guide: toys and trading cards up top, then CDs/games, doujinshi, manga and anime cels, dolls/cosplay",
+      "autumn": false
+    }
+  ],
+  "sensoji": [
+    {
+      "file": "img/g/sensoji-1.jpg",
+      "title": "File:Thunder Gate.jpg",
+      "author": "bfishadow",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thunder_Gate.jpg",
+      "caption": "Kaminarimon (Thunder Gate) with its giant red lantern, the entrance from Asakusa street",
+      "autumn": false
+    },
+    {
+      "file": "img/g/sensoji-2.jpg",
+      "title": "File:Sensoji temple, Asakusa, Tokyo, Japan.jpg",
+      "author": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sensoji_temple,_Asakusa,_Tokyo,_Japan.jpg",
+      "caption": "Mid-November on the approach: paper lanterns, maple turning red, and the Hozomon gate ahead",
+      "autumn": true
+    },
+    {
+      "file": "img/g/sensoji-3.jpg",
+      "title": "File:Asakusa - Asakusaph.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Asakusa_-_Asakusaph.jpg",
+      "caption": "The Main Hall lit up at night, with the incense burner in the courtyard",
+      "autumn": false
+    }
+  ],
+  "kappabashi": [
+    {
+      "file": "img/g/kappabashi-1.jpg",
+      "title": "File:Plastic food for restaurant displays - Kappabashi Kitchen Town in Taito Ward (50119191636).jpg",
+      "author": "Real Estate Japan from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Plastic_food_for_restaurant_displays_-_Kappabashi_Kitchen_Town_in_Taito_Ward_(50119191636).jpg",
+      "caption": "Plastic food samples for sale: shaved ice, sushi and tempura boxes, pasta, a plate of rice",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kappabashi-2.jpg",
+      "title": "File:小松屋 (44705931274).jpg",
+      "author": "Luca Sartoni from Vienna, Austria",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%9D%BE%E5%B1%8B_(44705931274).jpg",
+      "caption": "A tableware shop spilling onto the pavement with stacks of rice bowls and plates",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kappabashi-3.jpg",
+      "title": "File:Kappabashi Street with Tokyo Skytree in Background, Tokyo 130810 1.jpg",
+      "author": "DXR",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kappabashi_Street_with_Tokyo_Skytree_in_Background,_Tokyo_130810_1.jpg",
+      "caption": "Kappabashi Dougu-gai street sign, with Tokyo Skytree rising at the far end",
+      "autumn": false
+    }
+  ],
+  "ueno_park": [
+    {
+      "file": "img/g/ueno_park-1.jpg",
+      "title": "File:Ueno Park (11095971025).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ueno_Park_(11095971025).jpg",
+      "caption": "The park's main tree-lined avenue in late November, cherry trees in autumn colour",
+      "autumn": true
+    },
+    {
+      "file": "img/g/ueno_park-2.jpg",
+      "title": "File:Moon Pine Tree.jpg",
+      "author": "Fred Cherrygarden",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moon_Pine_Tree.jpg",
+      "caption": "The circular 'Moon Pine' at Kiyomizu Kannon-do temple, framing the view down the hill",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ueno_park-3.jpg",
+      "title": "File:Shinobazu Pond @ Ueno Park (11096271514).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shinobazu_Pond_@_Ueno_Park_(11096271514).jpg",
+      "caption": "Shinobazu Pond's lotus field gone brown for autumn, red trees and city towers behind",
+      "autumn": true
+    }
+  ],
+  "ameyoko": [
+    {
+      "file": "img/g/ameyoko-1.jpg",
+      "title": "File:Ameya Yokocho Shopping Street (53150172890).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ameya_Yokocho_Shopping_Street_(53150172890).jpg",
+      "caption": "Picture menus for seafood rice bowls (kaisen-don) outside a stall",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ameyoko-2.jpg",
+      "title": "File:Kojimaya at ueno ameya yokocho.jpg",
+      "author": "Saoyagi2",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kojimaya_at_ueno_ameya_yokocho.jpg",
+      "caption": "Kojimaya stall piled with dried fruit, nuts and snacks sold by weight",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ameyoko-3.jpg",
+      "title": "File:アメ横 (94197).jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%A1%E6%A8%AA_(94197).jpg",
+      "caption": "The Ameyoko sign lit up in the evening, with izakaya seating spilling into the lane",
+      "autumn": false
+    }
+  ],
+  "kanda_myojin": [
+    {
+      "file": "img/g/kanda_myojin-1.jpg",
+      "title": "File:Kanda-myōjin haiden vue générale.jpg",
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanda-my%C5%8Djin_haiden_vue_g%C3%A9n%C3%A9rale.jpg",
+      "caption": "The vermilion-and-green main hall (haiden), guarded by stone komainu",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kanda_myojin-2.jpg",
+      "title": "File:Kanda-myōjin torii sur rue.jpg",
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanda-my%C5%8Djin_torii_sur_rue.jpg",
+      "caption": "The bronze torii on the approach street, with the shrine gate visible at the end",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kanda_myojin-3.jpg",
+      "title": "File:Board wishes in Kanda-Myojin shrine, Tokyo; January 2014.jpg",
+      "author": "Guilhem Vellut",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Board_wishes_in_Kanda-Myojin_shrine,_Tokyo;_January_2014.jpg",
+      "caption": "Ema wish plaques, many decorated with hand-drawn anime characters",
+      "autumn": false
+    }
+  ],
+  "tmg": [
+    {
+      "file": "img/g/tmg-1.jpg",
+      "title": "File:Westward view from Tokyo Metropolitan Government Building 2024-09-05.jpg",
+      "author": "Asanagi",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Westward_view_from_Tokyo_Metropolitan_Government_Building_2024-09-05.jpg",
+      "caption": "Inside the free 45th-floor observatory: floor-to-ceiling windows looking west",
+      "autumn": false
+    },
+    {
+      "file": "img/g/tmg-2.jpg",
+      "title": "File:Sunset @ North Observatory @ Tokyo Metropolitan Government Building @ Nishi Shinjuku (10593773485).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_@_North_Observatory_@_Tokyo_Metropolitan_Government_Building_@_Nishi_Shinjuku_(10593773485).jpg",
+      "caption": "Late-October sunset over western Tokyo from the North Observatory",
+      "autumn": false
+    },
+    {
+      "file": "img/g/tmg-3.jpg",
+      "title": "File:Projection show at the Tokyo Metropolitan Government Building.jpg",
+      "author": "Insightwm",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Projection_show_at_the_Tokyo_Metropolitan_Government_Building.jpg",
+      "caption": "The evening projection-mapping show on the building's facade",
+      "autumn": false
+    }
+  ],
+  "nakano_broadway": [
+    {
+      "file": "img/g/nakano_broadway-1.jpg",
+      "title": "File:Nakano San Mall Shopping Street.jpg",
+      "author": "Charlie fong",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nakano_San_Mall_Shopping_Street.jpg",
+      "caption": "Nakano Sun Mall, the covered shopping street from Nakano Station that leads into Broadway",
+      "autumn": false
+    },
+    {
+      "file": "img/g/nakano_broadway-2.jpg",
+      "title": "File:Nakano Broadway (53147264156).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nakano_Broadway_(53147264156).jpg",
+      "caption": "Looking down on the busy ground-floor corridor of Nakano Broadway",
+      "autumn": false
+    },
+    {
+      "file": "img/g/nakano_broadway-3.jpg",
+      "title": "File:Vintage Action Figures (3276196274).jpg",
+      "author": "paranoidnotandroid",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vintage_Action_Figures_(3276196274).jpg",
+      "caption": "A Mandarake display case of boxed vintage robot and hero toys",
+      "autumn": false
+    }
+  ],
+  "kinokuniya": [
+    {
+      "file": "img/g/kinokuniya-1.jpg",
+      "title": "File:Shinjuku KINOKUNIYA COMPANY2023.12.jpg",
+      "author": "ブラ松",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_KINOKUNIYA_COMPANY2023.12.jpg",
+      "caption": "The main store building on Shinjuku-dori (December 2023)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kinokuniya-2.jpg",
+      "title": "File:Books Kinokuniya, Shinjuku.jpg",
+      "author": "Wadakuramon",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Books_Kinokuniya,_Shinjuku.jpg",
+      "caption": "The brick-walled ground-floor entrance, with escalators leading up to the book floors",
+      "autumn": false
+    },
+    {
+      "file": "img/g/kinokuniya-3.jpg",
+      "title": "File:Book shop with non fiction books on Japan 3.jpg",
+      "author": "Alexandre Boue",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Book_shop_with_non_fiction_books_on_Japan_3.jpg",
+      "caption": "English-language 'Books on Japan' shelves in the foreign-books section",
+      "autumn": false
+    }
+  ],
+  "omoide_yokocho": [
+    {
+      "file": "img/g/omoide_yokocho-1.jpg",
+      "title": "File:Omoide Yokocho (53136554958).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Omoide_Yokocho_(53136554958).jpg",
+      "caption": "Squeezed in at a tiny counter while the cook works the grill",
+      "autumn": false
+    },
+    {
+      "file": "img/g/omoide_yokocho-2.jpg",
+      "title": "File:Variety meat skewers at a stand in Omoide Yokocho.jpg",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Variety_meat_skewers_at_a_stand_in_Omoide_Yokocho.jpg",
+      "caption": "A plate of yakitori: chicken, meatballs (tsukune) and offal skewers in tare sauce",
+      "autumn": false
+    },
+    {
+      "file": "img/g/omoide_yokocho-3.jpg",
+      "title": "File:Shinjuku-West Omoide-Yokocho.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shinjuku-West_Omoide-Yokocho.jpg",
+      "caption": "The alley by day, a block from Shinjuku Station's west exit",
+      "autumn": false
+    }
+  ],
+  "shibuya_crossing": [
+    {
+      "file": "img/g/shibuya_crossing-1.jpg",
+      "title": "File:Shibuya crossing at night, Tokyo, Japan.jpg",
+      "author": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shibuya_crossing_at_night,_Tokyo,_Japan.jpg",
+      "caption": "In the middle of the scramble at night, surrounded by giant video screens (early November)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shibuya_crossing-2.jpg",
+      "title": "File:2025 Shibuya Crossing at night.jpg",
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Shibuya_Crossing_at_night.jpg",
+      "caption": "Blue hour at the crossing: QFRONT (Tsutaya/Starbucks) on the right, Shibuya 109 in the distance",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shibuya_crossing-3.jpg",
+      "title": "File:The Hachiko statue at Shibuya, Tokyo, Japan.jpg",
+      "author": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hachiko_statue_at_Shibuya,_Tokyo,_Japan.jpg",
+      "caption": "The Hachiko statue outside the station, Shibuya's classic meeting point",
+      "autumn": false
+    }
+  ],
+  "shibuya_parco": [
+    {
+      "file": "img/g/shibuya_parco-1.jpg",
+      "title": "File:Nintendo TOKYO (52505483607).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo_TOKYO_(52505483607).jpg",
+      "caption": "Nintendo TOKYO on the 6th floor, with life-size Mario and Splatoon figures",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shibuya_parco-2.jpg",
+      "title": "File:Pokémon Center Shibuya (52506444865).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Center_Shibuya_(52506444865).jpg",
+      "caption": "Pokémon Center Shibuya's entrance, with Mewtwo in its glowing capsule",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shibuya_parco-3.jpg",
+      "title": "File:Shibuya Parco (52506444465).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Parco_(52506444465).jpg",
+      "caption": "PARCO's rooftop terrace at night, looking out over Shibuya",
+      "autumn": false
+    }
+  ],
+  "meiji_jingu": [
+    {
+      "file": "img/g/meiji_jingu-1.jpg",
+      "title": "File:Meiji-jingu Haupthalle 1.jpg",
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Meiji-jingu_Haupthalle_1.jpg",
+      "caption": "The inner courtyard and main hall, flanked by the twin 'husband and wife' camphor trees",
+      "autumn": false
+    },
+    {
+      "file": "img/g/meiji_jingu-2.jpg",
+      "title": "File:Sake barrel display at Meiji Shrine, Tokyo, Japan.jpg",
+      "author": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sake_barrel_display_at_Meiji_Shrine,_Tokyo,_Japan.jpg",
+      "caption": "The wall of decorated sake barrels donated to the shrine, on the forest path",
+      "autumn": false
+    },
+    {
+      "file": "img/g/meiji_jingu-3.jpg",
+      "title": "File:Meiji Shrine 21 (15729151951).jpg",
+      "author": "Joe Mabel on Flickr as Joe Mabel from Seattle, US",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Meiji_Shrine_21_(15729151951).jpg",
+      "caption": "A bride and groom in traditional dress in the courtyard; the banner announces Shichi-Go-San, the November children's shrine festival",
+      "autumn": false
+    }
+  ],
+  "takeshita": [
+    {
+      "file": "img/g/takeshita-1.jpg",
+      "title": "File:Marion Crêpes in Harajuku Takeshita.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marion_Cr%C3%AApes_in_Harajuku_Takeshita.jpg",
+      "caption": "Marion Crêpes, one of the street's original crêpe stands (since 1976)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/takeshita-2.jpg",
+      "title": "File:Crêpes - Takeshita street - Tokyo - DSC07885.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApes_-_Takeshita_street_-_Tokyo_-_DSC07885.JPG",
+      "caption": "Numbered plastic crêpe models in a shop window: pick a number and order",
+      "autumn": false
+    },
+    {
+      "file": "img/g/takeshita-3.jpg",
+      "title": "File:Harajuku - Takeshita Street 20 (15119969724).jpg",
+      "author": "Joe Mabel on Flickr as Joe Mabel from Seattle, US",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Harajuku_-_Takeshita_Street_20_(15119969724).jpg",
+      "caption": "Candy A Go Go sweet shop and shoppers on the street (November)",
+      "autumn": false
+    }
+  ],
+  "shibuya_sky": [
+    {
+      "file": "img/g/shibuya_sky-1.jpg",
+      "title": "File:Shibuya Scramble Square - SHIBUYA SKY 10.jpg",
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg",
+      "caption": "Sky Edge, the glass-walled corner of the 229 m rooftop deck",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shibuya_sky-2.jpg",
+      "title": "File:Tokyo Tower and Skyscrapers from Shibuya Sky Observation Deck (53416648661).jpg",
+      "author": "Stephen Kelly from San Francisco, CA, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_and_Skyscrapers_from_Shibuya_Sky_Observation_Deck_(53416648661).jpg",
+      "caption": "The view north-east from the deck: Roppongi's towers and Tokyo Tower",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shibuya_sky-3.jpg",
+      "title": "File:Shibuya Scramble Square - SHIBUYA SKY 2.jpg",
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_-_SHIBUYA_SKY_2.jpg",
+      "caption": "Sky Gallery, the indoor floor below the roof, with floor-to-ceiling windows",
+      "autumn": false
+    }
+  ],
+  "tokyo_station": [
+    {
+      "file": "img/g/tokyo_station-1.jpg",
+      "title": "File:Tokyo Station Innen 3.jpg",
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Station_Innen_3.jpg",
+      "caption": "Looking up into the restored dome of the Marunouchi North/South exit hall",
+      "autumn": false
+    },
+    {
+      "file": "img/g/tokyo_station-2.jpg",
+      "title": "File:Tokyo station from above.jpg",
+      "author": "LR0725",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_station_from_above.jpg",
+      "caption": "The lit-up station building at night, seen from the free KITTE rooftop garden",
+      "autumn": false
+    },
+    {
+      "file": "img/g/tokyo_station-3.jpg",
+      "title": "File:Tokyo Marunouchi in autumn 2024.jpg",
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Marunouchi_in_autumn_2024.jpg",
+      "caption": "Gyoko-dori, the avenue from the station towards the Imperial Palace, with ginkgo turning gold (November)",
+      "autumn": true
+    }
+  ],
+  "character_street": [
+    {
+      "file": "img/g/character_street-1.jpg",
+      "title": "File:Tokyo station \"Ichibangai - Character Street\".jpg",
+      "author": "Dr.yellow",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_station_%22Ichibangai_-_Character_Street%22.jpg",
+      "caption": "Entrance to Tokyo Character Street in the station's Yaesu-side basement (with December lights)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/character_street-2.jpg",
+      "title": "File:Pokemon store in Tokyo Station 01.jpg",
+      "author": "電車(新幹線)でゴー！",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pokemon_store_in_Tokyo_Station_01.jpg",
+      "caption": "The Pokémon Store, with plush toys and boxed sweets",
+      "autumn": false
+    },
+    {
+      "file": "img/g/character_street-3.jpg",
+      "title": "File:At Tokyo 2024 291.jpg",
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:At_Tokyo_2024_291.jpg",
+      "caption": "Donguri Republic, the Studio Ghibli shop (Totoro goods) under its leafy canopy",
+      "autumn": false
+    }
+  ],
+  "teamlab": [
+    {
+      "file": "img/g/teamlab-1.jpg",
+      "title": "File:TEAM LAB univers i.jpg",
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TEAM_LAB_univers_i.jpg",
+      "caption": "Forest of Resonating Lamps: glass lanterns that change colour as you walk past (photo from the former Odaiba venue; the work is also shown at Azabudai)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/teamlab-2.jpg",
+      "title": "File:TeamLab Borderless, Odaiba, Tokyo, Japan (49070835722).jpg",
+      "author": "Domenico Convertini from Zurich, Schweiz",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TeamLab_Borderless,_Odaiba,_Tokyo,_Japan_(49070835722).jpg",
+      "caption": "Projected irises and flowers that bloom and scatter across the walls and floor (former Odaiba venue)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/teamlab-3.jpg",
+      "title": "File:TeamLab Borderless, Odaiba, Tokyo, Japan (49070645226).jpg",
+      "author": "Domenico Convertini from Zurich, Schweiz",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:TeamLab_Borderless,_Odaiba,_Tokyo,_Japan_(49070645226).jpg",
+      "caption": "Black Waves: a room-sized digital sea of breaking waves (former Odaiba venue)",
+      "autumn": false
+    }
+  ],
+  "shinjuku_gyoen": [
+    {
+      "file": "img/g/shinjuku_gyoen-1.jpg",
+      "title": "File:Autumn leaves - Shinjuku gyoen - nov 2016.jpg",
+      "author": "nesnad",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Autumn_leaves_-_Shinjuku_gyoen_-_nov_2016.jpg",
+      "caption": "Japanese maples turning red over a pond in the Japanese garden (late November)",
+      "autumn": true
+    },
+    {
+      "file": "img/g/shinjuku_gyoen-2.jpg",
+      "title": "File:Rakuutei Teahouse, Shinjuku Gyoen(Shinjuku Imperial Garden) - 楽羽亭(茶室), 新宿御苑 - panoramio.jpg",
+      "author": "Carbonium",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakuutei_Teahouse,_Shinjuku_Gyoen(Shinjuku_Imperial_Garden)_-_%E6%A5%BD%E7%BE%BD%E4%BA%AD(%E8%8C%B6%E5%AE%A4),_%E6%96%B0%E5%AE%BF%E5%BE%A1%E8%8B%91_-_panoramio.jpg",
+      "caption": "Rakuutei tea house, where you can have matcha and a sweet (early December)",
+      "autumn": true
+    },
+    {
+      "file": "img/g/shinjuku_gyoen-3.jpg",
+      "title": "File:Shinjuku Gyoen National Garden and NTT DoCoMo Yoyogi Building, Tokyo, Japan.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Gyoen_National_Garden_and_NTT_DoCoMo_Yoyogi_Building,_Tokyo,_Japan.jpg",
+      "caption": "Wide lawns and sculpted pines, with the clock-towered NTT Docomo Building on the skyline",
+      "autumn": false
+    }
+  ],
+  "gaien_ginkgo": [
+    {
+      "file": "img/g/gaien_ginkgo-1.jpg",
+      "title": "File:明治神宮外苑いちょう並木 2025年11月16日の東京 202511161504 IMG 3225.jpg",
+      "author": "ウィ貴公子",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E5%A4%96%E8%8B%91%E3%81%84%E3%81%A1%E3%82%87%E3%81%86%E4%B8%A6%E6%9C%A8_2025%E5%B9%B411%E6%9C%8816%E6%97%A5%E3%81%AE%E6%9D%B1%E4%BA%AC_202511161504_IMG_3225.jpg",
+      "caption": "Before peak: the avenue on 16 November 2025, trees still half green",
+      "autumn": true
+    },
+    {
+      "file": "img/g/gaien_ginkgo-2.jpg",
+      "title": "File:Meiji jingu outer garden ginkgo trees 2013 nov.jpg",
+      "author": "Kentin",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Meiji_jingu_outer_garden_ginkgo_trees_2013_nov.jpg",
+      "caption": "Walking under the golden canopy along the avenue (27 Nov 2013)",
+      "autumn": true
+    },
+    {
+      "file": "img/g/gaien_ginkgo-3.jpg",
+      "title": "File:Meiji Jingu Gaien Ginkgo Festival (53441835203).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Gaien_Ginkgo_Festival_(53441835203).jpg",
+      "caption": "Weekend crowds under the ginkgo tunnel during the Ginkgo Festival (23 Nov 2023)",
+      "autumn": true
+    }
+  ],
+  "shogun_burger": [
+    {
+      "file": "img/g/shogun_burger-1.jpg",
+      "title": "File:Wagyu Burger.jpg",
+      "author": "Ceeseven",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wagyu_Burger.jpg",
+      "caption": "Generic example (not Shogun Burger): a wagyu cheeseburger in its paper wrapper",
+      "autumn": false
+    },
+    {
+      "file": "img/g/shogun_burger-2.jpg",
+      "title": "File:Wagyu Burger at Burgers and Wine.jpg",
+      "author": "JIP",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wagyu_Burger_at_Burgers_and_Wine.jpg",
+      "caption": "Generic example (not Shogun Burger): wagyu burger with melted cheese and a cup of fries",
+      "autumn": false
+    }
+  ],
+  "imperial_palace": [
+    {
+      "file": "img/g/imperial_palace-1.jpg",
+      "title": "File:Imperial Palace (9000276190).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_Palace_(9000276190).jpg",
+      "caption": "Kokyo Gaien: the wide lawn dotted with clipped black pines in front of the palace",
+      "autumn": false
+    },
+    {
+      "file": "img/g/imperial_palace-2.jpg",
+      "title": "File:20181124 Edo Castle Ruins-2.jpg",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:20181124_Edo_Castle_Ruins-2.jpg",
+      "caption": "Old Edo Castle stone walls rising from the moat, late November",
+      "autumn": true
+    },
+    {
+      "file": "img/g/imperial_palace-3.jpg",
+      "title": "File:Sakurada Moat and Sakuradamon Gate (Koraimon Gate) of The Imperial Palace.JPG",
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sakurada_Moat_and_Sakuradamon_Gate_(Koraimon_Gate)_of_The_Imperial_Palace.JPG",
+      "caption": "The broad Sakurada moat and its grassy banks, with the Sakuradamon gate in the walls",
+      "autumn": false
+    }
+  ],
+  "enoshima": [
+    {
+      "file": "img/g/enoshima-1.jpg",
+      "title": "File:Enoshima (12698279534).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Enoshima_(12698279534).jpg",
+      "caption": "The bronze torii at the start of Nakamise-style Benzaiten street, lined with souvenir and seafood shops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/enoshima-2.jpg",
+      "title": "File:Zuishinmon - Enoshima, Japan - DSC07620.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zuishinmon_-_Enoshima,_Japan_-_DSC07620.jpg",
+      "caption": "Zuishinmon, the castle-like gate at the top of the first stairway up to the shrines",
+      "autumn": false
+    },
+    {
+      "file": "img/g/enoshima-3.jpg",
+      "title": "File:Enoshima Shrine 2013.jpg",
+      "author": "Nandaro",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Enoshima_Shrine_2013.jpg",
+      "caption": "Hetsunomiya, the first and main hall of Enoshima Shrine",
+      "autumn": false
+    }
+  ],
+  "chigogafuchi": [
+    {
+      "file": "img/g/chigogafuchi-1.jpg",
+      "title": "File:Chigogafuchi - Enoshima, Japan - DSC07908.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chigogafuchi_-_Enoshima,_Japan_-_DSC07908.jpg",
+      "caption": "The flat wave-cut rock terrace by day, with tide pools to explore",
+      "autumn": false
+    },
+    {
+      "file": "img/g/chigogafuchi-2.jpg",
+      "title": "File:Sunset from Enoshima (5500601617).jpg",
+      "author": "Takashi Hososhima from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_from_Enoshima_(5500601617).jpg",
+      "caption": "Long-exposure dusk from Enoshima's rocky shore, Mt Fuji on the right (March)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/chigogafuchi-3.jpg",
+      "title": "File:Iwaya Caves - Enoshima, Japan - DSC07969.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Iwaya_Caves_-_Enoshima,_Japan_-_DSC07969.jpg",
+      "caption": "Inside the Iwaya caves: a lantern-lit tunnel carved by the sea",
+      "autumn": false
+    }
+  ],
+  "sea_candle": [
+    {
+      "file": "img/g/sea_candle-1.jpg",
+      "title": "File:Sunset view from Enoshima sea candle - 2024 Dec 24 various 18 41 19 934000.jpeg",
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_view_from_Enoshima_sea_candle_-_2024_Dec_24_various_18_41_19_934000.jpeg",
+      "caption": "Sunset over Sagami Bay and the Izu/Hakone hills from the top deck (December; Fuji hidden by cloud this day)",
+      "autumn": false
+    },
+    {
+      "file": "img/g/sea_candle-2.jpg",
+      "title": "File:Ocean view from the Enoshima Sea Candle (Feb 2022).jpg",
+      "author": "SuFlyer",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ocean_view_from_the_Enoshima_Sea_Candle_(Feb_2022).jpg",
+      "caption": "Looking down from the tower over the island's rooftops and cliffs to the open sea",
+      "autumn": false
+    },
+    {
+      "file": "img/g/sea_candle-3.jpg",
+      "title": "File:Lanterns - Samuel Cocking Garden - Enoshima, Japan - DSC07776.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_-_Samuel_Cocking_Garden_-_Enoshima,_Japan_-_DSC07776.jpg",
+      "caption": "Samuel Cocking Garden at the tower's foot: palms, succulents and lanterns on the lawn",
+      "autumn": false
+    }
+  ],
+  "cosme": [
+    {
+      "file": "img/g/cosme-1.jpg",
+      "title": "File:Japoneses Comprando en una Droguería (51078010867).jpg",
+      "author": "Antonio Tajuelo from Tokio, Japón",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Japoneses_Comprando_en_una_Droguer%C3%ADa_(51078010867).jpg",
+      "caption": "Generic example (not @cosme): a Tokyo drugstore front piled with skincare, masks and beauty goods",
+      "autumn": false
+    },
+    {
+      "file": "img/g/cosme-2.jpg",
+      "title": "File:大丸化粧品店さん (5536388092).jpg",
+      "author": "ict.wa4",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%B8%E5%8C%96%E7%B2%A7%E5%93%81%E5%BA%97%E3%81%95%E3%82%93_(5536388092).jpg",
+      "caption": "Generic example (not @cosme): shelves of Japanese skincare brands such as Shiseido and Kanebo",
+      "autumn": false
+    },
+    {
+      "file": "img/g/cosme-3.jpg",
+      "title": "File:化粧品店 2011 (5535773555).jpg",
+      "author": "ict.wa4",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%96%E7%B2%A7%E5%93%81%E5%BA%97_2011_(5535773555).jpg",
+      "caption": "Generic example (not @cosme): a Japanese cosmetics shop with brand counters and try-on seats",
+      "autumn": false
+    }
+  ],
+  "animate_akiba": [
+    {
+      "file": "img/g/animate_akiba-1.jpg",
+      "title": "File:Animate Akihabara 20250901 102509.jpg",
+      "author": "Taufik",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Animate_Akihabara_20250901_102509.jpg",
+      "caption": "Animate's blue-and-yellow frontage (2025), with floor signs for Genshin Impact, Jujutsu Kaisen and more",
+      "autumn": false
+    },
+    {
+      "file": "img/g/animate_akiba-2.jpg",
+      "title": "File:Animate Akihabara (53152038454).jpg",
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Animate_Akihabara_(53152038454).jpg",
+      "caption": "Inside the store (2023): a narrow aisle of voice-actor CDs, signed photos and a fan message board",
+      "autumn": false
+    },
+    {
+      "file": "img/g/animate_akiba-3.jpg",
+      "title": "File:Akihabara in Tokio - 010.jpg",
+      "author": "Ronny Siegel",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akihabara_in_Tokio_-_010.jpg",
+      "caption": "Blu-ray back-catalogue corner (2014): anime discs sorted by kana, with Animate-exclusive bonus ads",
+      "autumn": false
+    },
+    {
+      "file": "img/g/animate_akiba-4.jpg",
+      "title": "File:Akihabara Electric Town 05.jpg",
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akihabara_Electric_Town_05.jpg",
+      "caption": "Chuo-dori in 2018: Animate's tower with its rooftop sign (left), beside Comic Toranoana and Taito Station",
+      "autumn": false
+    }
+  ]
+}

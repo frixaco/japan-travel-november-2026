@@ -1,0 +1,5 @@
+[out:json][timeout:90];
+(
+  relation["type"="route"]["route"~"train|subway|monorail|light_rail"]["name"~"モノレール|銀座線|京浜東北|山手線|中央・総武|総武線各駅|中央線快速|東海道新幹線|奈良線|京阪本線|烏丸線|嵯峨野|山陰"];
+);
+out tags;

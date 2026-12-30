@@ -1,0 +1,8 @@
+.claude/settings.local.json
+.tmp_*
+.DS_Store
+__pycache__/
+itinerary/build/tiles/
+node_modules/
+.env*
+documents/

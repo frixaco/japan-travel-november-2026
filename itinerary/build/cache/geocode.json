@@ -1,0 +1,1195 @@
+{
+ "hnd": {
+  "q": "Haneda Airport Terminal 3",
+  "results": [
+   {
+    "lat": 35.5438875,
+    "lon": 139.7686524,
+    "name": "Haneda Airport Terminal 3, Monorial Way, Haneda Airport, Ota, Tokyo, 144-0041, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 35.5450118,
+    "lon": 139.7670385,
+    "name": "Haneda Airport Terminal 3, First Floor, Haneda Airport, Ota, Tokyo, 144-0041, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 35.5450307,
+    "lon": 139.7670419,
+    "name": "Haneda Airport Terminal 3, First Floor, Haneda Airport, Ota, Tokyo, 144-0041, Japan",
+    "type": "railway/stop"
+   }
+  ]
+ },
+ "kix": {
+  "q": "Kansai International Airport Terminal 1",
+  "results": [
+   {
+    "lat": 34.4260587,
+    "lon": 135.2786277,
+    "name": "Kansai International Airport Access Bridge, Izumisano, Osaka Prefecture, 598-0048, Japan",
+    "type": "highway/motorway"
+   },
+   {
+    "lat": 34.4390435,
+    "lon": 135.2626109,
+    "name": "Kansai International Airport Access Bridge, Izumisano, Osaka Prefecture, 549-0011, Japan",
+    "type": "highway/motorway"
+   }
+  ]
+ },
+ "hotel_tokyo": {
+  "q": "スーパーホテルPremier秋葉原",
+  "results": []
+ },
+ "hotel_kyoto": {
+  "q": "相鉄フレッサイン 京都駅八条口",
+  "results": [
+   {
+    "lat": 34.9828397,
+    "lon": 135.7608819,
+    "name": "相鉄フレッサイン 京都駅八条口, Takeda Kaido, Higashikujo-Nishisannocho, Minami Ward, Kyoto, Kyoto Prefecture, 601-8011, Japan",
+    "type": "tourism/hotel"
+   }
+  ]
+ },
+ "akihabara": {
+  "q": "Akihabara Electric Town",
+  "results": [
+   {
+    "lat": 35.699173,
+    "lon": 139.7726288,
+    "name": "JR Akihabara Station Electric Town Exit(West Traffic Square), 秋葉原駅西側交通広場, Soto-Kanda 1, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "amenity/bicycle_rental"
+   }
+  ]
+ },
+ "donki_akiba": {
+  "q": "ドン・キホーテ 秋葉原店",
+  "results": [
+   {
+    "lat": 35.700717,
+    "lon": 139.7718902,
+    "name": "Don Quijote, 3, Soto-Kanda 4, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "shop/variety_store"
+   }
+  ]
+ },
+ "radio_kaikan": {
+  "q": "秋葉原ラジオ会館",
+  "results": [
+   {
+    "lat": 35.6981145,
+    "lon": 139.7719922,
+    "name": "秋葉原ラジオ会館, Soto-Kanda 1, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "highway/footway"
+   },
+   {
+    "lat": 35.697882,
+    "lon": 139.7719499,
+    "name": "Akihabara Radio Kaikan, 16, Soto-Kanda 1, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "shop/mall"
+   },
+   {
+    "lat": 35.6980573,
+    "lon": 139.7718971,
+    "name": "Ginza Lion, 16, Soto-Kanda 1, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "amenity/restaurant"
+   }
+  ]
+ },
+ "mandarake": {
+  "q": "まんだらけコンプレックス",
+  "results": []
+ },
+ "sensoji": {
+  "q": "Senso-ji",
+  "results": [
+   {
+    "lat": 35.7134032,
+    "lon": 139.7955265,
+    "name": "Sensō-ji, 1, Asakusa 2, Asakusa, Taito, Tokyo, 111-0032, Japan",
+    "type": "amenity/place_of_worship"
+   }
+  ]
+ },
+ "kaminarimon": {
+  "q": "Kaminarimon",
+  "results": [
+   {
+    "lat": 35.7111333,
+    "lon": 139.7963683,
+    "name": "Kaminarimon, Nakamise Street, Asakusa 1, Asakusa, Taito, Tokyo, 111-0032, Japan",
+    "type": "building/gatehouse"
+   },
+   {
+    "lat": 35.7102151,
+    "lon": 139.7947242,
+    "name": "Kaminarimon, Taito, Tokyo, 111-0034, Japan",
+    "type": "boundary/administrative"
+   }
+  ]
+ },
+ "kappabashi": {
+  "q": "かっぱ橋道具街",
+  "results": [
+   {
+    "lat": 35.7142714,
+    "lon": 139.788888,
+    "name": "Kappabashi Kitchenware Town, Kappabashi Dogugai Street, Nishi-Asakusa 2, Matsugaya, Taito, Tokyo, 111-0035, Japan",
+    "type": "tourism/attraction"
+   },
+   {
+    "lat": 35.713061,
+    "lon": 139.7884976,
+    "name": "犬印鞄製作所 合羽橋道具街, Kappabashi Dogugai Street, Nishi-Asakusa 2, Matsugaya, Taito, Tokyo, 111-0035, Japan",
+    "type": "shop/fashion_accessories"
+   }
+  ]
+ },
+ "ueno_park": {
+  "q": "Ueno Park",
+  "results": [
+   {
+    "lat": 35.7152915,
+    "lon": 139.7738278,
+    "name": "Ueno Park, Taito, Tokyo, 110-0007, Japan",
+    "type": "boundary/administrative"
+   },
+   {
+    "lat": 34.770901,
+    "lon": 136.128212,
+    "name": "Ueno Park, Iga, Mie Prefecture, 518-0873, Japan",
+    "type": "leisure/park"
+   },
+   {
+    "lat": 34.8560141,
+    "lon": 133.0256589,
+    "name": "Ueno Park, Shobara, Hiroshima Prefecture, Japan",
+    "type": "leisure/park"
+   }
+  ]
+ },
+ "ameyoko": {
+  "q": "アメ横",
+  "results": [
+   {
+    "lat": 35.7100241,
+    "lon": 139.7745414,
+    "name": "Ameya-Yokocho, Ameyoko Street, Ueno 6, Ueno, Taito, Tokyo, 110-0005, Japan",
+    "type": "amenity/marketplace"
+   },
+   {
+    "lat": 35.7086913,
+    "lon": 139.775442,
+    "name": "アメ横, Ueno Okachimachi Central Street, Ueno 6, Ueno, Taito, Tokyo, 110-0005, Japan",
+    "type": "amenity/restaurant"
+   },
+   {
+    "lat": 35.709991,
+    "lon": 139.7746022,
+    "name": "アメ横, Ameyoko Street, Ueno 6, Ueno, Taito, Tokyo, 110-0005, Japan",
+    "type": "amenity/clock"
+   }
+  ]
+ },
+ "kanda_myojin": {
+  "q": "Kanda Myojin",
+  "results": [
+   {
+    "lat": 35.7019403,
+    "lon": 139.7677388,
+    "name": "Kanda-myojin, 2, Soto-Kanda 2, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "amenity/place_of_worship"
+   }
+  ]
+ },
+ "tmg": {
+  "q": "東京都庁第一本庁舎",
+  "results": [
+   {
+    "lat": 35.6902989,
+    "lon": 139.6915456,
+    "name": "Tocho-daiichi-choshamae, Chuo-dori Avenue, Nishi-Shinjuku 2, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "nakano_broadway": {
+  "q": "Nakano Broadway",
+  "results": [
+   {
+    "lat": 35.7092407,
+    "lon": 139.6656853,
+    "name": "Nakano Broadway, 15, Nakano 5, Nakano, Tokyo, 165-0001, Japan",
+    "type": "building/commercial"
+   }
+  ]
+ },
+ "kinokuniya": {
+  "q": "紀伊國屋書店 新宿本店",
+  "results": []
+ },
+ "omoide_yokocho": {
+  "q": "思い出横丁",
+  "results": [
+   {
+    "lat": 35.6930161,
+    "lon": 139.6996971,
+    "name": "Omoide-yokochō, Nishi-Shinjuku 1, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "highway/residential"
+   },
+   {
+    "lat": 35.6928662,
+    "lon": 139.6995502,
+    "name": "Omoide-yokochō, Nishi-Shinjuku 1, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "highway/pedestrian"
+   },
+   {
+    "lat": 35.6930689,
+    "lon": 139.6995016,
+    "name": "Omoide-yokochō, Nishi-Shinjuku 1, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "place/locality"
+   }
+  ]
+ },
+ "shibuya_parco": {
+  "q": "渋谷PARCO",
+  "results": [
+   {
+    "lat": 35.6619271,
+    "lon": 139.6987487,
+    "name": "Shibuya Parco, 1, Udagawachō, Shibuya, Tokyo, 150-8377, Japan",
+    "type": "shop/mall"
+   },
+   {
+    "lat": 35.6621288,
+    "lon": 139.6990746,
+    "name": "Radio Eva Store, 1, Udagawachō, Shibuya, Tokyo, 150-8377, Japan",
+    "type": "shop/hobby"
+   }
+  ]
+ },
+ "meiji_jingu": {
+  "q": "明治神宮 本殿",
+  "results": [
+   {
+    "lat": 35.1262092,
+    "lon": 136.9116144,
+    "name": "大久手山本屋　神宮前店, Mita Railway Overpass Footbridge, Jingu 3-chome, Sanbonmatsucho, Atsuta Ward, Nagoya, Aichi Prefecture, 456-8580, Japan",
+    "type": "amenity/restaurant"
+   },
+   {
+    "lat": 35.177353,
+    "lon": 136.866961,
+    "name": "FamilyMart, Route Sotobori Dori Avenue, Honjintori 3-chome, Kaminomiyacho, Nakamura Ward, Nagoya, Aichi Prefecture, 453-0036, Japan",
+    "type": "amenity/bicycle_rental"
+   },
+   {
+    "lat": 35.1268356,
+    "lon": 136.9126128,
+    "name": "萬珍軒総本店, Mita Railway Overpass Footbridge, Jingu 3-chome, Sanbonmatsucho, Atsuta Ward, Nagoya, Aichi Prefecture, 456-8580, Japan",
+    "type": "amenity/restaurant"
+   }
+  ]
+ },
+ "takeshita": {
+  "q": "竹下通り",
+  "results": [
+   {
+    "lat": 35.6711612,
+    "lon": 139.7049553,
+    "name": "Takeshita Street, Jingūmae 1, Jingumae, Shibuya, Tokyo, 150-0001, Japan",
+    "type": "highway/pedestrian"
+   },
+   {
+    "lat": 33.5791473,
+    "lon": 130.4245899,
+    "name": "竹下通り, Hakata-Ekiminami 5-chome, Hiemachi, Hakata Ward, Fukuoka, Fukuoka Prefecture, 812-0016, Japan",
+    "type": "highway/secondary"
+   },
+   {
+    "lat": 33.5684768,
+    "lon": 130.4321795,
+    "name": "竹下通り, Takeshita 4-chome, Hakata Ward, Fukuoka, Fukuoka Prefecture, 815-0032, Japan",
+    "type": "highway/secondary"
+   }
+  ]
+ },
+ "cosme": {
+  "q": "@cosme TOKYO",
+  "results": [
+   {
+    "lat": 35.6701642,
+    "lon": 139.7031325,
+    "name": "@ Cosme Tokyo, Omotesandō, Jingūmae 1, Jingumae, Shibuya, Tokyo, 150-0001, Japan",
+    "type": "shop/cosmetics"
+   }
+  ]
+ },
+ "shibuya_sky": {
+  "q": "渋谷スクランブルスクエア",
+  "results": [
+   {
+    "lat": 35.6583792,
+    "lon": 139.7022161,
+    "name": "Shibuya Scramble Square, 12, Shibuya 2, Shibuya, Tokyo, 150-0002, Japan",
+    "type": "building/retail"
+   }
+  ]
+ },
+ "shibuya_crossing": {
+  "q": "Shibuya Crossing",
+  "results": [
+   {
+    "lat": 35.6594951,
+    "lon": 139.7004982,
+    "name": "Shibuya Scramble Crossing, Old Daxian Street, Dōgenzaka 2, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+    "type": "junction/yes"
+   },
+   {
+    "lat": 35.6594821,
+    "lon": 139.7005723,
+    "name": "Shibuya Scramble Crossing, Shibuya Center-gai Street, Dōgenzaka 2, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+    "type": "junction/yes"
+   }
+  ]
+ },
+ "tokyo_station": {
+  "q": "東京駅 丸の内駅舎",
+  "results": [
+   {
+    "lat": 35.6811505,
+    "lon": 139.7659765,
+    "name": "Tokyo Station Marunouchu Building, 1, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+    "type": "building/train_station"
+   }
+  ]
+ },
+ "character_street": {
+  "q": "東京キャラクターストリート",
+  "results": [
+   {
+    "lat": 35.6823859,
+    "lon": 139.7687416,
+    "name": "Tokyo Character Street, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+    "type": "highway/footway"
+   }
+  ]
+ },
+ "chureito": {
+  "q": "忠霊塔 新倉山浅間公園",
+  "results": []
+ },
+ "honcho": {
+  "q": "本町通り 富士吉田市 下吉田",
+  "results": []
+ },
+ "oshino_hakkai": {
+  "q": "忍野八海",
+  "results": [
+   {
+    "lat": 35.4602407,
+    "lon": 138.8327032,
+    "name": "Oshino Hakkai, 八海2号橋, Shibokusa, Oshino, Minamitsuru County, Yamanashi Prefecture, 401-0511, Japan",
+    "type": "tourism/attraction"
+   },
+   {
+    "lat": 35.4600337,
+    "lon": 138.8330001,
+    "name": "忍野八海, 八海2号橋, Shibokusa, Oshino, Minamitsuru County, Yamanashi Prefecture, 401-0511, Japan",
+    "type": "information/map"
+   },
+   {
+    "lat": 35.4589691,
+    "lon": 138.8307047,
+    "name": "Oshino Hakkai, 八海1号橋, Shibokusa, Oshino, Minamitsuru County, Yamanashi Prefecture, 401-0511, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "lawson": {
+  "q": "ローソン 富士河口湖町役場前店",
+  "results": []
+ },
+ "momiji_corridor": {
+  "q": "もみじ回廊",
+  "results": [
+   {
+    "lat": 35.5255857,
+    "lon": 138.7624404,
+    "name": "Momiji Tunnel- Maple trees covered road, 河口湖上九一色線, Kawaguchi, Fujikawaguchiko, Minamitsuru County, Yamanashi Prefecture, 401-0392, Japan",
+    "type": "tourism/attraction"
+   }
+  ]
+ },
+ "oishi_park": {
+  "q": "大石公園",
+  "results": [
+   {
+    "lat": 33.2068685,
+    "lon": 131.5852803,
+    "name": "大石公園, Okuda, Oita, Oita Prefecture, 870-8504, Japan",
+    "type": "leisure/park"
+   },
+   {
+    "lat": 36.3889146,
+    "lon": 139.1960583,
+    "name": "大室公園, Maebashi, Gunma Prefecture, Japan",
+    "type": "leisure/park"
+   },
+   {
+    "lat": 26.208116,
+    "lon": 127.705367,
+    "name": "Oishi Park, Yorimiya, Naha, Okinawa Prefecture, 900-8585, Japan",
+    "type": "leisure/park"
+   }
+  ]
+ },
+ "kyoto_station": {
+  "q": "Kyoto Station",
+  "results": [
+   {
+    "lat": 34.9866415,
+    "lon": 135.7584698,
+    "name": "Kyoto Station, Shiokōji Street, Higashishiokojicho, Shimogyo Ward, Kyoto, Kyoto Prefecture, 600-8216, Japan",
+    "type": "amenity/bus_station"
+   },
+   {
+    "lat": 34.9867004,
+    "lon": 135.7586957,
+    "name": "Kyoto Station, Shiokōji Street, Higashishiokojicho, Shimogyo Ward, Kyoto, Kyoto Prefecture, 600-8216, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "gion": {
+  "q": "花見小路通",
+  "results": [
+   {
+    "lat": 35.0080151,
+    "lon": 135.7754642,
+    "name": "花見小路通, Miyoshicho, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0018, Japan",
+    "type": "highway/tertiary"
+   },
+   {
+    "lat": 35.0044755,
+    "lon": 135.7751432,
+    "name": "花見小路通, Tominagacho, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0073, Japan",
+    "type": "highway/tertiary"
+   },
+   {
+    "lat": 35.0058497,
+    "lon": 135.7752577,
+    "name": "花見小路通, Hashimotocho, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0082, Japan",
+    "type": "highway/tertiary"
+   }
+  ]
+ },
+ "yasaka": {
+  "q": "八坂神社",
+  "results": [
+   {
+    "lat": 35.0036027,
+    "lon": 135.7782611,
+    "name": "Yasaka Shrine, Higashioji Street, Giommachi-Kitagawa, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0062, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 31.6055256,
+    "lon": 130.5682028,
+    "name": "八坂神社, 上本町磯線, Shimizu-cho, Kanmachi, Kagoshima, Kagoshima Prefecture, 892-8677, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 33.8853384,
+    "lon": 130.8737119,
+    "name": "八坂神社, Senbamachi, Kokura-Kita Ward, Kitakyushu, Fukuoka Prefecture, Japan",
+    "type": "landuse/religious"
+   }
+  ]
+ },
+ "pontocho": {
+  "q": "先斗町",
+  "results": [
+   {
+    "lat": 35.0042456,
+    "lon": 135.7712126,
+    "name": "Pontochō, Pontochō Alley, Nabeyacho, Nakagyo Ward, Kyoto, Kyoto Prefecture, 604-8023, Japan",
+    "type": "tourism/attraction"
+   }
+  ]
+ },
+ "fushimi_inari": {
+  "q": "伏見稲荷大社",
+  "results": [
+   {
+    "lat": 34.9675192,
+    "lon": 135.7797101,
+    "name": "Fushimi Inari-taisha, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0882, Japan",
+    "type": "landuse/religious"
+   },
+   {
+    "lat": 34.9672445,
+    "lon": 135.7729905,
+    "name": "伏見稲荷大社, 表参道, Fukakusa-Inarionmaecho, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0807, Japan",
+    "type": "information/board"
+   },
+   {
+    "lat": 34.968937,
+    "lon": 135.7630093,
+    "name": "伏見稲荷大社, Takeda Highway, Fukakusa-Shimogawaracho, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-8416, Japan",
+    "type": "historic/memorial"
+   }
+  ]
+ },
+ "yotsutsuji": {
+  "q": "四ツ辻 伏見稲荷",
+  "results": [
+   {
+    "lat": 34.9690927,
+    "lon": 135.7814186,
+    "name": "4-Way Junction, 稲荷山トンネル, Fukakusa-Shimotakamatsucho, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0882, Japan",
+    "type": "tourism/attraction"
+   },
+   {
+    "lat": 34.9690984,
+    "lon": 135.7814826,
+    "name": "四つ辻, Inariyama-kanyuchi, Fushimi Ward, Kyoto, Kyoto Prefecture, Japan",
+    "type": "place/locality"
+   }
+  ]
+ },
+ "kiyomizu": {
+  "q": "清水寺 本堂",
+  "results": [
+   {
+    "lat": 35.4022346,
+    "lon": 133.2818792,
+    "name": "清水寺本堂, Kiyomizu Temple Line, Kiyomizucho, Yasugi, Shimane Prefecture, 692-0034, Japan",
+    "type": "amenity/place_of_worship"
+   }
+  ]
+ },
+ "gojozaka": {
+  "q": "五条坂 京都",
+  "results": [
+   {
+    "lat": 34.995479,
+    "lon": 135.7783673,
+    "name": "京都市指定保存樹, Gojōzaka, Shiraitocho, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0864, Japan",
+    "type": "natural/tree"
+   },
+   {
+    "lat": 34.9963162,
+    "lon": 135.7797553,
+    "name": "京都市清水坂観光駐車場, Gojōzaka, Shiraitocho, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0864, Japan",
+    "type": "amenity/parking"
+   },
+   {
+    "lat": 34.9953647,
+    "lon": 135.7783671,
+    "name": "Gojōzaka, Shiraitocho, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0864, Japan",
+    "type": "highway/unclassified"
+   }
+  ]
+ },
+ "sannenzaka": {
+  "q": "三年坂",
+  "results": [
+   {
+    "lat": 34.9975294,
+    "lon": 135.7810621,
+    "name": "Three-year Slope, Kiyomizu 3-chome, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0824, Japan",
+    "type": "highway/pedestrian"
+   },
+   {
+    "lat": 34.9965655,
+    "lon": 135.7809818,
+    "name": "Three-year Slope, Kiyomizu 3-chome, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0862, Japan",
+    "type": "highway/pedestrian"
+   },
+   {
+    "lat": 34.9968021,
+    "lon": 135.7810235,
+    "name": "Three-year Slope, Kiyomizu 3-chome, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0862, Japan",
+    "type": "highway/residential"
+   }
+  ]
+ },
+ "ninenzaka": {
+  "q": "二年坂",
+  "results": [
+   {
+    "lat": 34.9989008,
+    "lon": 135.7807793,
+    "name": "Two-year Slope, Masuya, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0826, Japan",
+    "type": "highway/service"
+   },
+   {
+    "lat": 34.9984479,
+    "lon": 135.7808398,
+    "name": "Two-year Slope, Masuya, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0826, Japan",
+    "type": "highway/pedestrian"
+   },
+   {
+    "lat": 34.9980908,
+    "lon": 135.7808377,
+    "name": "Two-year Slope, Masuya, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0824, Japan",
+    "type": "highway/steps"
+   }
+  ]
+ },
+ "bamboo": {
+  "q": "竹林の小径",
+  "results": [
+   {
+    "lat": 39.9621372,
+    "lon": 139.7813354,
+    "name": "竹林の小径, Kitaura-Kitaura, Oga, Akita Prefecture, Japan",
+    "type": "landuse/forest"
+   },
+   {
+    "lat": 39.9620246,
+    "lon": 139.7810184,
+    "name": "竹林の小径, 入道崎寒風山線, 北浦中菅, Kitaura-Kitaura, Oga, Akita Prefecture, 010-0699, Japan",
+    "type": "information/guidepost"
+   },
+   {
+    "lat": 34.969716,
+    "lon": 138.926015,
+    "name": "Bamboo Street, Izu, Shizuoka Prefecture, 410-2416, Japan",
+    "type": "highway/footway"
+   }
+  ]
+ },
+ "tenryuji": {
+  "q": "天龍寺",
+  "results": [
+   {
+    "lat": 35.0162243,
+    "lon": 135.6729408,
+    "name": "Tenryū Temple, Bamboo Groves, Saga-Nonomiyachō, Ukyō Ward, Kyoto, Kyoto Prefecture, 616-0000, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 35.6145338,
+    "lon": 139.7399006,
+    "name": "天龍寺, Zemusuzaka dori Street, Minami-Shinagawa 4, Higashi-Ōi, Minami-Shinagawa, Shinagawa, Tokyo, 140-0004, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 36.2430003,
+    "lon": 139.0823771,
+    "name": "天龍寺, 藤岡本庄線, Kobayashi, Fujioka, Gunma Prefecture, 375-0024, Japan",
+    "type": "amenity/place_of_worship"
+   }
+  ]
+ },
+ "togetsukyo": {
+  "q": "渡月橋",
+  "results": [
+   {
+    "lat": 35.0128713,
+    "lon": 135.6777623,
+    "name": "Togetsu Bridge, Utano Arashiyama Yamada Line, Saga Nakanoshima-chō, Ukyō Ward, Kyoto, Kyoto Prefecture, 616-0000, Japan",
+    "type": "bridge/yes"
+   },
+   {
+    "lat": 35.2829101,
+    "lon": 136.5408827,
+    "name": "渡月橋, Takabayashi, Yoro, Yoro County, Gifu Prefecture, 503-1261, Japan",
+    "type": "highway/unclassified"
+   },
+   {
+    "lat": 35.0128748,
+    "lon": 135.6777643,
+    "name": "Togetsu Bridge, Utano Arashiyama Yamada Line, Saga Nakanoshima-chō, Ukyō Ward, Kyoto, Kyoto Prefecture, 616-0000, Japan",
+    "type": "man_made/bridge"
+   }
+  ]
+ },
+ "kinkakuji": {
+  "q": "鹿苑寺",
+  "results": [
+   {
+    "lat": 35.0395293,
+    "lon": 135.7295373,
+    "name": "Kinkaku-ji, Kinkakuji-chō, 馬喰町, Kita Ward, Kyoto, Kyoto Prefecture, 603-8361, Japan",
+    "type": "amenity/place_of_worship"
+   }
+  ]
+ },
+ "byodoin": {
+  "q": "平等院",
+  "results": [
+   {
+    "lat": 34.8895001,
+    "lon": 135.8074525,
+    "name": "Byōdō-in, 平等院表参道, Uji, Kyoto Prefecture, 611-0021, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 33.2421555,
+    "lon": 130.2538009,
+    "name": "平等院, Nishi Icho-dori Avenue, 青藍, Kasemachi Ogimachi, Saga, Saga Prefecture, 840-0863, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 34.8928749,
+    "lon": 135.8129363,
+    "name": "平等院, 大吉山遊歩道, Myojocho 2-chome, Uji, Kyoto Prefecture, 611-0021, Japan",
+    "type": "tourism/viewpoint"
+   }
+  ]
+ },
+ "uji_bridge": {
+  "q": "宇治橋 宇治市",
+  "results": [
+   {
+    "lat": 34.8928016,
+    "lon": 135.805996,
+    "name": "Uji bridge, Kyoto Uji Line, Uji, Kyoto Prefecture, 611-0021, Japan",
+    "type": "bridge/yes"
+   },
+   {
+    "lat": 34.8931236,
+    "lon": 135.8064985,
+    "name": "Uji bridge, Kyoto Uji Line, Uji, Kyoto Prefecture, 611-0021, Japan",
+    "type": "man_made/bridge"
+   },
+   {
+    "lat": 34.8930374,
+    "lon": 135.8063355,
+    "name": "宇治橋, Kyoto Uji Line, Uji, Kyoto Prefecture, 611-0021, Japan",
+    "type": "tourism/attraction"
+   }
+  ]
+ },
+ "todaiji": {
+  "q": "東大寺 大仏殿",
+  "results": [
+   {
+    "lat": 36.8074209,
+    "lon": 139.7122241,
+    "name": "東大寺大仏殿, Aizunishi-kaido Ave., 鬼怒川温泉大原, Nikkō, Tochigi Prefecture, 321-2522, Japan",
+    "type": "tourism/artwork"
+   },
+   {
+    "lat": 34.6834907,
+    "lon": 135.8407037,
+    "name": "Todaiji Daibutsuden, 東大寺参道, Suimoncho, Kasuganochō, Nara, Nara Prefecture, 630-8211, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "nara_park": {
+  "q": "奈良公園",
+  "results": [
+   {
+    "lat": 34.6829008,
+    "lon": 135.8545975,
+    "name": "Nara Park, Nara, Nara Prefecture, Japan",
+    "type": "leisure/park"
+   },
+   {
+    "lat": 35.9502234,
+    "lon": 139.5964508,
+    "name": "奈良公園, Kita Ward, Saitama, Saitama Prefecture, Japan",
+    "type": "leisure/park"
+   },
+   {
+    "lat": 34.6823951,
+    "lon": 135.8295866,
+    "name": "奈良公園, Sanjō Dōri, Hashimotocho, Kawanokami-tsukinukecho, Nara, Nara Prefecture, 630-8217, Japan",
+    "type": "historic/boundary_stone"
+   }
+  ]
+ },
+ "kasuga": {
+  "q": "春日大社",
+  "results": [
+   {
+    "lat": 34.6805063,
+    "lon": 135.8460746,
+    "name": "Kasuga-taisha, Kasuganochō, Nara, Nara Prefecture, 630-8212, Japan",
+    "type": "amenity/place_of_worship"
+   },
+   {
+    "lat": 34.6822202,
+    "lon": 135.8457855,
+    "name": "春日大社, Sagihara Footpath, Takabatakecho, Kasuganochō, Nara, Nara Prefecture, 630-8212, Japan",
+    "type": "tourism/information"
+   },
+   {
+    "lat": 36.807895,
+    "lon": 139.7124792,
+    "name": "春日大社, 209-1, Aizunishi-kaido Ave., 鬼怒川温泉大原, Nikkō, Tochigi Prefecture, 321-2522, Japan",
+    "type": "tourism/artwork"
+   }
+  ]
+ },
+ "nishiki": {
+  "q": "錦市場",
+  "results": [
+   {
+    "lat": 35.0050244,
+    "lon": 135.7655699,
+    "name": "Nishiki Market, Nishikikōji Street, Higashiuoyachō, Nakagyo Ward, Kyoto, Kyoto Prefecture, 604-8123, Japan",
+    "type": "amenity/marketplace"
+   }
+  ]
+ },
+ "st_hnd3": {
+  "q": "羽田空港第3ターミナル駅 東京モノレール",
+  "results": []
+ },
+ "st_hamamatsucho": {
+  "q": "浜松町駅",
+  "results": [
+   {
+    "lat": 35.6551115,
+    "lon": 139.7570576,
+    "name": "Hamamatsucho, Green Walk, Kaigan 1, Kaigan, Minato, Tokyo, 105-6101, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 35.6569261,
+    "lon": 139.7547098,
+    "name": "Daimon, Daiichi Keihin, Shibadaimon 1-chome, Shiba Daimon, Minato, Tokyo, 105-0012, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_akihabara": {
+  "q": "秋葉原駅",
+  "results": [
+   {
+    "lat": 35.6971596,
+    "lon": 139.7751585,
+    "name": "Akihabara Station, 東京メトロ秋葉原駅;5番出入口, Kanda-Sakumachō 1, Kanda-Sakumachō, Chiyoda, Tokyo, 101-0025, Japan",
+    "type": "railway/subway_entrance"
+   },
+   {
+    "lat": 35.6988944,
+    "lon": 139.7740416,
+    "name": "Akihabara Station, 東側交通広場, Kanda-Hanaokachō, Chiyoda, Tokyo, 101-0028, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "st_suehirocho": {
+  "q": "末広町駅",
+  "results": [
+   {
+    "lat": 35.7029361,
+    "lon": 139.7716793,
+    "name": "Suehirocho, Chuo-dori Avenue, Soto-Kanda 4, Soto-Kanda, Chiyoda, Tokyo, 101-0021, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_asakusa_ginza": {
+  "q": "浅草駅 東京メトロ銀座線",
+  "results": []
+ },
+ "st_shinjuku": {
+  "q": "新宿駅",
+  "results": [
+   {
+    "lat": 35.6887259,
+    "lon": 139.6987623,
+    "name": "新宿駅;3番出入口, Nishi-Shinjuku 1, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "highway/footway"
+   },
+   {
+    "lat": 35.6921768,
+    "lon": 139.6996969,
+    "name": "新宿駅;A10出入口, Nishi-Shinjuku 1, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "highway/steps"
+   },
+   {
+    "lat": 35.6922179,
+    "lon": 139.6996037,
+    "name": "新宿駅;A10出入口, Nishi-Shinjuku 1, Nishi-Shinjuku, Shinjuku, Tokyo, 160-0023, Japan",
+    "type": "highway/footway"
+   }
+  ]
+ },
+ "st_nakano": {
+  "q": "中野駅 東京都",
+  "results": [
+   {
+    "lat": 35.7057793,
+    "lon": 139.6657858,
+    "name": "中野駅, Nakano 5, Nakano, Tokyo, 164-0001, Japan",
+    "type": "highway/footway"
+   },
+   {
+    "lat": 35.7060913,
+    "lon": 139.6657921,
+    "name": "中野駅;北口, Nakano 5, Nakano, Tokyo, 164-0001, Japan",
+    "type": "highway/footway"
+   },
+   {
+    "lat": 35.7054794,
+    "lon": 139.6658474,
+    "name": "中野駅;トイレ, Nakano 5, Nakano, Tokyo, 164-0001, Japan",
+    "type": "highway/footway"
+   }
+  ]
+ },
+ "st_shibuya": {
+  "q": "渋谷駅",
+  "results": [
+   {
+    "lat": 35.6594617,
+    "lon": 139.6999314,
+    "name": "Shibuya Station, B1F, Shibuya 2, Shibuya, Tokyo, 150-0002, Japan",
+    "type": "railway/subway_entrance"
+   },
+   {
+    "lat": 35.6592949,
+    "lon": 139.7002153,
+    "name": "Shibuya Station, Jingu-dori Street, Dōgenzaka 2, Dōgenzaka, Shibuya, Tokyo, 150-0043, Japan",
+    "type": "highway/bus_stop"
+   },
+   {
+    "lat": 35.6605689,
+    "lon": 139.7025332,
+    "name": "Shibuya Station, Meiji Street, Shibuya 1, Shibuya, Tokyo, 150-0002, Japan",
+    "type": "railway/subway_entrance"
+   }
+  ]
+ },
+ "st_harajuku": {
+  "q": "原宿駅",
+  "results": [
+   {
+    "lat": 35.6705019,
+    "lon": 139.7024144,
+    "name": "Harajuku Station, JR原宿駅;1番線, Jingūmae 1, Jingumae, Shibuya, Tokyo, 150-0001, Japan",
+    "type": "building/train_station"
+   }
+  ]
+ },
+ "st_tokyo": {
+  "q": "東京駅",
+  "results": [
+   {
+    "lat": 35.6792839,
+    "lon": 139.7668791,
+    "name": "東京駅, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+    "type": "highway/footway"
+   },
+   {
+    "lat": 35.6835475,
+    "lon": 139.7670724,
+    "name": "東京駅;M14出入口, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+    "type": "highway/steps"
+   },
+   {
+    "lat": 35.6827188,
+    "lon": 139.765815,
+    "name": "Tokyo Station, Marunouchi 1, Marunouchi, Chiyoda, Tokyo, 100-0005, Japan",
+    "type": "highway/footway"
+   }
+  ]
+ },
+ "st_kyoto": {
+  "q": "京都駅",
+  "results": [
+   {
+    "lat": 34.9853497,
+    "lon": 135.758766,
+    "name": "Kyoto, Hachijō Street, Nishikujo-Kitanouchicho, Minami Ward, Kyoto, Kyoto Prefecture, 601-8412, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 34.9846076,
+    "lon": 135.7584303,
+    "name": "Kyoto, 901, Higashishiokojicho, Shimogyo Ward, Kyoto, Kyoto Prefecture, 600-8216, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 34.9861909,
+    "lon": 135.7600629,
+    "name": "Kyōto, 901, Higashishiokojicho, Shimogyo Ward, Kyoto, Kyoto Prefecture, 600-8216, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_inari": {
+  "q": "稲荷駅",
+  "results": [
+   {
+    "lat": 34.9667426,
+    "lon": 135.7708432,
+    "name": "Inari Station, Hommachi street, Fukakusa-Inarionmaecho, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0807, Japan",
+    "type": "building/train_station"
+   }
+  ]
+ },
+ "st_fushimi_inari_keihan": {
+  "q": "伏見稲荷駅",
+  "results": [
+   {
+    "lat": 34.9684554,
+    "lon": 135.7691485,
+    "name": "伏見稲荷駅, Inari Station Line, Fukakusa-Ichinotsubocho, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0007, Japan",
+    "type": "building/roof"
+   },
+   {
+    "lat": 34.9683723,
+    "lon": 135.7693477,
+    "name": "伏見稲荷駅, Inari-shinmichi street, Fukakusa-Ichinotsubocho, Fushimi Ward, Kyoto, Kyoto Prefecture, 612-0012, Japan",
+    "type": "building/roof"
+   }
+  ]
+ },
+ "st_gion_shijo": {
+  "q": "祇園四条駅",
+  "results": [
+   {
+    "lat": 35.0026903,
+    "lon": 135.7715998,
+    "name": "Gion Shijo Station (Bus), Kawabata Street, Kawabatachō, 辰巳町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 600-8027, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "st_shijo_karasuma": {
+  "q": "四条駅 京都市営地下鉄",
+  "results": []
+ },
+ "st_tofukuji": {
+  "q": "東福寺駅",
+  "results": [
+   {
+    "lat": 34.9810739,
+    "lon": 135.7700804,
+    "name": "Tōfukuji Station, Hommachi-dori, Honmachi 14-chome, 東九条東松ノ木町, Higashiyama Ward, Kyoto, Kyoto Prefecture, 605-0973, Japan",
+    "type": "building/train_station"
+   }
+  ]
+ },
+ "st_saga_arashiyama": {
+  "q": "嵯峨嵐山駅",
+  "results": [
+   {
+    "lat": 35.0187788,
+    "lon": 135.6814128,
+    "name": "Saga-Arashiyama, 里道 嵯峨里0216号, Sagatenryuji-Kurumamichicho, Ukyō Ward, Kyoto, Kyoto Prefecture, 616-0000, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_torokko_saga": {
+  "q": "トロッコ嵯峨駅",
+  "results": [
+   {
+    "lat": 35.0185562,
+    "lon": 135.6807625,
+    "name": "トロッコ嵯峨駅, Saga Arashiyama Station Line, Sagatenryuji-Kurumamichicho, Ukyō Ward, Kyoto, Kyoto Prefecture, 616-0000, Japan",
+    "type": "building/train_station"
+   }
+  ]
+ },
+ "st_torokko_kameoka": {
+  "q": "トロッコ亀岡駅",
+  "results": [
+   {
+    "lat": 35.0131397,
+    "lon": 135.6067745,
+    "name": "トロッコ亀岡駅, Saga Kameoka Line, Shinocho-Yamamoto, Kameoka, Kyoto Prefecture, 621-0005, Japan",
+    "type": "building/train_station"
+   },
+   {
+    "lat": 35.0127082,
+    "lon": 135.6069551,
+    "name": "トロッコ亀岡駅, Saga Kameoka Line, Shinocho-Yamamoto, Kameoka, Kyoto Prefecture, 621-0005, Japan",
+    "type": "highway/bus_stop"
+   }
+  ]
+ },
+ "st_umahori": {
+  "q": "馬堀駅",
+  "results": [
+   {
+    "lat": 35.0105977,
+    "lon": 135.6023301,
+    "name": "馬堀駅, Oji Namikawa Line, Shinocho-Umahoriekimae 1-chome, Shinocho-Umahori, Kameoka, Kyoto Prefecture, 621-0826, Japan",
+    "type": "building/train_station"
+   }
+  ]
+ },
+ "st_emmachi": {
+  "q": "円町駅",
+  "results": [
+   {
+    "lat": 35.0181847,
+    "lon": 135.7303521,
+    "name": "Emmachi, Sai street, Nishinokyo-Kitatsuboicho, Nakagyo Ward, Kyoto, Kyoto Prefecture, 604-8453, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 34.6893607,
+    "lon": 135.187414,
+    "name": "Motomachi, Kobe Akashi Line, Motomachidori 2-chome, Chuo Ward, Kobe, Hyogo Prefecture, 650-0038, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 34.6895717,
+    "lon": 135.1871543,
+    "name": "Motomachi, Kobe Akashi Line, Motomachi-kokadori, Chuo Ward, Kobe, Hyogo Prefecture, 650-0022, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_kitaoji": {
+  "q": "北大路駅",
+  "results": [
+   {
+    "lat": 35.0445726,
+    "lon": 135.7587094,
+    "name": "Kitaoji, Karasuma Street, Koyama-Kitakamifusacho, Kita Ward, Kyoto, Kyoto Prefecture, 603-8142, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_uji": {
+  "q": "宇治駅 JR",
+  "results": [
+   {
+    "lat": 34.8904111,
+    "lon": 135.8007079,
+    "name": "Uji, Uji Yodo line, Uji, Kyoto Prefecture, 611-0021, Japan",
+    "type": "railway/station"
+   }
+  ]
+ },
+ "st_nara": {
+  "q": "奈良駅 JR",
+  "results": [
+   {
+    "lat": 34.7527151,
+    "lon": 135.8698504,
+    "name": "Kamo, Nara kamo Line, Kamocho-Ekinishi 1-chome, 加茂町兎並, Kizugawa, Kyoto Prefecture, 619-1152, Japan",
+    "type": "railway/station"
+   },
+   {
+    "lat": 34.752745,
+    "lon": 135.8698008,
+    "name": "Kamo, Nara kamo Line, Kamocho-Ekinishi 1-chome, 加茂町兎並, Kizugawa, Kyoto Prefecture, 619-1152, Japan",
+    "type": "railway/stop"
+   },
+   {
+    "lat": 34.753227,
+    "lon": 135.8700831,
+    "name": "HELLO CYCLING, Nara kamo Line, Kamocho-Ekinishi 1-chome, Kamocho-Kita, Kizugawa, Kyoto Prefecture, 619-1152, Japan",
+    "type": "amenity/bicycle_rental"
+   }
+  ]
+ }
+}

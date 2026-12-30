@@ -1,0 +1,129 @@
+{
+  "east_gardens": [
+    {
+      "file": "img/g/east_gardens-1.jpg",
+      "title": "File:皇居・大手門.jpg",
+      "author": "RSSFSO",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%9A%87%E5%B1%85%E3%83%BB%E5%A4%A7%E6%89%8B%E9%96%80.jpg",
+      "caption": "Ōte-mon, the main gate into the East Gardens, behind its moat",
+      "autumn": false
+    },
+    {
+      "file": "img/g/east_gardens-2.jpg",
+      "title": "File:Hyakunin Bansho Guardhouse, Edo Castle, May 2017.jpg",
+      "author": "Celuici",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyakunin_Bansho_Guardhouse,_Edo_Castle,_May_2017.jpg",
+      "caption": "Hyakunin-bansho guardhouse below Edo Castle's stone walls, just inside Ōte-mon",
+      "autumn": false
+    },
+    {
+      "file": "img/g/east_gardens-3.jpg",
+      "title": "File:Imperial Palace Tokyo Tenshudai Donjon base.jpg",
+      "author": "Chris 73 / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_Palace_Tokyo_Tenshudai_Donjon_base.jpg",
+      "caption": "Tenshudai, the huge stone base of Edo Castle's lost keep, at the top of the gardens",
+      "autumn": false
+    }
+  ],
+  "glitch_coffee": [
+    {
+      "file": "img/g/glitch_coffee-1.jpg",
+      "title": "File:Jinbocho ladrio 2023-10-20(2) as.jpg",
+      "author": "Araisyohei",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jinbocho_ladrio_2023-10-20(2)_as.jpg",
+      "caption": "Ladrio, an old-style kissaten café in a Jimbocho back lane (not Glitch Coffee)",
+      "autumn": false
+    }
+  ],
+  "jimbocho": [
+    {
+      "file": "img/g/jimbocho-1.jpg",
+      "title": "File:Books along a walkway in the Kanda-Jimbocho area of Tokyo.JPG",
+      "author": "Nick-D",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Books_along_a_walkway_in_the_Kanda-Jimbocho_area_of_Tokyo.JPG",
+      "caption": "Second-hand books shelved along an open walkway between Jimbocho shops",
+      "autumn": false
+    },
+    {
+      "file": "img/g/jimbocho-2.jpg",
+      "title": "File:Bookshop in Kanda-Jimbocho area of Tokyo.JPG",
+      "author": "Nick-D",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bookshop_in_Kanda-Jimbocho_area_of_Tokyo.JPG",
+      "caption": "Browsers at bargain carts outside a Jimbocho used-book shop",
+      "autumn": false
+    },
+    {
+      "file": "img/g/jimbocho-3.jpg",
+      "title": "File:Used bookstore in Jimbocho (50495926321).jpg",
+      "author": "Real Estate Japan from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Used_bookstore_in_Jimbocho_(50495926321).jpg",
+      "caption": "Vintage, a used-book shop for film, music, idol and anime posters and magazines",
+      "autumn": false
+    }
+  ],
+  "ochanomizu": [
+    {
+      "file": "img/g/ochanomizu-1.jpg",
+      "title": "File:Shimokura 2nd Hands part-2, used guitar shop , Ochanomizu, 2007-11-27.jpg",
+      "author": "perke",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shimokura_2nd_Hands_part-2,_used_guitar_shop_,_Ochanomizu,_2007-11-27.jpg",
+      "caption": "Shimokura Second Hands, a used-guitar shop with a window wall of guitars",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ochanomizu-2.jpg",
+      "title": "File:Taniguchi Gakki lefty guitars basses floor 2018.jpg",
+      "author": "ウィキ太郎(Wiki Taro)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Taniguchi_Gakki_lefty_guitars_basses_floor_2018.jpg",
+      "caption": "Taniguchi Gakki's floor of left-handed guitars and basses",
+      "autumn": false
+    },
+    {
+      "file": "img/g/ochanomizu-3.jpg",
+      "title": "File:Tokyo Metro and JR East at Ochanomizu, Tokyo.jpg",
+      "author": "Kabelleger / David Gubler",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_and_JR_East_at_Ochanomizu,_Tokyo.jpg",
+      "caption": "Red Marunouchi Line train crossing the Kanda River beside JR Chūō Line trains, the view from Hijiri-bashi",
+      "autumn": false
+    }
+  ],
+  "animate_ikebukuro": [
+    {
+      "file": "img/g/animate_ikebukuro-1.jpg",
+      "title": "File:Animate Annex and Lashinbang Ikebukuro Main Store (52857684578).jpg",
+      "author": "othree",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Animate_Annex_and_Lashinbang_Ikebukuro_Main_Store_(52857684578).jpg",
+      "caption": "Animate Annex and Lashinbang's main store on Otome Road",
+      "autumn": false
+    },
+    {
+      "file": "img/g/animate_ikebukuro-2.jpg",
+      "title": "File:Otome road in Ikebukuro, Tokyo, Japan.jpg",
+      "author": "Boyfriendback",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Otome_road_in_Ikebukuro,_Tokyo,_Japan.jpg",
+      "caption": "Otome Road, Ikebukuro's street of anime and manga shops, with an Animate store",
+      "autumn": false
+    },
+    {
+      "file": "img/g/animate_ikebukuro-3.jpg",
+      "title": "File:Ikebukuro 2008-12-01 (3273661384).jpg",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ikebukuro_2008-12-01_(3273661384).jpg",
+      "caption": "Busy Sunshine 60-dōri, the shopping street leading to Sunshine City",
+      "autumn": false
+    }
+  ]
+}

@@ -1,0 +1,1242 @@
+{
+ "fares": {
+  "Haneda Airport T3 (Monorail) → Monorail Hamamatsucho": {
+   "ic_jpy": 519,
+   "ticket_jpy": 520,
+   "note": "Tokyo Monorail fare unchanged in 2026: $3.28 (¥519) IC / $3.29 (¥520) ticket, Airport Rapid 13 min. Nov 8 is a Sunday, so the 'Monorail & Yamanote Line Discount Ticket' applies: $3.73 (¥590) from Haneda to any Yamanote-loop station incl. Akihabara, vs $4.56 (¥720) for separate tickets / $4.54 (¥718) by IC. Sold only at Haneda monorail ticket machines, same day, paper ticket, one way, no stopover; buy it instead of using Suica if you want the saving.",
+   "source": "https://www.tokyo-monorail.co.jp/tickets/value/yamanote.html"
+  },
+  "Hamamatsucho (JR) → Akihabara (JR)": {
+   "ic_jpy": 199,
+   "ticket_jpy": 200,
+   "note": "5.1 km, Yamanote or Keihin-Tohoku, ~10 min, no change. After the 14 Mar 2026 JR East revision: $1.26 (¥199) IC / $1.27 (¥200) ticket. Before: ¥167 IC / ¥170 ticket. Covered by the monorail discount ticket if bought at Haneda on Nov 8.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=浜松町&to=秋葉原 (searched for 2026-11-08)"
+  },
+  "Kanda (Ginza line) → Asakusa (Ginza line)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Tokyo Metro Ginza line direct, 4.4 km, ~11 min. $1.13 (¥178) IC / $1.14 (¥180) ticket (1-6 km band). No Tokyo Metro fare change found for 2026.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=神田(東京都)&to=浅草 (searched for 2026-11-09)"
+  },
+  "Akihabara (JR) → Shinjuku (JR)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "8.6 km. Sobu line (yellow) direct ~20 min, or change at Ochanomizu to Chuo Rapid (orange) ~14 min. $1.32 (¥209) IC / $1.33 (¥210) ticket after the Mar 2026 revision; before: ¥178 IC / ¥180 ticket.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=秋葉原&to=新宿 (searched for 2026-11-09)"
+  },
+  "Akihabara (JR) → Sendagaya (JR)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "6.9 km, Sobu line (yellow) direct, 15–16 min, 7 stops, from platform 5. $1.32 (¥209) IC; ticket ¥210 (same 6–10 km band as Shinjuku). Sendagaya Station is 5 min from the Shinjuku Gyoen Sendagaya Gate.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=秋葉原&to=千駄ケ谷 (searched for 2026-11-10 08:30, Oct 18)"
+  },
+  "Shinjuku (JR) → Nakano (JR)": {
+   "ic_jpy": 199,
+   "ticket_jpy": 200,
+   "note": "4.4 km, Chuo Rapid 3-4 min (or Sobu local 7 min). $1.26 (¥199) IC / $1.27 (¥200) ticket; before Mar 2026: ¥167 IC / ¥170 ticket.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=新宿&to=中野(東京都) (searched for 2026-11-09)"
+  },
+  "Nakano (JR) → Shinjuku (JR)": {
+   "ic_jpy": 199,
+   "ticket_jpy": 200,
+   "note": "Same as outbound: $1.26 (¥199) IC / $1.27 (¥200) ticket, 3-4 min by Chuo Rapid.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=新宿&to=中野(東京都) (searched for 2026-11-09)"
+  },
+  "Shinjuku (JR) → Akihabara (JR)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Same as outbound: $1.32 (¥209) IC / $1.33 (¥210) ticket. Chuo Rapid to Ochanomizu then Sobu local, or Sobu local direct.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=秋葉原&to=新宿 (searched for 2026-11-09)"
+  },
+  "Kanda (Ginza line) → Shibuya (Ginza line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Tokyo Metro Ginza line direct, 9.9 km, ~23 min. $1.32 (¥209) IC / $1.33 (¥210) ticket (7-11 km band).",
+   "source": "https://transit.yahoo.co.jp/search/result?from=神田(東京都)&to=渋谷 (searched for 2026-11-09)"
+  },
+  "Shibuya (Ginza line) → Kanda (Ginza line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Same as outbound: $1.32 (¥209) IC / $1.33 (¥210) ticket, ~23 min.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=神田(東京都)&to=渋谷 (searched for 2026-11-09)"
+  },
+  "Akihabara (JR) → Tokyo (JR)": {
+   "ic_jpy": 155,
+   "ticket_jpy": 160,
+   "note": "2.0 km, Yamanote or Keihin-Tohoku, 4 min. $0.98 (¥155) IC / $1.01 (¥160) ticket (new minimum fare); before Mar 2026: ¥146 IC / ¥150 ticket. If you hold a smartEX ticketless booking on Suica, pay this leg separately.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=秋葉原&to=東京 (searched for 2026-11-13)"
+  },
+  "Tokyo (Shinkansen) → Kyoto (Shinkansen)": {
+   "ic_jpy": null,
+   "ticket_jpy": 14370,
+   "note": "Nozomi, ~2h12-2h15. Fri 13 Nov 2026 is PEAK season (繁忙期) on the JR Central calendar, so reserved seat costs +¥200: $90.95 (¥14,370) = fare ¥8,360 + reserved limited-express charge ¥6,010. Non-reserved: $84.30 (¥13,320) = ¥8,360 + ¥4,960 (no seasonal change). smartEX app reserved: $89.68 (¥14,170) on peak days (¥13,970 regular); smartEX non-reserved ¥13,320. EX Hayatoku 21 (Nozomi reserved): $78.67 (¥12,430), bookable until 21 days before = 23 Oct 2026 23:30, limited seats, no changes. Nov 13 is not a 最繁忙期 day, so Nozomi non-reserved cars 1-2 run (only 2 cars since Mar 2025) (all-reserved Nozomi applies only in New Year/Golden Week/Obon peaks). Suica works only as a ticketless smartEX/EX booking linked to the card, so no plain IC fare. Fuji side: right side going west; book seat E (window of the 2-seat D/E row). JR Central/West announced Nozomi reserved-charge increases on 16 Oct 2026, effective only for tickets bought from 1 Jul 2027, so November 2026 is unaffected.",
+   "source": "https://smart-ex.jp/product/set_dates/"
+  },
+  "Kyoto (JR) → Tofukuji (JR)": {
+   "ic_jpy": 150,
+   "ticket_jpy": 150,
+   "note": "JR Nara line, 1.1 km, 2 min, 1 stop. $0.95 (¥150); JR West IC fare = ticket fare. No JR West fare change found for 2025-26.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=東福寺 (searched for 2026-11-14)"
+  },
+  "Tofukuji (Keihan) → Gion-Shijo (Keihan)": {
+   "ic_jpy": 180,
+   "ticket_jpy": 180,
+   "note": "Keihan main line toward Demachiyanagi, 2.5 km, ~5 min. $1.14 (¥180). Keihan revised fares on 1 Oct 2025 (this pair was about ¥170 before; pre-revision figure unverified). IC = ticket.",
+   "source": "https://www.keihan.co.jp/traffic/station/assets/pdf/fare/162.pdf"
+  },
+  "Gion-Shijo (Keihan) → Tofukuji (Keihan)": {
+   "ic_jpy": 180,
+   "ticket_jpy": 180,
+   "note": "Same as outbound: $1.14 (¥180), ~5 min.",
+   "source": "https://www.keihan.co.jp/traffic/station/assets/pdf/fare/162.pdf"
+  },
+  "Tofukuji (JR) → Kyoto (JR)": {
+   "ic_jpy": 150,
+   "ticket_jpy": 150,
+   "note": "JR Nara line, 2 min. $0.95 (¥150).",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=東福寺 (searched for 2026-11-14)"
+  },
+  "Kyoto (JR) → Inari (JR)": {
+   "ic_jpy": 150,
+   "ticket_jpy": 150,
+   "note": "JR Nara line, 2.7 km, 5 min; Inari station is right at the Fushimi Inari shrine gate. $0.95 (¥150). Local and Miyakoji Rapid both stop.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=稲荷 (searched for 2026-11-14)"
+  },
+  "Fushimi-Inari (Keihan) → Gion-Shijo (Keihan)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "Keihan main line, 4.0 km, ~9 min. $1.52 (¥240) after the 1 Oct 2025 Keihan revision (about ¥220 before; unverified). Keihan Fushimi-Inari station is ~5 min walk from JR Inari.",
+   "source": "https://www.keihan.co.jp/traffic/station/assets/pdf/fare/162.pdf"
+  },
+  "Kyoto (JR) → Saga-Arashiyama (JR)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "JR Sagano (San-in) line, 10.3 km, ~17 min. $1.52 (¥240).",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=嵯峨嵐山 (searched for 2026-11-15)"
+  },
+  "Kinkakuji-michi bus stop → Kitaoji (subway)": {
+   "ic_jpy": 230,
+   "ticket_jpy": 230,
+   "note": "Kyoto City Bus 204, 205 or 102 from Kinkakuji-michi stop C to Kitaoji Bus Terminal (北大路バスターミナル, directly above Kitaoji subway), ~12 min + 3 min walk. Flat $1.46 (¥230).",
+   "source": "https://transit.yahoo.co.jp/search/result?from=金閣寺道&to=北大路バスターミナル (searched for 2026-11-15)"
+  },
+  "Kitaoji (subway) → Kyoto (subway)": {
+   "ic_jpy": 260,
+   "ticket_jpy": 260,
+   "note": "Karasuma line toward Takeda, 6.5 km, 13 min. $1.65 (¥260), zone 2 (fares in effect since 1 Oct 2025). Kyoto subway IC fare = ticket fare.",
+   "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_tika.html"
+  },
+  "Kyoto (JR) → Uji (JR)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "JR Nara line, 14.9 km. Miyakoji Rapid 17 min, local 24 min. $1.52 (¥240). Alternative: Keihan Uji line terminus (Keihan Uji, across the river near Byodoin bridge); from Gion-Shijo $2.28 (¥360), change at Chushojima, ~35 min.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=宇治(JR) (searched for 2026-11-16)"
+  },
+  "Uji (JR) → Kyoto (JR)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "Same as outbound: $1.52 (¥240), 17-24 min.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=宇治(JR) (searched for 2026-11-16)"
+  },
+  "Kyoto (subway) → Shijo (subway)": {
+   "ic_jpy": 220,
+   "ticket_jpy": 220,
+   "note": "Karasuma line toward Kokusaikaikan, 1.8 km, 3 min. $1.39 (¥220), zone 1. IC = ticket.",
+   "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_tika.html"
+  },
+  "Shijo (subway) → Kyoto (subway)": {
+   "ic_jpy": 220,
+   "ticket_jpy": 220,
+   "note": "Same as outbound: $1.39 (¥220), 3 min.",
+   "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_tika.html"
+  },
+  "Kyoto (JR) → Kansai Airport (JR)": {
+   "ic_jpy": 2200,
+   "ticket_jpy": 2200,
+   "note": "BOOKED: JR-WEST Online HARUKA One-way Ticket, Haruka 49, Kyoto 18:00 → Kansai Airport 19:25, car 2 seat D, reservation no. ••••, $14.39 (¥2,200) paid on Visa. Collect the paper ticket at a JR West machine outside the gates (by 13 Nov). Non-reserved Haruka bought on the day ≈ ¥3,060 (fare may have changed from Nov 1; check); ordinary JR via Osaka ≈ ¥1,900 on Suica.",
+   "source": "https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/"
+  },
+  "Kyoto Station Hachijo bus stop → Kansai Airport T1": {
+   "ic_jpy": 2800,
+   "ticket_jpy": 2800,
+   "note": "KIX Airport Limousine (Kyoto line), $17.72 (¥2,800) adult one way (¥2,600 is an old fare). All KIX-bound buses need a reservation (assigned seats): Keihan Bus reservation centre +81-75-682-4400 (09:00-19:00) or the Hassha Oraii Net site. Booking opens on the same date one month before, so Nov 16 is already open. Pay at the Hachijo-guchi stop counter (cash/credit card) or on board by IC card; contactless credit card only on Kansai Airport Transport and Hankyu Kanko buses. Evening departures from Hachijo-guchi: 18:00, 18:40 (T1 20:08), 19:00 (Hankyu Kanko, T1 20:28), 20:00, 21:10 (last). Timetable 85-90 min to T1.",
+   "source": "https://www.kate.co.jp/timetable/detail/KY"
+  },
+  "Akihabara (Hibiya line) → Kamiyacho (Hibiya line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Hibiya line direct, ~7.7 km, ~20 min, exit 5 for Azabudai Hills. Tokyo Metro fare band (2026, unchanged since 2023): 1–6 km $1.13 (¥178) IC / ¥180 ticket; 7–11 km $1.32 (¥209) IC / ¥210 ticket. Distance from the line's km posts; not looked up in a route planner.",
+   "source": "https://www.tokyometro.jp/en/ticket/regular/index.html"
+  },
+  "Kamiyacho (Hibiya line) → Akihabara (Hibiya line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Same as outbound, ~20 min. Tokyo Metro fare band (2026, unchanged since 2023): 1–6 km $1.13 (¥178) IC / ¥180 ticket; 7–11 km $1.32 (¥209) IC / ¥210 ticket. Distance from the line's km posts; not looked up in a route planner.",
+   "source": "https://www.tokyometro.jp/en/ticket/regular/index.html"
+  },
+  "Kanda (Ginza line) → Gaiemmae (Ginza line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Ginza line direct, ~7.9 km, ~20 min. Exit 4a for the ginkgo avenue. Tokyo Metro fare band (2026, unchanged since 2023): 1–6 km $1.13 (¥178) IC / ¥180 ticket; 7–11 km $1.32 (¥209) IC / ¥210 ticket. Distance from the line's km posts; not looked up in a route planner.",
+   "source": "https://www.tokyometro.jp/en/ticket/regular/index.html"
+  },
+  "Gaiemmae (Ginza line) → Omotesando (Ginza line)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "1 stop, 0.7 km, 2 min (or walk 10 min along Aoyama-dori). Tokyo Metro fare band (2026, unchanged since 2023): 1–6 km $1.13 (¥178) IC / ¥180 ticket; 7–11 km $1.32 (¥209) IC / ¥210 ticket. Distance from the line's km posts; not looked up in a route planner.",
+   "source": "https://www.tokyometro.jp/en/ticket/regular/index.html"
+  },
+  "Shinjuku (Odakyu) → Katase-Enoshima (Odakyu)": {
+   "ic_jpy": 649,
+   "ticket_jpy": null,
+   "note": "Odakyu rapid express Shinjuku → Fujisawa, then the Enoshima line shuttle to Katase-Enoshima; ~1h05, 1 change. $4.11 (¥649) IC. No reservation needed. (The Romancecar costs extra, and the Enoshima-Kamakura Freepass, ¥1,640, only pays off if you add Kamakura.)",
+   "source": "https://transit.yahoo.co.jp/search/result?from=新宿&to=片瀬江ノ島 (searched for 2026-11-10, Oct 17 and Oct 18)"
+  },
+  "Katase-Enoshima (Odakyu) → Shinjuku (Odakyu)": {
+   "ic_jpy": 649,
+   "ticket_jpy": null,
+   "note": "Same route back, ~1h10, $4.11 (¥649) IC. Odakyu trains leave every 10–20 min; JR via Fujisawa is faster but ¥1,201.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=新宿&to=片瀬江ノ島 (searched for 2026-11-10, Oct 17)"
+  },
+  "Arashiyama (Randen) → Katabiranotsuji (Randen)": {
+   "ic_jpy": 250,
+   "ticket_jpy": 250,
+   "note": "Randen (Keifuku) Arashiyama line toward Shijo-Omiya, 2.0 km, 7 min. Flat $1.60 (¥250) for the whole tram trip to Ryoanji incl. the change at Katabiranotsuji; IC = ticket, pay/tap when you get off. On 15 Nov: 11:43 → 11:50.",
+   "source": "https://ekitan.com/transit/route/sf-4848/st-6147?dt=20261115&tm=1140"
+  },
+  "Katabiranotsuji (Randen) → Ryoanji (Randen)": {
+   "ic_jpy": 0,
+   "ticket_jpy": 0,
+   "note": "Randen Kitano line toward Kitano-Hakubaicho, 2.9 km, 9 min. Included in the $1.60 (¥250) from Arashiyama. On 15 Nov: 11:56 → 12:05 (6 min wait).",
+   "source": "https://ekitan.com/transit/route/sf-4848/st-6147?dt=20261115&tm=1140"
+  },
+  "Kanda (Ginza line) → Omotesando (Ginza line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Tokyo Metro Ginza line, direct, ~18 min. Same fare band as Kanda → Gaiemmae/Shibuya ($1.32 / ¥209 IC)."
+  },
+  "Ryoan-ji rock garden → Kinkaku-ji (Golden Pavilion)": {
+   "ic_jpy": 1000,
+   "ticket_jpy": 1000,
+   "note": "Taxi, ~2 km / 5 min. Kyoto small-taxi meter, rough estimate ≈$6.30 (¥1,000), unverified. Card or IC usually accepted."
+  },
+  "Okachimachi (JR) → Akihabara (JR)": {
+   "ic_jpy": 155,
+   "ticket_jpy": 160,
+   "note": "1.0 km, Yamanote or Keihin-Tohoku, 2 min. JR East minimum fare after the Mar 2026 revision: $0.98 (¥155) IC / $1.01 (¥160) ticket."
+  },
+  "Asakusa (Ginza line) → Omotesando (Ginza line)": {
+   "ic_jpy": 252,
+   "ticket_jpy": 260,
+   "note": "Tokyo Metro Ginza line, direct, 13.0 km, ~32 min. Asakusa is the first station, so you get a seat. $1.59 (¥252) IC / $1.65 (¥260) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Awajicho (Marunouchi line) → Ikebukuro (Marunouchi line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Tokyo Metro Marunouchi line, direct, 7.2 km, ~14 min. $1.32 (¥209) IC / $1.33 (¥210) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Ikebukuro (Marunouchi line) → Awajicho (Marunouchi line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Tokyo Metro Marunouchi line, direct, 7.2 km, ~13 min. $1.32 (¥209) IC / $1.33 (¥210) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Awajicho (Marunouchi line) → Otemachi (Tokyo Metro / Toei)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Tokyo Metro Marunouchi line, 1 stop, 0.9 km. Walking takes ~20 min instead. $1.13 (¥178) IC / $1.14 (¥180) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Fujisawa (JR / Odakyu) → Katase-Enoshima (Odakyu)": {
+   "ic_jpy": 167,
+   "ticket_jpy": 170,
+   "note": "Odakyu Enoshima line local, 3 stops, 4.5 km, ~6 min. $1.06 (¥167) IC / $1.08 (¥170) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Jimbocho (Mita line) → Otemachi (Tokyo Metro / Toei)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Toei Mita line, 1 stop, 1.4 km, ~2 min. $1.13 (¥178) IC / $1.14 (¥180) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Kiyosumi-Shirakawa (Hanzomon line) → Otemachi (Tokyo Metro / Toei)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Tokyo Metro Hanzomon line, direct, 3.7 km, ~7 min. $1.13 (¥178) IC / $1.14 (¥180) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Otemachi (Tokyo Metro / Toei) → Kiyosumi-Shirakawa (Hanzomon line)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Tokyo Metro Hanzomon line, direct, 3.7 km, ~8 min. $1.13 (¥178) IC / $1.14 (¥180) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Koenji (JR) → Akihabara (JR)": {
+   "ic_jpy": 253,
+   "ticket_jpy": 260,
+   "note": "JR, 14.4 km: Chuo Rapid to Ochanomizu + Sobu local 1 stop (~22 min), or the yellow Sobu local direct (~30 min), same fare. $1.60 (¥253) IC / $1.65 (¥260) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Nakano (JR) → Koenji (JR)": {
+   "ic_jpy": 155,
+   "ticket_jpy": 160,
+   "note": "JR Chuo line, 1 stop, 1.4 km. $0.98 (¥155) IC / $1.01 (¥160) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Tokyo (JR) → Fujisawa (JR / Odakyu)": {
+   "ic_jpy": 1034,
+   "ticket_jpy": 1040,
+   "note": "JR Tokaido line, direct, 51.1 km, ~52 min, no reserved seat needed. (The Odoriko limited express is faster but adds ¥760.) $6.54 (¥1034) IC / $6.58 (¥1040) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Tokyo (JR) → Ikebukuro (Marunouchi line)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Tokyo Metro Marunouchi line from Tokyo Station, direct, 8.7 km, ~17 min. $1.32 (¥209) IC / $1.33 (¥210) ticket.",
+   "source": "https://www.jorudan.co.jp/norikae/ (searched for 2026-11-12 10:00, on 2026-11-01)"
+  },
+  "Hongo-sanchome (Marunouchi line) → Tokyo (Marunouchi line)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Tokyo Metro Marunouchi line, direct, 4 stops, ~2.6 km, ~8 min. $1.13 (¥178) IC / $1.14 (¥180) ticket (same first fare band as Awajicho → Otemachi; not searched separately).",
+   "source": "Tokyo Metro first fare band (1–6 km), as in the Awajicho → Otemachi Jorudan search of 2026-11-01"
+  },
+  "Shinjuku (JR) → Ikebukuro (JR)": {
+   "ic_jpy": 170,
+   "ticket_jpy": 170,
+   "note": "JR Yamanote line, 4 stops, ~8 min. Fare ≈ $1.10 (~¥170). Fare not checked against the 2026 JR East fare table.",
+   "source": "https://www.jreast.co.jp/en/"
+  },
+  "Akihabara (JR) → Ueno (JR)": {
+   "ic_jpy": 150,
+   "ticket_jpy": 150,
+   "note": "JR Keihin-Tohoku or Yamanote, 2 stops, ~4 min. Park exit for Ueno Park. Fare ≈ $0.95 (~¥150). Fare not checked against the 2026 JR East fare table.",
+   "source": "https://www.jreast.co.jp/en/"
+  },
+  "Ueno (JR) → Akihabara (JR)": {
+   "ic_jpy": 150,
+   "ticket_jpy": 150,
+   "note": "JR Keihin-Tohoku or Yamanote, 2 stops, ~4 min. Fare ≈ $0.95 (~¥150). Fare not checked against the 2026 JR East fare table.",
+   "source": "https://www.jreast.co.jp/en/"
+  },
+  "Tokyo (JR) → Akihabara (JR)": {
+   "ic_jpy": 150,
+   "ticket_jpy": 150,
+   "note": "JR Keihin-Tohoku or Yamanote, 2 stops, ~4 min. Fare ≈ $0.95 (~¥150). Fare not checked against the 2026 JR East fare table.",
+   "source": "https://www.jreast.co.jp/en/"
+  },
+  "Kamiyacho (Hibiya line) → Kasumigaseki (Tokyo Metro)": {
+   "ic_jpy": 209,
+   "ticket_jpy": 210,
+   "note": "Through fare Kamiyacho → Ikebukuro: Hibiya line 2 stops, change at Kasumigaseki to the Marunouchi line, 12.1 km, ~32 min. $1.32 (¥209) IC / $1.33 (¥210) ticket.",
+   "source": "https://transit.yahoo.co.jp/search/result (searched on 2026-11-03)"
+  },
+  "Kasumigaseki (Tokyo Metro) → Ikebukuro (Marunouchi line)": {
+   "ic_jpy": 0,
+   "ticket_jpy": 0,
+   "note": "Included in the ¥209 from Kamiyacho (same Tokyo Metro trip).",
+   "source": "https://transit.yahoo.co.jp/search/result (searched on 2026-11-03)"
+  },
+  "Shinjuku (Oedo line) → Roppongi (Oedo / Hibiya line)": {
+   "ic_jpy": 220,
+   "ticket_jpy": 220,
+   "note": "Toei Oedo line, direct, 4.6 km, 9 min. $1.39 (¥220) IC.",
+   "source": "https://transit.yahoo.co.jp/search/result (searched on 2026-11-03)"
+  },
+  "Roppongi (Oedo / Hibiya line) → Kamiyacho (Hibiya line)": {
+   "ic_jpy": 178,
+   "ticket_jpy": 180,
+   "note": "Tokyo Metro Hibiya line, 1 stop, 2 min. $1.13 (¥178) IC / $1.14 (¥180) ticket (first fare band).",
+   "source": "Tokyo Metro first fare band (1–6 km)"
+  },
+  "Kyoto (JR) → Osaka (JR)": {
+   "ic_jpy": 580,
+   "ticket_jpy": 580,
+   "note": "JR Kyoto line Special Rapid (新快速), 42.8 km, 28–29 min, no change. $3.67 (¥580). Fri 13 Nov: 16:59 → 17:27; Mon 16 Nov: 09:00 → 09:29 (platform 5). Rapid/local trains take 42–47 min, same fare.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=京都&to=大阪 (searched 9 Nov for 2026-11-13 and 2026-11-16)"
+  },
+  "Osaka (JR) → Kyoto (JR)": {
+   "ic_jpy": 580,
+   "ticket_jpy": 580,
+   "note": "JR Special Rapid, 29 min. $3.67 (¥580). Fri 13 Nov: 21:15 → 21:44 (platform 9); Mon 16 Nov: 15:00 → 15:29 (platform 8).",
+   "source": "https://transit.yahoo.co.jp/search/result?from=動物園前&to=京都 (searched 9 Nov for 2026-11-13 and 2026-11-16)"
+  },
+  "Umeda (Midosuji line) → Namba (Midosuji line)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "Osaka Metro Midosuji line, 4 stops, 4.1 km, ~8 min. $1.52 (¥240). Allow ~5–10 min to walk from JR Osaka to the Midosuji platforms.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=梅田&to=なんば (searched 9 Nov for 2026-11-13)"
+  },
+  "Dobutsuen-mae (Midosuji line) → Umeda (Midosuji line)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "Osaka Metro Midosuji line toward Shin-Osaka, 6 stops, ~13 min. $1.52 (¥240). Fri 13 Nov 20:48 → 21:01; Mon 16 Nov 14:31 → 14:44.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=動物園前&to=京都 (searched 9 Nov for 2026-11-13 and 2026-11-16)"
+  },
+  "Dobutsuen-mae (Midosuji line) → Namba (Midosuji line)": {
+   "ic_jpy": 190,
+   "ticket_jpy": 190,
+   "note": "Osaka Metro Midosuji line toward Shin-Osaka, 2 stops, ~4 min. $1.20 (¥190), 1st fare zone (up to 3 km); unverified for this pair, at most ¥240.",
+   "source": "https://subway.osakametro.co.jp/guide/fare/ (fare zones; pair not checked, 13 Nov)"
+  },
+  "Namba (Midosuji line) → Umeda (Midosuji line)": {
+   "ic_jpy": 240,
+   "ticket_jpy": 240,
+   "note": "Osaka Metro Midosuji line, 4 stops, 4.1 km, ~8 min. $1.52 (¥240), same as Umeda → Namba. Walk ~5–10 min from Umeda to JR Osaka.",
+   "source": "https://transit.yahoo.co.jp/search/result?from=梅田&to=なんば (searched 9 Nov, reverse direction)"
+  },
+  "Shinkyogoku & Teramachi arcades + Takashimaya T8 (Mandarake) → Kyoto (JR)": {
+   "ic_jpy": 230,
+   "ticket_jpy": 230,
+   "note": "Kyoto City Bus 4, 17 or 205 from Shijo-Kawaramachi → Kyoto Station, flat $1.46 (¥230), ~20 min (slow in evening traffic). Or Hankyu Kyoto-Kawaramachi → Karasuma 1 stop + Karasuma subway Shijo → Kyoto 2 stops (~15 min, ≈ ¥390, unverified).",
+   "source": "https://www.city.kyoto.lg.jp/kotsu/ (flat city bus fare ¥230, as on the Kinkakuji-michi bus leg)"
+  }
+ },
+ "essentials": [
+  {
+   "id": "arrival",
+   "title": "Arrival at Haneda T3",
+   "icon": "🛬",
+   "items": [
+    {
+     "h": "Visit Japan Web: one QR code",
+     "t": "Since 25 Jan 2024, Visit Japan Web gives one combined QR code for both immigration (foreigner entry record) and the customs declaration. Register before you fly (passport, flight number, email; first hotel = Super Hotel Premier Akihabara) and screenshot the QR, because the airport may have weak signal."
+    },
+    {
+     "h": "Visit Japan Web is free",
+     "t": "The Digital Agency warns that fake sites charge 'application fees'. The real service is free; start only from vjw.digital.go.jp."
+    },
+    {
+     "h": "Step 1: quarantine and immigration",
+     "t": "Follow the 'Arrivals' signs to immigration and use the foreigners' lanes. Show your passport (with visa) and the QR. Foreign visitors give fingerprints and a face photo at the counter or a kiosk (standard practice; Haneda-specific layout unverified). Keep the landing permission sticker or stamp in your passport, because Visit Japan Web's tax-free QR is made by scanning it."
+    },
+    {
+     "h": "Step 2: baggage and the customs terminal",
+     "t": "At Haneda you can use the electronic customs declaration terminal while waiting at the carousel: scan the same QR, your passport and your face. You can then walk through the customs e-gate. Paper form C5360 is the fallback."
+    },
+    {
+     "h": "Customs allowances",
+     "t": "Duty-free per adult: 3 bottles of alcohol (about 760 ml each), 200 cigarettes, 2 oz perfume, and other goods worth up to $1,266 (¥200,000) in total. Declare cash over $6,330 (¥1,000,000)."
+    },
+    {
+     "h": "Step 3: arrivals lobby, 2nd floor",
+     "t": "Keikyu Line ticket gates for central Tokyo and the Tokyo Monorail gates are both in the 2F Arrival Lobby of T3. Haneda's estimates: Hamamatsucho about 20 min (Monorail), Shinagawa about 15 min, Tokyo Station about 30 min."
+    },
+    {
+     "h": "Getting to Akihabara",
+     "t": "Either take the Monorail to Hamamatsucho and change to JR Yamanote or Keihin-Tohoku to Akihabara, or take Keikyu to Shinagawa and change to the same JR lines. Both take about 40–50 min (unverified). Google Maps will show live options."
+    },
+    {
+     "h": "IC card at T3",
+     "t": "TOURIST PASMO (new from May 2026; no deposit; valid 28 days; $6.30–63 (¥1,000–10,000)) is sold at the Keikyu Tourist Information Center next to the ticket gates on T3 2F, and at a travellers' ticket machine beside it that accepts credit cards. Welcome Suica is sold on the Monorail side (exact counter unverified)."
+    },
+    {
+     "h": "Cash at T3",
+     "t": "T3 has bank ATMs and currency exchange (Haneda facilities list). Seven Bank ATMs, which accept Visa and Mastercard, are reported in the arrivals hall (exact location unverified). Take out about $190–250 (¥30,000–40,000) for the first days."
+    }
+   ],
+   "sources": [
+    "https://services.digital.go.jp/en/visit-japan-web/",
+    "https://services.digital.go.jp/en/visit-japan-web/guide/",
+    "https://services.digital.go.jp/en/visit-japan-web/news/20240125-01/",
+    "https://www.customs.go.jp/english/summary/passenger.htm",
+    "https://www.customs.go.jp/english/passenger/index.htm",
+    "https://tokyo-haneda.com/en/access/train/index.html",
+    "https://tokyo-haneda.com/en/service/facilities/index.html",
+    "https://www.pasmo.co.jp/en/tourist-pasmo/"
+   ]
+  },
+  {
+   "id": "flying",
+   "title": "Flights & check-in",
+   "icon": "✈️",
+   "items": [
+    {
+     "h": "Check-in is up to you",
+     "t": "Your seats (checked on Trip.com, Oct 23): CZ6028 Tashkent → Beijing ••A · CZ647 Beijing → Tokyo ••K · OZ117 Osaka → Seoul NONE yet (pick it at online check-in, see below) · HY512 Seoul → Tashkent ••A. A reserved seat is not a check-in: Trip.com's seat add-on doesn't check you in, so you check in yourself for every flight, online or at the airport counter. You have a checked bag on every flight, so you go to a counter anyway; online check-in fixes your seat and gets the boarding pass earlier."
+    },
+    {
+     "h": "Out (7 Nov): China Southern, CZ6028 + CZ647",
+     "t": "Online check-in usually opens about 48 h before (try Nov 5–6) on csair.com or the China Southern app with e-ticket •••• (booking code ••••). Checked on Oct 21: every lookup on csair.com needs a login code by SMS or email, and China Southern doesn't offer online check-in from many international cities. If it doesn't work, the Tashkent counter does it all; be there ~19:50."
+    },
+    {
+     "h": "At the Tashkent counter",
+     "t": "Show your passport with the Japanese visa. Say: 'Two flights, Beijing and Tokyo. Please check my bags through to Tokyo Haneda, and can I have both boarding passes?' Check that the bag tags say HND. Keep the small baggage-receipt stickers they give you (often stuck on the passport or boarding pass); you need them if a bag is lost."
+    },
+    {
+     "h": "Back (16–17 Nov): Asiana OZ117 + Uzbekistan Airways HY512",
+     "t": "Online check-in times (Trip.com, Oct 23): OZ117 opens Sun 15 Nov 00:15 Japan time (= Sat 14 Nov 20:15 Tashkent time) and closes Mon 16 Nov 23:15 Japan time. HY512 opens Mon 16 Nov 10:05 Japan time and closes Tue 17 Nov 08:00. How: flyasiana.com or the Asiana app → Check-in, booking code •••• (or e-ticket ••••), your surname. Pick a window seat (A or F on the A321) that isn't in the last row. Don't take the only seat Trip.com offers now, 38B: a middle seat in the last row. HY512 (••A already reserved): check in on uzairways.com on the morning of 16 Nov. The ticket was issued by Uzbekistan Airways (250-…), so Asiana's site may refuse it; then ask for a window seat at the KIX counter. Screenshot every boarding pass."
+    },
+    {
+     "h": "At KIX, step by step",
+     "t": "1) The Haruka arrives at JR Kansai Airport station. Walk across the bridge into Terminal 1 (floor 2), take a free trolley and go up to floor 4, International Departures. There is no security check to enter the building. 2) Tax-free goods: if you bought anything tax-free, go to the customs tax-free check on the departure floor FIRST, while the suitcase is still with you. Bring passport, receipts and the goods unused in their packaging; they must be shown before you check the bag. 3) Find OZ117 00:15 Seoul on the departure screens; it shows the Asiana counter row. Check-in opens about 3 h before, ~21:15 (unverified). You need only your passport; the booking code is ••••. 4) At the counter: the suitcase goes on the scale (max 32 kg) and away on the belt; you see it again in Tashkent. Say: 'Please check my bag through to Tashkent. I have no Korean visa, so I stay in transfer. Both boarding passes, please.' Check the tag says TAS, not ICN. Keep the baggage-receipt sticker. They may weigh the cabin bags (10 kg total). Answer 'no' if asked about batteries in the suitcase. 5) Security: show the boarding pass, then trays for the backpack, laptop/tablet taken out, the liquids bag, jacket, belt, phone, keys and coins. Walk through the scanner. They may ask you to take out the power bank; that's normal. 6) Passport control (leaving Japan): passport + boarding pass, or the automated gate. 7) Check the gate number on the screens; some T1 gates are reached by a short airside shuttle train. Duty-free liquids must stay in the sealed bag (there's another security check in Seoul). 8) Be at the gate by ~23:30; boarding ~23:35, the gate closes ~15–20 min before departure. If you only got the OZ117 boarding pass, get HY512's at the Incheon transfer desk."
+    },
+    {
+     "h": "At the gate",
+     "t": "Your boarding pass shows a group or zone. Staff call groups in turn (business class and families first); wait for yours. Your seat is reserved, so there's no need to rush. Show the boarding pass and passport, they scan it, and you walk down the tunnel to the plane."
+    },
+    {
+     "h": "Finding your seat",
+     "t": "Row numbers and seat letters are on the edge of the overhead bins. The A330s to Japan have two aisles: ••A (CZ6028) is the left window, so take the left aisle; ••K (CZ647) is the right window, so take the right aisle. HY512 is a 787: ••A is the left window. Step into your row so people behind can pass. If someone is in the aisle seat, say 'Excuse me, I'm at the window' and they'll stand up."
+    },
+    {
+     "h": "Your bags",
+     "t": "Before you put the backpack away, take out what you'll need in flight: phone, earphones, a jacket, passport. The 8 kg carry-on goes in the overhead bin above your row (wheels first or flat); the small personal bag goes on the floor under the seat in front of you, not under your own seat. If the bin is full, ask a flight attendant. In an exit row, everything goes in the bin for takeoff and landing."
+    },
+    {
+     "h": "Power bank",
+     "t": "Carry-on only, never in the checked bag. Keep it with you or in the seat pocket, not in the overhead bin (Korean airlines such as Asiana require this). Chinese airlines may refuse a power bank without the CCC (3C) mark, so check yours before Nov 7."
+    },
+    {
+     "h": "What goes where",
+     "t": "BACKPACK (with you): power bank (never in the suitcase; on Asiana keep it on you or in the seat pocket, not the overhead bin, and don't charge from it in flight), spare batteries, lighter, laptop, phone, cables, passport, boarding passes, cards and cash, medicines, a warm layer. Liquids only in bottles of 100 ml or less, all in one clear 1-litre bag. SUITCASE (checked): liquids over 100 ml (shampoo, drinks, sauces, sake/soy sauce gifts), knives (e.g. Aritsugu in Kyoto) and anything sharp, and the tax-free goods AFTER customs has seen them at KIX. Never in the suitcase: power banks, spare batteries, passport, money, valuables. Limits back: 1 × 32 kg checked, cabin 10 kg total (8 kg carry-on + 5 kg personal item)."
+    },
+    {
+     "h": "After you sit down",
+     "t": "Fasten the seatbelt whenever the seatbelt sign is on. Phone in airplane mode. For takeoff and landing: seat upright, tray table up, window shade open. Watch the safety video. If your ears block, swallow or yawn. Meals and drinks come round; ask for a soft drink or tea."
+    },
+    {
+     "h": "Landing",
+     "t": "Stay seated until the plane stops and the seatbelt sign goes off. Then take your bags and leave row by row from the front. Check the seat pocket and floor for your phone and passport. In Beijing follow 'International Transfer', not 'Arrivals'; in Incheon follow the green 'Transfer' signs."
+    }
+   ],
+   "sources": [
+    "https://www.csair.com/hk/en/tourguide/Check-in_Procedures/online/online_qa/",
+    "https://www.csair.com/kr/en/online_checkin"
+   ]
+  },
+  {
+   "id": "money",
+   "title": "Money, cards & tax-free shopping",
+   "icon": "💴",
+   "items": [
+    {
+     "h": "Cards vs cash",
+     "t": "Visa and Mastercard work in chain shops, konbini, department stores, most hotels and city taxis. Carry cash for small family restaurants, ticket machines in older noodle shops, shrine and temple offerings and amulets, small entry fees, market stalls and some bars (common experience; not officially documented)."
+    },
+    {
+     "h": "Kansai: carry more cash than in Tokyo",
+     "t": "In Kyoto and Osaka more small places are cash only: kushikatsu counters in Shinsekai (Daruma, Yaekatsu), takoyaki stands (Wanaka: cash or PayPay), Kuromon and Nishiki market stalls, Sen no Kaze ramen, temple entry and amulets, Kyoto City Bus (Suica or cash). Big shops (Animate, Surugaya, Don Quijote, department stores) take cards. From Nov 13 keep about $95–125 (¥15,000–20,000) on you; top up at a 7-Eleven ATM."
+    },
+    {
+     "h": "Kyoto buses take no cards",
+     "t": "Kyoto City Bus accepts cash (no change is given, so carry coins or use the fare-box change machine), IC cards (ICOCA, Suica, PASMO) and day passes. Its official guide says credit and debit cards cannot be used. Standard fare is $1.50 (¥230)."
+    },
+    {
+     "h": "7-Eleven (Seven Bank) ATMs",
+     "t": "Visa and Mastercard work 24 hours, every day. Each withdrawal is capped at $633 (¥100,000), or $190 (¥30,000) for magnetic-stripe transactions. Seven Bank says fees for overseas cards 'vary by card brand'; a fee of about $0.70–1.40 (¥110–220) per withdrawal is commonly reported (unverified). Your Uzbek bank's own fee comes on top."
+    },
+    {
+     "h": "Japan Post Bank ATMs",
+     "t": "These accept Visa, Mastercard and others. A fee of $1.40 (¥220) per withdrawal may apply, with a cap of $316 (¥50,000) per withdrawal. Post office ATMs open Mon–Sat 07:00–23:00 and Sun/holidays 07:00–21:00; Japan Post Bank compact ATMs in FamilyMart run about 00:05–23:55."
+    },
+    {
+     "h": "Always choose yen (decline DCC)",
+     "t": "Seven Bank ATMs and many card terminals offer to bill you in your home currency (DCC). Choose 'Japanese yen'. Your card network's rate is usually better than the DCC rate (general advice)."
+    },
+    {
+     "h": "Pay the Tokyo hotel by card",
+     "t": "No need to carry ¥106,600 in cash. Pay ≈ $675 at Super Hotel check-in by card, in yen. Bring a second card (kept apart from the first) and ~¥30–40k cash as backups; if both cards fail, a 7-Eleven ATM gives up to ¥100,000 per withdrawal."
+    },
+    {
+     "h": "Kapitalbank: fees",
+     "t": "Paying in shops and hotels abroad: 0% bank fee on both the Visa Sum (UZS) and Visa USD cards (tariff in force since Aug 7, 2026). With the USD card, yen is converted once (Visa's rate); with the Sum card, again into sum at an unpublished bank rate. Cash from Japanese ATMs: the 2025 tariff said 1% + the ATM's fee; the current fee isn't published. Neither card is safer; take both and keep them in different places."
+    },
+    {
+     "h": "Kapitalbank: call before you fly",
+     "t": "✅ Done Nov 1: the bank says there are no limits on the cards. For reference: 1340 from an Uzbek number, +998 78 148-40-11 from anywhere (also from Japan), or the 24/7 chat in the app. Ask: (1) daily and monthly limits for purchases and cash abroad on both cards, and raise them to ≈ $1,000/day; (2) are both cards enabled abroad and for online payments (Trip.com, smartEX)? (3) are online-payment codes sent by SMS or in the app? (4) the ATM fee abroad; (5) can I change limits or unblock a card in the app from Japan?"
+    },
+    {
+     "h": "No tipping",
+     "t": "Tipping is not part of Japanese custom. JNTO says taxi drivers 'do not expect or accept tips', and the same applies in restaurants and hotels. Some restaurants and hotels add a service charge to the bill instead."
+    },
+    {
+     "h": "Tax-free shopping becomes a refund from 1 Nov 2026",
+     "t": "For purchases on or after 1 Nov 2026, shops charge the full price including 10% consumption tax (8% on food). You get the tax back only after customs confirms at departure that the goods are leaving Japan. There is no transition period; your whole trip (8–16 Nov) falls under the new system."
+    },
+    {
+     "h": "At the shop",
+     "t": "The minimum is $32 (¥5,000) before tax, per store, per day. Show your passport in person at the till to prove short-term visitor status (a photo or copy is not acceptable, per standard practice). Visit Japan Web's tax-free QR may be accepted at some shops (unverified). Ask how the refund will be paid, because each shop or refund operator sets its own method (card, bank transfer, app, or cash at the airport) and timing."
+    },
+    {
+     "h": "What changed",
+     "t": "Special sealed packaging for consumables is abolished, as is the old cap of about $3,165 (¥500,000) on consumables. The only quantity limit is what you can personally carry out of Japan. Items of $6,330 (¥1,000,000) or more each may need extra documents."
+    },
+    {
+     "h": "Don't use it in Japan",
+     "t": "Food, drink and cosmetics that you consume in Japan are not refunded. If you have used or no longer have something, tell the customs officer at the counter instead of using the kiosk. Confirmation is per receipt: if one item on a receipt is missing, nothing on that receipt is refunded."
+    },
+    {
+     "h": "At KIX before check-in (16 Nov evening)",
+     "t": "Customs confirmation must happen within 90 days of purchase, before you check your bag. You cannot get a checked bag back. At KIX T1, 4th floor, scan your passport at one of 12 tax-refund kiosks, or use Visit Japan Web on the dedicated airport Wi-Fi. Green means done; red means show the goods at the Customs inspection area. Do it before the Asiana check-in and allow extra time, because neither the airline nor customs compensates a missed flight."
+    },
+    {
+     "h": "Refund comes later",
+     "t": "Customs does not pay you. After confirmation, the shop or its refund operator refunds you by its chosen method; there is no official deadline. Keep receipts and note each shop's refund method."
+    },
+    {
+     "h": "Carry-on limits vs. tax-free goods",
+     "t": "Your return checked bag is limited to 1 × 32 kg and cabin bags to 10 kg in total. All tax-free goods must be with you at the kiosk, so finish the customs step first, then pack and check in."
+    }
+   ],
+   "sources": [
+    "https://www.sevenbank.co.jp/intlcard/card2.html",
+    "https://www.sevenbank.co.jp/intlcard/service2.html",
+    "https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html",
+    "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/bus/howtoride_bus.html",
+    "https://www.japan.travel/en/plan/getting-around/taxis/",
+    "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+    "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html",
+    "https://www.nta.go.jp/taxes/sake/yushutsu/syuhanjyo/index.htm",
+    "https://www.customs.go.jp/osaka/about/images/kix_tax refund_en.pdf",
+    "https://www.japan.travel/en/plan/japans-tax-exemption/",
+    "https://www.gltjp.com/en/article/item/21542/",
+    "https://new.kapitalbank.uz/common-engine-mainsite-public/8353e80a-986f-4cbf-835e-1e46e6e8e621.pdf",
+    "https://kapital24.uz/en/services/citizens/send/",
+    "https://www.kushikatu-daruma.com/location/shinsekai",
+    "https://takoyaki-wanaka.com/tenpo-sennichimae.html"
+   ]
+  },
+  {
+   "id": "getting_around",
+   "title": "Getting around",
+   "icon": "🚇",
+   "items": [
+    {
+     "h": "IC cards: Suica, PASMO, ICOCA",
+     "t": "The 10 major transit IC cards (Suica, PASMO, ICOCA, etc.) work on each other's networks across Japan. A Tokyo card works on Kyoto trains, subway and City Bus. Tap in and out at gates; on Kyoto City buses, tap when you get off."
+    },
+    {
+     "h": "Physical card for visitors",
+     "t": "TOURIST PASMO: no deposit, valid 28 days, unused balance not refunded, sold at Haneda T3 (Keikyu, 2F). Welcome Suica works the same way (28 days, no deposit, balance not refundable; unverified for 2026). Ordinary PASMO cards carry a $3.20 (¥500) deposit and must be bought with cash."
+    },
+    {
+     "h": "Topping up with cash",
+     "t": "At any station ticket machine, choose 'Charge / チャージ', insert the card and pay in cash. Cards cannot be topped up beyond a $127 (¥20,000) balance. You can also top up at konbini tills ('Suica charge onegaishimasu')."
+    },
+    {
+     "h": "iPhone Wallet Suica or PASMO",
+     "t": "✅ Your setup (Nov 1): Suica in Apple Wallet, ¥3,000 loaded, Apple Pay top-ups by card work. You can create a Suica or PASMO in Apple Wallet without a Japanese card and fund it with a card in Wallet. Historically, Visa cards issued outside Japan were rejected for these top-ups while Mastercard and Amex worked; 2025–2026 status unverified. If your Visa is rejected, top up the iPhone card with cash at a 7-Eleven till or Seven Bank ATM, or at station machines that support mobile cards (unverified). Set it as the Express Transit card."
+    },
+    {
+     "h": "Welcome Suica Mobile (iPhone)",
+     "t": "JR East's Welcome Suica Mobile app (launched 2025) reportedly needs no deposit, accepts foreign credit cards and is valid 180 days (all unverified; the JR East site blocked automated access). Check the app before you fly."
+    },
+    {
+     "h": "Android",
+     "t": "PASMO says Android phones bought outside Japan are generally not compatible with Mobile PASMO, and Mobile Suica is the same. Use a physical card."
+    },
+    {
+     "h": "Card touch at gates",
+     "t": "Some railways now accept contactless Visa or Mastercard tapped at the gate. Reports name Nankai (to KIX), parts of Tokyo Metro and Toei, and some Kyoto/Kansai lines (all unverified). An IC card works everywhere, so treat card touch as a bonus."
+    },
+    {
+     "h": "Kyoto buses and passes",
+     "t": "City Bus: standard fare $1.50 (¥230); the EX100/EX101 sightseeing express is $3.20 (¥500) and you board at the front. The old $4.40 (¥700) bus-only day pass no longer appears in the official guide. The Subway & Bus 1-Day Pass is $7 (¥1,100) and also covers most Kyoto Bus and Keihan Bus routes. Buses to Kiyomizu and Gion are packed in November; the subway plus walking is often faster."
+    },
+    {
+     "h": "Reading stations",
+     "t": "Each line has a colour and a letter, and stations are numbered (for example G-09 is Ginza Line stop 9). Platforms and exits use the same codes. Yellow signs show exit numbers such as A3 or 4; pick your exit in Google Maps before you walk, because big stations have dozens."
+    },
+    {
+     "h": "Rush hour and women-only cars",
+     "t": "Avoid 07:30–09:30 and about 17:30–19:30 on weekdays. Some cars are marked women-only during morning rush hours, with a pink sign on the platform. Your Akihabara line is busy at those times."
+    },
+    {
+     "h": "Train manners",
+     "t": "Keep your phone on silent ('manner mode'), don't take calls, and keep voices low. Avoid eating on commuter trains. Eating a bento on the Shinkansen and limited expresses is normal."
+    },
+    {
+     "h": "Escalators",
+     "t": "In Tokyo people stand on the left; in Osaka they stand on the right. In Kyoto it is mixed, mostly left (unverified). Several cities are now asking people to stand on both sides and not walk, so follow the crowd."
+    },
+    {
+     "h": "Google Maps",
+     "t": "Transit times are very reliable. Platform numbers, fares and which car to board are sometimes off, so confirm on station signs. Japan Transit Planner or NAVITIME are good backups (common advice)."
+    },
+    {
+     "h": "Taxis",
+     "t": "Doors open and close automatically, so don't touch them. GO, Uber, DiDi and S.RIDE all work in English. Cards are generally accepted in big-city taxis. There is a late-night surcharge from 22:00 to 05:00, and no tipping."
+    },
+    {
+     "h": "Kansai: Suica works the same",
+     "t": "Your iPhone Suica works on all trains, subways and buses in Kyoto and Osaka (the ICOCA area). Kyoto ↔ Osaka on the JR Special Rapid (新快速) costs $3.67 (¥580), 28–29 min, no reservation. Top up in Wallet by card, as in Tokyo."
+    },
+    {
+     "h": "Kansai: paid seats on the JR Special Rapid",
+     "t": "Some Special Rapid trains have a paid reserved car (car 9, blue band, 'A-Seat'), and on weekdays some have a reserved section closed off with a curtain. Suica alone doesn't cover them. Sit in the other cars, which are free."
+    },
+    {
+     "h": "Osaka Metro: women-only car all day on weekdays",
+     "t": "On the Midosuji line (red), car 6 is women-only all day Monday–Friday (pink signs on the platform and the car). Fri 13 and Mon 16 are weekdays, so use another car. Tokyo has this only in the morning rush."
+    },
+    {
+     "h": "Osaka: JR Osaka = Umeda",
+     "t": "JR Osaka Station and the Midosuji line's Umeda Station are the same place with different names, ~5–10 min apart on foot underground. Follow the red 'M / Midosuji' signs. For Dotonbori, get off at Namba, exit 14."
+    },
+    {
+     "h": "Kyoto City Bus: tap when you get off",
+     "t": "Unlike Tokyo trains, on Kyoto City buses you touch Suica once, when you get off (flat fare $1.46 (¥230)). No credit cards. Buses to Kiyomizu and Gion are full in November; trains plus walking are often faster."
+    }
+   ],
+   "sources": [
+    "https://www.pasmo.co.jp/en/",
+    "https://www.pasmo.co.jp/en/tourist-pasmo/",
+    "https://www.pasmo.co.jp/en/issue/",
+    "https://www.pasmo.co.jp/src/info/files/en_news_20260417.pdf",
+    "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/ic_card.html",
+    "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/bus/howtoride_bus.html",
+    "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/fare/fare_bus.html",
+    "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/regular_1day_card_comm.html",
+    "https://www.japan.travel/en/plan/getting-around/taxis/",
+    "https://subway.osakametro.co.jp/guide/usage/female_vehicle/220401woman_syaryou.php",
+    "https://www.jr-odekake.net/railroad/service/a-seat.html",
+    "https://transit.yahoo.co.jp/search/result?from=京都&to=大阪"
+   ]
+  },
+  {
+   "id": "phone_data",
+   "title": "Phone & data",
+   "icon": "📶",
+   "items": [
+    {
+     "h": "Check eSIM support first",
+     "t": "Your phone must support eSIM and be carrier-unlocked. On iPhone, go to Settings > General > About and look for 'Digital SIM/EID'. Keep the +998 SIM on for bank SMS codes, but turn data roaming off for it."
+    },
+    {
+     "h": "eSIM prices for 10 days",
+     "t": "Prices checked 17 Oct 2026: Airalo Japan 10 days unlimited $34.50 (SoftBank network); Holafly Japan 10 days unlimited $36.50. Saily and Ubigi sell 10–20 GB plans for about $15–30 (unverified). Your trip from 8 Nov 14:05 to the 17 Nov 00:15 departure fits a 10-day plan."
+    },
+    {
+     "h": "Two lines, two jobs",
+     "t": "Your phone runs two eSIMs side by side. The Uzbek line (Beeline or Ucell) is only for receiving bank SMS codes. The Japan travel eSIM does all the internet: maps, Telegram, banking apps, Trip.com. Family should reach you on Telegram or WhatsApp, not by calling the Uzbek number."
+    },
+    {
+     "h": "Beeline in Japan",
+     "t": "Roaming turns on by itself when you land (welcome SMS). Incoming SMS: free. Outgoing SMS 3,000 UZS (≈ $0.25). Answering a call 15,000 UZS/min (≈ $1.25), calling Uzbekistan 25,000 UZS/min (≈ $2.10). Mobile data 7,500 UZS per MB (≈ $0.62), so 1 GB would cost ≈ $640: never use Beeline for internet. No roaming packages for Japan. Partners: SoftBank (SMS + calls) and DOCOMO (SMS only). Checked on Beeline's official roaming page, Oct 21."
+    },
+    {
+     "h": "Beeline: before you fly",
+     "t": "No top-up needed. On iPhone, Settings → Cellular → Beeline: Data Roaming OFF, Voice & Data LTE, VoLTE ON. Test at home: turn Beeline data off, use Wi-Fi only, and ask your bank for an SMS code. In Japan, if the line picked DOCOMO and calls fail, choose SoftBank manually (Network Selection → Automatic off)."
+    },
+    {
+     "h": "Ucell instead",
+     "t": "Ucell also roams in Japan automatically (prepaid, not on the 'Tourist' tariff; check with *155#), on SoftBank and DOCOMO, with any positive balance. Incoming SMS is reported free (UzDaily) but not listed on Ucell's Japan page; confirm on 8123 (from a Ucell number) or +998 93 180-00-00. Data ≈ 5,000 UZS per MB, or 60,000 UZS a day unlimited. Same setup: data roaming off, small top-up of 50,000–100,000 UZS."
+    },
+    {
+     "h": "Travel eSIM settings",
+     "t": "Settings → Cellular: set Cellular Data to the travel eSIM and turn 'Allow Cellular Data Switching' OFF, so the phone never falls back to the Uzbek line. Data Roaming is set per line: OFF for the Uzbek line, ON for the travel eSIM if its instructions say so (most travel eSIMs count as roaming and won't connect otherwise; it costs nothing extra)."
+    },
+    {
+     "h": "Bank apps abroad",
+     "t": "Don't log out of or reinstall banking apps during the trip; logging back in usually needs an SMS code. Switch to in-app confirmation where the app allows it, and move money onto the Visa card before you leave."
+    },
+    {
+     "h": "Install before you fly",
+     "t": "Install the eSIM at home over Wi-Fi and activate it on landing. Some plans start counting days at installation, so check yours. An eSIM gives data only (no Japanese phone number), so for calls use WhatsApp, Telegram or the hotel phone."
+    },
+    {
+     "h": "Pocket Wi-Fi",
+     "t": "Haneda lists mobile phone and Wi-Fi rental counters. Pick-up is in the arrival lobby, and you return the router at the airport or by post (counter details unverified). An eSIM is simpler for a solo traveller."
+    },
+    {
+     "h": "Safety Tips app",
+     "t": "This free app from the Japan Tourism Agency (App Store and Google Play) sends earthquake early warnings, tsunami warnings and weather warnings in English and 14 other languages. Install it before arrival."
+    },
+    {
+     "h": "JNTO travel app",
+     "t": "JNTO's 'Japan Official Travel App' (routes, Wi-Fi spots, ATMs) may still exist (current status unverified). Google Maps plus Safety Tips cover the essentials."
+    },
+    {
+     "h": "Wi-Fi",
+     "t": "Both hotels have free Wi-Fi. Haneda, many stations, konbini and Kyoto City (KYOTO Wi-Fi) offer free networks, often with a short sign-up. Don't rely on them for navigation."
+    }
+   ],
+   "sources": [
+    "https://www.airalo.com/japan-esim",
+    "https://esim.holafly.com/esim-japan/",
+    "https://www.jnto.go.jp/safety-tips/eng/app.html",
+    "https://tokyo-haneda.com/en/service/facilities/index.html",
+    "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/ic_card.html",
+    "https://beeline.uz/en/zoni-rouminga",
+    "https://ucell.uz/ru/services"
+   ]
+  },
+  {
+   "id": "etiquette",
+   "title": "Etiquette",
+   "icon": "🙇",
+   "items": [
+    {
+     "h": "Shrines (torii gates)",
+     "t": "Bow once before passing under the torii and walk at the side of the path, not the centre. At the temizuya water basin, rinse your left hand, then your right, pour water into your left hand to rinse your mouth (don't drink from the ladle), then tip the ladle upright to rinse the handle."
+    },
+    {
+     "h": "Praying at a shrine",
+     "t": "Drop a coin in the box, ring the bell if there is one, then bow twice, clap twice, pray and bow once (2 bows, 2 claps, 1 bow). A 5-yen coin is considered lucky."
+    },
+    {
+     "h": "Temples",
+     "t": "Offer a coin and put your palms together quietly; don't clap. Remove shoes and hats inside halls when asked, and look for no-photo signs inside buildings."
+    },
+    {
+     "h": "Shoes and slippers",
+     "t": "Take shoes off where there's a step up or a shoe rack (ryokan, temples, some restaurants and fitting rooms). Never wear slippers onto tatami. Switch to the separate toilet slippers in the toilet and leave them there."
+    },
+    {
+     "h": "Bath and onsen rules",
+     "t": "Wash and rinse fully at the shower stools before getting in. No swimsuits. Keep your small towel out of the water (folded on your head or at the side), tie long hair up, and don't splash or swim."
+    },
+    {
+     "h": "Tattoos",
+     "t": "Many baths ban tattoos. Your Tokyo hotel's (Super Hotel Premier Akihabara) natural hot-spring bath does not allow guests with tattoos; small ones sometimes may be covered with a sticker, so ask first."
+    },
+    {
+     "h": "Quiet in public",
+     "t": "Talk quietly on trains and buses and don't take calls. Queue in the marked lines on platforms and let passengers off first."
+    },
+    {
+     "h": "Trash",
+     "t": "Public bins are rare. Carry a small bag and dispose of rubbish at your hotel or at the bins beside konbini, where you bought the item."
+    },
+    {
+     "h": "Eating while walking",
+     "t": "This is frowned upon in busy shrine and temple streets. Eat standing near the stall or vending machine. Some areas post signs asking you not to; Kamakura has a manners ordinance (unverified)."
+    },
+    {
+     "h": "Gion photo rules",
+     "t": "Gion's private side streets (Hanamikoji side alleys) have signs banning photography, with a fine of about $63 (¥10,000), introduced around 2024 (unverified). Never follow, block or photograph geiko or maiko without permission."
+    },
+    {
+     "h": "Nara deer (if you go)",
+     "t": "Feed them only the official deer crackers (shika-senbei) and keep plastic bags and paper out of reach. Deer can butt or bite, especially in autumn, the rutting season."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "food",
+   "title": "Food & eating out",
+   "icon": "🍜",
+   "items": [
+    {
+     "h": "Konbini (7-Eleven, FamilyMart, Lawson)",
+     "t": "Open 24 hours, with onigiri, sandwiches, bento (staff ask 'atatamemasu ka?' — 'heat it up?'), fried chicken and oden by the till, hot coffee and tea, ATMs and toilets. A filling breakfast is about $4–6 (¥600–900). 7-Eleven's ATMs take foreign Visa/Mastercard."
+    },
+    {
+     "h": "Ticket machines (shokkenki)",
+     "t": "Many ramen, soba and gyudon shops have you buy a ticket from a machine at the entrance and hand it to staff. Older machines take cash only, often ¥1,000 bills and coins. Photo buttons and some English help."
+    },
+    {
+     "h": "Ordering",
+     "t": "Point at the menu or photo and say 'kore kudasai' (this one, please). Water or tea is usually free and self-serve. To call staff, press the call button on the table or raise your hand and say 'sumimasen'. Pay at the register by the door, not at the table."
+    },
+    {
+     "h": "Hours and last order",
+     "t": "Many restaurants serve lunch roughly 11:00–14:30, close, then reopen about 17:00. 'L.O.' means last order, usually 30–60 minutes before closing (typical pattern; check Google Maps)."
+    },
+    {
+     "h": "Ramen",
+     "t": "Ramen is the easy solo meal: $5–10 (¥800–1,500), counter seats, in and out in 30 minutes. Buy a ticket at the machine by the door (often cash only), hand it over and say how you want it if asked: 'futsū' (normal), 'katame' (firm noodles). Queues move fast; go before 12:00 or after 13:30 to skip the lunch rush."
+    },
+    {
+     "h": "Cheap sushi",
+     "t": "Conveyor-belt sushi (kaitenzushi) is cheap and easy: chains like Sushiro, Kura, Hama and Uobei have plates from about $0.70–1 (¥110–150), English touch screens and no reservations. A full meal is $8–12. Green tea powder and hot water are free at your seat."
+    },
+    {
+     "h": "Burgers and pizza",
+     "t": "MOS Burger (Japan's own chain, try the teriyaki or rice burger), Freshness Burger and McDonald's are everywhere. For pizza, Saizeriya is a very cheap Italian family restaurant (margherita about $2.50–3.50, ¥400–550; approx.). Shogun Burger in Shibuya is an optional lunch on Mon 9 Nov."
+    },
+    {
+     "h": "Not drinking",
+     "t": "No one minds. Order oolong-cha (oolong tea), ryokucha (green tea) or a soft drink; free water or tea comes with most meals. Where a small counter has a '1 drink per person' rule, a soft drink counts. Izakaya (pubs) may add a small cover charge with an appetiser (otoshi, about $2–6) — the ramen, sushi and burger places on your plan don't."
+    },
+    {
+     "h": "Reservations",
+     "t": "None of the planned meals need one. Walk in, and queue if needed — it's normal for ramen and conveyor sushi."
+    },
+    {
+     "h": "Cheap dinner: department-store food halls",
+     "t": "The basement food halls (depachika) of department stores near big stations mark down bento, sushi and fried food in the last hour or so before closing, often 20–50% off (look for the yellow or red discount stickers). Supermarkets do the same in the evening (common advice; times vary by store)."
+    },
+    {
+     "h": "Water",
+     "t": "Tap water is safe to drink everywhere. Refill a bottle at the hotel instead of buying drinks all day; vending machines are on every street if you need one."
+    },
+    {
+     "h": "Snack souvenirs: buy them in town",
+     "t": "Kit Kat flavours, Tokyo Banana, matcha sweets and senbei are usually cheaper at supermarkets, Don Quijote and konbini than at the airport, where choice is smaller and prices higher. Buy them on your last Kyoto day and keep them within the 32 kg checked-bag limit."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "safety_health",
+   "title": "Safety & health",
+   "icon": "🩺",
+   "items": [
+    {
+     "h": "Emergency numbers",
+     "t": "Police 110; fire and ambulance 119 (free from any phone). JNTO lists a lost and found line, 0570-550-142."
+    },
+    {
+     "h": "Japan Visitor Hotline",
+     "t": "JNTO's hotline, 050-3816-2787 (+81-50-3816-2787 from abroad), runs 24 hours a day, 365 days a year, in English, Chinese and Korean. It helps with accidents, illness, disasters and general travel questions."
+    },
+    {
+     "h": "Uzbek Embassy in Tokyo",
+     "t": "Lost passport: report to the police (koban) first, then the Embassy of Uzbekistan in Japan: Takanawa 2-1-52, Minato-ku, Tokyo 108-0074. Tel +81-3-6277-2166, consular section +81-3-6277-3442, consul@uzbekistan.jp. Open Mon–Fri 09:00–13:00, 14:00–18:00."
+    },
+    {
+     "h": "Earthquakes",
+     "t": "Phones and the Safety Tips app sound an alarm seconds before shaking. Drop, take cover under a table, protect your head and stay away from windows. Don't run outside during shaking. In hotels, follow staff and the evacuation map on your door. Near the coast, move to high ground if a tsunami warning sounds."
+    },
+    {
+     "h": "Pharmacies",
+     "t": "Drugstores (Matsumoto Kiyoshi, Welcia, Sugi, Daikoku) sell over-the-counter cold, pain and stomach medicine and plasters. Prescription medicines need a Japanese doctor's prescription. Haneda has a clinic and a drugstore."
+    },
+    {
+     "h": "Medicines you bring",
+     "t": "Japan's Narcotics Control Department classes pseudoephedrine (found in many cold and sinus pills such as Sudafed) and lisdexamfetamine as 'stimulants' raw materials'. Codeine, morphine, oxycodone and fentanyl are narcotics. All of these need permission before you enter Japan. Zolpidem, diazepam and alprazolam are psychotropics and need no permit in normal personal amounts. Leave pseudoephedrine cold tablets at home or buy a local alternative."
+    },
+    {
+     "h": "Quantity limits",
+     "t": "Commonly cited personal-use limits without paperwork are up to 1 month of prescription medicine and up to 2 months of over-the-counter medicine (unverified on an official page). Bring prescriptions in their original packaging."
+    },
+    {
+     "h": "Travel insurance",
+     "t": "Your choice (Nov 4): no travel insurance. Visitors pay hospital bills in full, and some hospitals ask for a deposit or card up front, so keep a card with enough limit. Haneda has a travel insurance counter if you change your mind."
+    }
+   ],
+   "sources": [
+    "https://www.japan.travel/en/plan/hotline/",
+    "https://www.jnto.go.jp/safety-tips/eng/app.html",
+    "https://www.ncd.mhlw.go.jp/en/application2.html",
+    "https://tokyo-haneda.com/en/service/facilities/index.html",
+    "https://www.uzbekistan.jp/page/932?language=en"
+   ]
+  },
+  {
+   "id": "luggage",
+   "title": "Luggage",
+   "icon": "🧳",
+   "items": [
+    {
+     "h": "Plan: Yamato from Tokyo hotel to Kyoto hotel",
+     "t": "Send the suitcase on the evening of Wed 11 Nov (after the Fuji tour; Thu 12 morning at the latest) from Super Hotel Premier Akihabara, delivery date Fri 13 Nov, to Sotetsu Fresa Inn Kyoto-Hachijoguchi. On check-in (8 Nov), ask the Super Hotel front desk what time Yamato picks up."
+    },
+    {
+     "h": "Fill in the slip at the front desk",
+     "t": "To: Sotetsu Fresa Inn Kyoto-Hachijoguchi, 京都府京都市南区東九条西山王町11, tel 075-284-0203. Guest name: your full name (as booked), plus 'check-in 13 Nov'. Delivery date: 13 Nov. Pay when sending (about $13–19 (¥2,000–3,000) per bag); the hotel does not accept cash on delivery."
+    },
+    {
+     "h": "Then",
+     "t": "Photograph the tracking slip. Keep a backpack with 1–2 days of clothes, chargers, medicine and toiletries. The suitcase should be waiting at the Kyoto front desk when you arrive about 16:30 on 13 Nov."
+    },
+    {
+     "h": "Yamato's own advice: one day early",
+     "t": "Yamato's FAQ says to send luggage so it 'arrives at the destination accommodation at least one day before your stay', and both hotels must handle Yamato parcels. That's why the plan sends it on the evening of 11 Nov (it can arrive 12 Nov, a day early); confirm with the Kyoto hotel that it will hold the bag."
+    },
+    {
+     "h": "Yamato limits",
+     "t": "JNTO's Hands-Free Travel guide gives typical limits: up to 160 cm total, 25–30 kg, and contents worth up to $1,900 (¥300,000). No valuables, fragile items, liquids, fresh food or dangerous goods; keep your passport, cash and laptop with you."
+    },
+    {
+     "h": "Shinkansen bag rule",
+     "t": "On the Tokaido Shinkansen, bags of 160 cm or less (length + width + height) need no reservation. From 161 to 250 cm you must book a 'seat with an oversized baggage area' (same price as a reserved seat). Without one there is a $6.30 (¥1,000) fee and you may be moved. Over 250 cm is not allowed. If the suitcase goes by Yamato, a backpack is no problem."
+    },
+    {
+     "h": "Coin lockers",
+     "t": "JNTO says to expect $1.90–3.80 (¥300–600) per day depending on size. Many lockers take IC cards. Lockers at busy stations such as Kyoto Station fill quickly in November; look for staffed luggage counters or bookable storage such as ecbo cloak (unverified)."
+    },
+    {
+     "h": "Return flight limits (KIX, 17 Nov)",
+     "t": "Checked: only 1 × 32 kg, max 158 cm total. Cabin: one 8 kg carry-on (55×40×20 cm) plus one 5 kg personal item (40×30×20 cm), 10 kg combined. If you arrived with two bags, everything must fit into one checked bag or you pay excess. Weigh your bags at the Kyoto hotel on 16 Nov."
+    },
+    {
+     "h": "Tax-free goods and bag drop",
+     "t": "Do the tax-refund customs kiosk on KIX T1 4F before you check in your bag, because all tax-free goods must be with you."
+    }
+   ],
+   "sources": [
+    "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/6074/",
+    "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/3323/",
+    "https://www.japan.travel/en/plan/getting-around/luggage-storage",
+    "https://global.jr-central.co.jp/en/info/oversized-baggage/",
+    "https://www.customs.go.jp/osaka/about/images/kix_tax refund_en.pdf"
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Useful phrases",
+   "icon": "💬",
+   "items": [
+    {
+     "h": "Sumimasen — すみません",
+     "t": "Excuse me / sorry / to call staff."
+    },
+    {
+     "h": "Arigatou gozaimasu — ありがとうございます",
+     "t": "Thank you (polite)."
+    },
+    {
+     "h": "Kore kudasai — これください",
+     "t": "This one, please (while pointing)."
+    },
+    {
+     "h": "Ikura desu ka? — いくらですか？",
+     "t": "How much is it?"
+    },
+    {
+     "h": "Kaado de ii desu ka? — カードでいいですか？",
+     "t": "Can I pay by card?"
+    },
+    {
+     "h": "Eigo no menyuu arimasu ka? — 英語のメニューありますか？",
+     "t": "Do you have an English menu?"
+    },
+    {
+     "h": "... wa doko desu ka? — …はどこですか？",
+     "t": "Where is ...? For example 'Eki wa doko desu ka?' (Where is the station?)."
+    },
+    {
+     "h": "Daijoubu desu — 大丈夫です",
+     "t": "I'm fine / no thank you (e.g. declining a bag or a receipt)."
+    },
+    {
+     "h": "Toire wa doko desu ka? — トイレはどこですか？",
+     "t": "Where is the toilet?"
+    },
+    {
+     "h": "Menzei dekimasu ka? — 免税できますか？",
+     "t": "Can I get tax-free (a tax refund) here?"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "mistakes",
+   "title": "Common first-timer mistakes",
+   "icon": "⚠️",
+   "items": [
+    {
+     "h": "Overpacking the itinerary",
+     "t": "The top complaint: too many sights per day. Plan 2–3 main things a day and group them by area, especially in Kyoto, where travel between temples takes longer than the map suggests."
+    },
+    {
+     "h": "Underestimating Kyoto crowds and buses",
+     "t": "In mid-November (autumn leaves), Fushimi Inari, Kiyomizu-dera and Arashiyama are packed by 09:00, and city buses can be too full to board. Go at opening time or late afternoon, and use trains and the subway where possible."
+    },
+    {
+     "h": "Carrying too little cash",
+     "t": "Cards are widely accepted now, but small eateries, shrines, ticket machines and buses still need cash or an IC card. Keep about $60–125 (¥10,000–20,000) on you and a coin purse for coins."
+    },
+    {
+     "h": "Buying a JR Pass you don't need",
+     "t": "After the 2023 price rise, a nationwide JR Pass rarely pays off for a Tokyo–Kyoto trip with a Fuji day tour. Single Shinkansen tickets are usually cheaper (general consensus; compare your actual fares)."
+    },
+    {
+     "h": "Bringing too much luggage",
+     "t": "Big suitcases on crowded trains and stairs are painful. Forward luggage (takkyubin), pack light, and leave space for shopping: your return allowance is only 1 × 32 kg."
+    },
+    {
+     "h": "Shoes and socks",
+     "t": "New shoes cause blisters on 20,000-step days. Bring broken-in shoes that are easy to slip off at temples, and socks without holes."
+    },
+    {
+     "h": "Jet lag on day 1",
+     "t": "After an overnight flight with a Beijing connection, keep the 8 Nov evening light: Akihabara, dinner, early night."
+    },
+    {
+     "h": "Ignoring opening hours",
+     "t": "Many temples close at 16:30–17:00, and restaurants close between lunch and dinner. Check hours the day before."
+    },
+    {
+     "h": "Tax-free surprises",
+     "t": "Using tax-free items before departure, or checking them into your suitcase before the customs kiosk, loses the refund. Under the 2026 refund system you only get the money back after the customs check at the airport."
+    },
+    {
+     "h": "No coin purse",
+     "t": "You get lots of ¥1–¥500 coins. Use them at konbini and for bus fares, or tap an IC card, so coins don't pile up."
+    }
+   ],
+   "sources": [
+    "https://www.reddit.com/r/JapanTravel/",
+    "https://www.reddit.com/r/JapanTravelTips/",
+    "https://www.reddit.com/r/Kyoto/",
+    "https://www.reddit.com/r/Tokyo/"
+   ]
+  }
+ ],
+ "sources": [
+  "http://www.kandamyoujin.or.jp/infoblog/detail/?pid=116",
+  "https://akihabara-radiokaikan.co.jp/?page_id=3496",
+  "https://aritsugu.co.jp/w/shop/",
+  "https://ars-saganokanko.triplabo.jp/home",
+  "https://asset.japan.travel/image/upload/v1787044842/pdf/refundmethod_en.pdf",
+  "https://common-api.sagano.linktivity.io/v1/pricing/2026-11-15",
+  "https://common-api.sagano.linktivity.io/v1/search-inventory/2026-11-15/2,3",
+  "https://common-api.sagano.linktivity.io/v1/search-inventory/2026-11-15/2,3 (rechecked 17 Oct 22:48 UZT)",
+  "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s1311.html",
+  "https://en.fujiyoshida.net/spot/index.php?p=12",
+  "https://en.japantravel.com/tokyo/jingu-gaien-gingko-festival/60691",
+  "https://en.shinjuku-omoide.com/featured/feature01",
+  "https://en.wikipedia.org/wiki/Fujikawaguchiko",
+  "https://en.wikipedia.org/wiki/Incheon",
+  "https://en.wikipedia.org/wiki/Tashkent",
+  "https://en.wikipedia.org/wiki/Tokyo",
+  "https://esim.holafly.com/esim-japan/",
+  "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/3323/",
+  "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/6074/",
+  "https://fujisan.ne.jp/news/6065/",
+  "https://global.jr-central.co.jp/en/info/oversized-baggage/",
+  "https://honichi.com/news/2026/09/10/autumn2026-weathernews/",
+  "https://inari.jp/en/faq/",
+  "https://jr-central.co.jp/news/",
+  "https://kiyomizudera.or.jp/",
+  "https://kiyomizudera.or.jp/en/location/2026.json",
+  "https://kiyomizudera.or.jp/en/visit/",
+  "https://services.digital.go.jp/en/visit-japan-web/",
+  "https://services.digital.go.jp/en/visit-japan-web/guide/",
+  "https://services.digital.go.jp/en/visit-japan-web/news/20240125-01/",
+  "https://shibuya.parco.jp/pnews/detail/?id=31525",
+  "https://shinjuku-omoide.com/",
+  "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-shibuya/",
+  "https://smart-ex.jp/common/images/product/set_dates/calendar_2.png",
+  "https://smart-ex.jp/en/faq/category/detail/?id=459",
+  "https://smart-ex.jp/en/product/hayatoku21/",
+  "https://smart-ex.jp/en/product/hayatoku21/pdf/hayatoku21_fares_from_260313.pdf",
+  "https://smart-ex.jp/en/product/plan/service/pdf/service_fares_reserved.pdf",
+  "https://smart-ex.jp/en/reservation/useful/accept_time/",
+  "https://smart-ex.jp/product/hayatoku21/",
+  "https://smart-ex.jp/product/hayatoku21/pdf/hayatoku21_fares_from_260313.pdf",
+  "https://smart-ex.jp/product/plan/service/",
+  "https://smart-ex.jp/product/plan/service/pdf/service_fares_non_reserved.pdf",
+  "https://smart-ex.jp/product/plan/service/pdf/service_fares_reserved.pdf",
+  "https://smart-ex.jp/product/set_dates/",
+  "https://sp.jorudan.co.jp/leaf/news/jrd_260902_1.html",
+  "https://store.kinokuniya.co.jp/floorguide/shinjuku-main-store/",
+  "https://store.kinokuniya.co.jp/store/shinjuku-main-store/",
+  "https://tacsis-cdn-endpoint.azureedge.net/cms-web/open_hours.json",
+  "https://tenki.jp/kouyou/6/29/",
+  "https://tenki.jp/kouyou/expectation/",
+  "https://tokyo-haneda.com/en/access/train/index.html",
+  "https://tokyo-haneda.com/en/service/facilities/index.html",
+  "https://tokyocamii.org/",
+  "https://trafficnews.jp/post/136618",
+  "https://transit.yahoo.co.jp/search/result (Yahoo!乗換案内 searches for 8-16 Nov 2026 and for 10 Mar 2026 pre-revision comparison)",
+  "https://travel.watch.impress.co.jp/docs/news/2148818.html",
+  "https://vegcale.com/2026/09/13/kyoto-koyo-2026/",
+  "https://visit-chiyoda.tokyo/app/spot/detail/810",
+  "https://vjw-lp.digital.go.jp/en/",
+  "https://weathernews.jp/koyo/spot/24408/",
+  "https://weathernews.jp/koyo/spot/24409/",
+  "https://weathernews.jp/koyo/spot/24412/",
+  "https://weathernews.jp/koyo/spot/24435/",
+  "https://weathernews.jp/koyo/spot/24904/",
+  "https://weathernews.jp/news/202610/080081/",
+  "https://www.airalo.com/japan-esim",
+  "https://www.airport.kr/ap_en/1408/subview.do",
+  "https://www.airport.kr/ap_en/1464/subview.do",
+  "https://www.airport.kr/ap_en/1525/subview.do",
+  "https://www.byodoin.or.jp/en/guide/",
+  "https://www.byodoin.or.jp/en/guide/internal-view/",
+  "https://www.byodoin.or.jp/en/news/cat23/20261016/",
+  "https://www.cosme.net/store/flagship/tokyo/",
+  "https://www.customs.go.jp/english/passenger/index.htm",
+  "https://www.customs.go.jp/english/summary/passenger.htm",
+  "https://www.customs.go.jp/osaka/about/images/kix_tax refund_en.pdf",
+  "https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_d.php?prec_no=44&block_no=47662&year=&month=11&day=&view=",
+  "https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_d.php?prec_no=49&block_no=47640&year=&month=11&day=&view=",
+  "https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_d.php?prec_no=61&block_no=47759&year=&month=11&day=&view=",
+  "https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_d.php?prec_no=64&block_no=47780&year=&month=11&day=&view=",
+  "https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662&year=&month=&day=&view=",
+  "https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_ym.php?prec_no=61&block_no=47759&year=&month=&day=&view=",
+  "https://www.gltjp.com/en/article/item/21542/",
+  "https://www.gotokyo.org/en/story/guide/public-holidays/index.html",
+  "https://www.japan-guide.com/e/e6905.html",
+  "https://www.japan.travel/en/plan/getting-around/luggage-storage",
+  "https://www.japan.travel/en/plan/getting-around/taxis/",
+  "https://www.japan.travel/en/plan/hotline/",
+  "https://www.japan.travel/en/plan/japans-tax-exemption/",
+  "https://www.jnto.go.jp/safety-tips/eng/app.html",
+  "https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html",
+  "https://www.kappabashi.or.jp/news/1637/",
+  "https://www.kappabashi.or.jp/qa/",
+  "https://www.kate.co.jp/en/timetable/detail/KY",
+  "https://www.kate.co.jp/guide/",
+  "https://www.kate.co.jp/info/detail/589",
+  "https://www.kate.co.jp/timetable/detail/KY",
+  "https://www.keihan.co.jp/traffic/station/assets/pdf/fare/162.pdf",
+  "https://www.keihan.co.jp/traffic/time-fare/fare.html",
+  "https://www.keihanbus.jp/assets/pdf/limousine/kix/limousinkm_20260329_timetable_kyoto_.pdf",
+  "https://www.keihanbus.jp/limousine/kix/limousine_kanku_kyoto.html",
+  "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+  "https://www.klook.com/en-US/activity/164304-fuji-mountain-kawaguchiko-instagram-day-tour/",
+  "https://www.kuronekoyamato.co.jp/ytc/customer/send/services/takkyubin/",
+  "https://www.kuronekoyamato.co.jp/ytc/search/payment/simulation.html?service=TK",
+  "https://www.kuronekoyamato.co.jp/ytc/search/payment/simulation_files/json/TK.json",
+  "https://www.kyohaku.go.jp/eng/visit/info/",
+  "https://www.kyoto-nishiki.or.jp/contact/",
+  "https://www.kyoto-nishiki.or.jp/stores/aritsugu/",
+  "https://www.mandarake.co.jp/dir/cmp/",
+  "https://www.mandarake.co.jp/dir/nkn/",
+  "https://www.meijijingu.or.jp/",
+  "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+  "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html",
+  "https://www.ncd.mhlw.go.jp/en/application2.html",
+  "https://www.nippon.com/ja/japan-data/h02888/",
+  "https://www.nta.go.jp/taxes/sake/yushutsu/syuhanjyo/index.htm",
+  "https://www.pasmo.co.jp/en/",
+  "https://www.pasmo.co.jp/en/issue/",
+  "https://www.pasmo.co.jp/en/tourist-pasmo/",
+  "https://www.pasmo.co.jp/src/info/files/en_news_20260417.pdf",
+  "https://www.porta.co.jp/",
+  "https://www.reddit.com/r/JapanTravel/",
+  "https://www.reddit.com/r/JapanTravelTips/",
+  "https://www.reddit.com/r/Kyoto/",
+  "https://www.reddit.com/r/Tokyo/",
+  "https://www.sagano-kanko.co.jp/",
+  "https://www.sagano-kanko.co.jp/cms/wp-content/uploads/2026/03/2026年列車運転時刻表日-4.pdf",
+  "https://www.sagano-kanko.co.jp/cms/wp-content/uploads/2026/03/2026年運転計画カレンダー4月11日臨時列車追加日本語-1.pdf",
+  "https://www.sagano-kanko.co.jp/faq/",
+  "https://www.sagano-kanko.co.jp/ticket",
+  "https://www.sagano-kanko.co.jp/ticket/",
+  "https://www.sagano-kanko.co.jp/train-info",
+  "https://www.sagano-kanko.co.jp/train-info/",
+  "https://www.sanjusangendo.jp/",
+  "https://www.senso-ji.jp/about/",
+  "https://www.sevenbank.co.jp/intlcard/card2.html",
+  "https://www.sevenbank.co.jp/intlcard/service2.html",
+  "https://www.shibuya-scramble-square.com/sky/ticket/",
+  "https://www.shokoku-ji.jp/en/kinkakuji/faq/",
+  "https://www.shokoku-ji.jp/kinkakuji/",
+  "https://www.tenryuji.com/en/info/",
+  "https://www.tenryuji.com/en/visit/",
+  "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=en",
+  "https://www.tobikan.jp/en/guide/index.html",
+  "https://www.todaiji.or.jp/information/haikan/",
+  "https://www.tokyo-monorail.co.jp/tickets/value/",
+  "https://www.tokyo-monorail.co.jp/tickets/value/yamanote.html",
+  "https://www.tokyoeki-1bangai.co.jp/en/",
+  "https://www.tokyoeki-1bangai.co.jp/news/detail/?cd=000110",
+  "https://www.travelvoice.jp/20261008-160646",
+  "https://www.trip.com/things-to-do/detail/60225529",
+  "https://www.trip.com/things-to-do/detail/92268065",
+  "https://www.watch.impress.co.jp/docs/news/2053642.html",
+  "https://www.westjr.co.jp/press/article/2026/09/18/items/260918_00_press_hikarinogensouressya.pdf",
+  "https://www.yasaka-jinja.or.jp/en/",
+  "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/bus/howtoride_bus.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/fare/fare_bus.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/ic_card.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/ticket/regular_1day_card_comm.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/bus/howtoride_bus.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_bus.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_tika.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/ticket/index_ticket.html",
+  "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/ticket/regular_1day_card_comm.html"
+ ]
+}

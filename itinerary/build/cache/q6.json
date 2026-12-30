@@ -1,0 +1,1501 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-17T16:34:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 265962645,
+  "lat": 35.0106898,
+  "lon": 135.6022349,
+  "tags": {
+    "KSJ2:LIN": "山陰線",
+    "KSJ2:STN": "馬堀",
+    "name": "馬堀",
+    "name:de": "Umahori",
+    "name:en": "Umahori",
+    "name:fr": "Umahori",
+    "name:ja": "馬堀",
+    "name:ja-Hira": "うまほり",
+    "name:ko": "우마호리",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "public_transport": "station",
+    "railway": "station",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "wikidata": "Q1044103",
+    "wikipedia": "ja:馬堀駅"
+  }
+},
+{
+  "type": "node",
+  "id": 1093869393,
+  "lat": 35.0390500,
+  "lon": 135.7333975,
+  "tags": {
+    "highway": "traffic_signals",
+    "name": "金閣寺前",
+    "name:en": "Kinkakujimae",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1422972174,
+  "lat": 35.0394672,
+  "lon": 135.7336705,
+  "tags": {
+    "KSJ2:ADS": "衣笠御所ノ内町14-1",
+    "KSJ2:AdminArea": "京都府京都市北区",
+    "KSJ2:PubFacAdmin": "都道府県",
+    "amenity": "police",
+    "name": "金閣寺交番",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年　国土交通省",
+    "operator": "西陣警察署",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html"
+  }
+},
+{
+  "type": "node",
+  "id": 1854284620,
+  "lat": 34.9950381,
+  "lon": 135.7763451,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "五条坂",
+    "name:en": "Gojozaka",
+    "name:ko": "고죠자카",
+    "operator": "京都市交通局・京都バス",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1908941629,
+  "lat": 35.0386349,
+  "lon": 135.7333265,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "local_ref": "B",
+    "name": "金閣寺道",
+    "name:en": "Kinkakuji-michi (Kinkakuji Temple)",
+    "name:ja": "金閣寺道",
+    "note": "Bのりば 京都駅・出町柳駅・銀閣寺・二条城方面行 停車する系統:25,102,204,205,M1",
+    "operator": "京都市交通局",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2503711865,
+  "lat": 34.9942067,
+  "lon": 135.7750337,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "五条坂",
+    "note": "特80は止まりません",
+    "operator": "京阪バス",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2558121907,
+  "lat": 35.6551115,
+  "lon": 139.7570576,
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "00_Monorail_Free_Wi-Fi",
+    "name": "浜松町",
+    "name:en": "Hamamatsucho",
+    "name:fr": "Hamamatsuchō",
+    "name:it": "Hamamatsucho",
+    "name:ja": "浜松町",
+    "name:ja-Hira": "はままつちょう",
+    "name:ja-Latn": "Hamamatsuchō",
+    "name:ko": "하마마츠초",
+    "name:ru": "Хамамацутё",
+    "name:th": "ฮามามัตสึโจ",
+    "operator": "東日本旅客鉄道",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "HMC",
+    "train": "yes",
+    "website": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1248",
+    "wheelchair": "yes",
+    "wikidata": "Q800873",
+    "wikipedia": "ja:浜松町駅"
+  }
+},
+{
+  "type": "node",
+  "id": 2558121917,
+  "lat": 35.6917939,
+  "lon": 139.7709112,
+  "tags": {
+    "alt_name:ko": "간다",
+    "contact:website": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=538",
+    "name": "神田",
+    "name:de": "Kanda",
+    "name:en": "Kanda",
+    "name:es": "Kanda",
+    "name:fr": "Kanda",
+    "name:it": "Kanda",
+    "name:ja": "神田",
+    "name:ja-Hira": "かんだ",
+    "name:ja-Latn": "Kanda",
+    "name:ko": "칸다",
+    "name:ru": "Канда",
+    "name:th": "คันดะ",
+    "name:zh": "神田",
+    "name:zh-Hans": "神田",
+    "operator": "東日本旅客鉄道",
+    "operator:en": "East Japan Railway Company",
+    "operator:ja": "東日本旅客鉄道",
+    "operator:wikidata": "Q499071",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KND",
+    "toilets:wheelchair": "yes",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q800989",
+    "wikipedia": "ja:神田駅 (東京都)"
+  }
+},
+{
+  "type": "node",
+  "id": 3006140858,
+  "lat": 34.9950728,
+  "lon": 135.7764962,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "五条坂",
+    "name:en": "Gojozaka",
+    "name:ko": "고죠자카",
+    "operator": "京都市交通局",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3521123251,
+  "lat": 35.0391373,
+  "lon": 135.7302249,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "世界遺産　金閣鹿苑寺"
+  }
+},
+{
+  "type": "node",
+  "id": 3521133438,
+  "lat": 35.0391773,
+  "lon": 135.7306334,
+  "tags": {
+    "check_date": "2025-11-01",
+    "information": "map",
+    "map_size": "site",
+    "map_type": "scheme",
+    "name": "金閣鹿苑寺",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3521139285,
+  "lat": 35.0390283,
+  "lon": 135.7301973,
+  "tags": {
+    "check_date": "2025-04-14",
+    "information": "board",
+    "name": "世界歴史遺産　金閣寺",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3521206350,
+  "lat": 35.0390892,
+  "lon": 135.7302109,
+  "tags": {
+    "information": "board",
+    "name": "鹿苑寺（金閣寺）",
+    "source": "survey",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3523099528,
+  "lat": 35.0394364,
+  "lon": 135.7333548,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "local_ref": "C",
+    "name": "金閣寺道",
+    "name:en": "Kinkakuji-michi (Kinkakuji Temple)",
+    "note": "Cのりば 北大路バスターミナル・四条河原町・三条京阪・祇園方面行 停車する系統:12,25,59,102,204,205,M1",
+    "operator": "京都市交通局",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3537375398,
+  "lat": 35.0395444,
+  "lon": 135.7286535,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "金閣舎利殿",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3644796526,
+  "lat": 34.9809945,
+  "lon": 135.7699358,
+  "tags": {
+    "KSJ2:LIN": "奈良線",
+    "KSJ2:STN": "東福寺",
+    "contact:website": "https://www.jr-odekake.net/eki/premises?id=0621614",
+    "name": "東福寺",
+    "name:en": "Tofukuji",
+    "name:es": "Tofukuji",
+    "name:ja": "東福寺",
+    "name:ja-Hira": "とうふくじ",
+    "name:ja-Latn": "Tōfukuji",
+    "name:ko": "도후쿠지",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "operator": "西日本旅客鉄道",
+    "operator:en": "West Japan Railway Company",
+    "operator:ja": "西日本旅客鉄道",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "JR-D02",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "wikidata": "Q1044897",
+    "wikipedia": "ja:東福寺駅"
+  }
+},
+{
+  "type": "node",
+  "id": 3644796532,
+  "lat": 34.9668055,
+  "lon": 135.7706700,
+  "tags": {
+    "KSJ2:LIN": "奈良線",
+    "KSJ2:STN": "稲荷",
+    "name": "稲荷",
+    "name:en": "Inari",
+    "name:es": "Inari",
+    "name:it": "Inari",
+    "name:ja": "稲荷",
+    "name:ja-Hira": "いなり",
+    "name:ja-Latn": "Inari",
+    "name:ko": "이나리",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "operator": "西日本旅客鉄道",
+    "operator:en": "West Japan Railway Company",
+    "operator:ja": "西日本旅客鉄道",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "JR-D03",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "wheelchair": "yes",
+    "wikidata": "Q510674",
+    "wikipedia": "ja:稲荷駅"
+  }
+},
+{
+  "type": "node",
+  "id": 3646580975,
+  "lat": 34.9812619,
+  "lon": 135.7700213,
+  "tags": {
+    "KSJ2:LIN": "京阪本線",
+    "KSJ2:STN": "東福寺",
+    "contact:website": "https://www.keihan.co.jp/traffic/station/stationinfo/153.html",
+    "name": "東福寺",
+    "name:en": "Tofukuji",
+    "name:es": "Tofukuji",
+    "name:ja": "東福寺",
+    "name:ja-Hira": "とうふくじ",
+    "name:ja-Latn": "Tōfukuji",
+    "name:ko": "도후쿠지",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "operator": "京阪電気鉄道",
+    "operator:en": "Keihan Electric Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KH36",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "wikidata": "Q1044897",
+    "wikipedia": "ja:東福寺駅"
+  }
+},
+{
+  "type": "node",
+  "id": 3646582027,
+  "lat": 34.8904111,
+  "lon": 135.8007079,
+  "tags": {
+    "KSJ2:LIN": "奈良線",
+    "KSJ2:STN": "宇治",
+    "contact:website": "https://www.jr-odekake.net/eki/top?id=0621609",
+    "image": "https://photos.app.goo.gl/1dT91xYRk1aMxwwf6",
+    "name": "宇治",
+    "name:en": "Uji",
+    "name:ja": "宇治",
+    "name:ja-Latn": "Uji",
+    "name:ko": "우지",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年　国土交通省",
+    "operator": "西日本旅客鉄道",
+    "operator:en": "West Japan Railway Company",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "JR-D09",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "wikidata": "Q1049000",
+    "wikipedia": "ja:宇治駅 (JR西日本)"
+  }
+},
+{
+  "type": "node",
+  "id": 3889014811,
+  "lat": 34.8945835,
+  "lon": 135.8063336,
+  "tags": {
+    "KSJ2:LIN": "宇治線",
+    "KSJ2:STN": "宇治",
+    "alt_name": "京阪宇治",
+    "alt_name:en": "Keihan Uji",
+    "alt_name:ja": "京阪宇治",
+    "alt_name:ja-Hira": "けいはんうじ",
+    "alt_name:ja-Latn": "Keihan Uji",
+    "name": "宇治",
+    "name:en": "Uji",
+    "name:ja": "宇治",
+    "name:ja-Hira": "うじ",
+    "name:ja-Latn": "Uji",
+    "name:ko": "우지",
+    "name:ru": "Удзи",
+    "network": "京阪電気鉄道宇治線",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "operator": "京阪電気鉄道",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KH77",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "website": "https://www.keihan.co.jp/traffic/station/stationinfo/310.html",
+    "wheelchair": "yes",
+    "wikidata": "Q2218758",
+    "wikipedia": "ja:宇治駅 (京阪)",
+    "wikipedia:en": "Uji_Station_(Keihan)"
+  }
+},
+{
+  "type": "node",
+  "id": 4918216766,
+  "lat": 34.9688922,
+  "lon": 135.7692574,
+  "tags": {
+    "KSJ2:LIN": "京阪本線",
+    "KSJ2:STN": "伏見稲荷",
+    "contact:website": "https://www.keihan.co.jp/traffic/station/151/info.html",
+    "name": "伏見稲荷",
+    "name:en": "Fushimi-Inari",
+    "name:es": "Fushimi-Inari",
+    "name:it": "Fushimi-Inari",
+    "name:ja": "伏見稲荷",
+    "name:ja-Latn": "Fushimi-Inari",
+    "name:ko": "후시미이나리",
+    "name:zh": "伏见稻荷",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KH34",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "wikidata": "Q2153247",
+    "wikipedia": "ja:伏見稲荷駅"
+  }
+},
+{
+  "type": "node",
+  "id": 5289084222,
+  "lat": 35.0403583,
+  "lon": 135.7344418,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "local_ref": "A",
+    "name": "金閣寺道",
+    "name:en": "Kinkakuji-michi (Kinkakuji Temple)",
+    "name:ja": "金閣寺道",
+    "note": "Aのりば 立命館大学・龍安寺・御室仁和寺・山越方面行\n停車する系統:12, 59",
+    "operator": "京都市交通局",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6057804601,
+  "lat": 35.6554012,
+  "lon": 139.7567283,
+  "tags": {
+    "addr:block_number": "4",
+    "addr:housenumber": "12",
+    "addr:neighbourhood": "2丁目",
+    "contact:website": "https://www.tokyo-monorail.co.jp/guidance/hamamatucho/",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "00_Monorail_Free_Wi-Fi",
+    "monorail": "yes",
+    "name": "モノレール浜松町",
+    "name:en": "Monorail Hamamatsucho",
+    "name:es": "Monorail Hamamatsucho",
+    "name:ja": "モノレール浜松町",
+    "name:ja-Hira": "ものれーるはままつちょう",
+    "name:ja-Latn": "Monorēru Hamamatsuchō",
+    "name:ko": "모노레일 하마마츠쵸역",
+    "name:ru": "Хамамацутё (монорельс)",
+    "name:zh": "單軌電車濱松町",
+    "name:zh-Hans": "单轨电车滨松町",
+    "network": "東京モノレール",
+    "operator": "モノレール浜松町",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "MO01",
+    "start_date": "1964-09-17",
+    "website": "https://www.tokyo-monorail.co.jp/guidance/hamamatucho/",
+    "wikipedia": "ja:浜松町駅"
+  }
+},
+{
+  "type": "node",
+  "id": 6199656003,
+  "lat": 35.0395179,
+  "lon": 135.7284537,
+  "tags": {
+    "contact:instagram": "rokuonji_kinkakuji.official",
+    "image": "https://photos.app.goo.gl/eE4SAepMdCafhVkGA",
+    "name": "金閣",
+    "name:en": "Golden Pavilion",
+    "name:fr": "Pavillon d'Or",
+    "name:ja-Hira": "きんかく",
+    "name:ja-Latn": "Kinkaku",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "tourism": "attraction",
+    "url": "https://youtu.be/hWW7aHgMlwk",
+    "website": "https://www.shokoku-ji.jp/kinkakuji/",
+    "wikidata": "Q126391445",
+    "wikimedia_commons": "Category:Golden Pavilion"
+  }
+},
+{
+  "type": "node",
+  "id": 6329152325,
+  "lat": 35.6937148,
+  "lon": 139.7708898,
+  "tags": {
+    "colour": "orange",
+    "name": "神田",
+    "name:en": "Kanda",
+    "name:es": "Kanda",
+    "name:ja": "神田",
+    "name:ja-Hira": "かんだ",
+    "name:ja_rm": "Kanda",
+    "name:ko": "간다",
+    "name:ru": "Канда",
+    "name:zh": "神田",
+    "name:zh-Hans": "神田",
+    "operator": "東京地下鉄",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "G13",
+    "station": "subway",
+    "subway": "yes",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "toilets:unisex": "yes",
+    "toilets:wheelchair": "designated",
+    "transport": "subway",
+    "wikidata": "Q800989",
+    "wikipedia": "ja:神田駅 (東京都)"
+  }
+},
+{
+  "type": "node",
+  "id": 6877587460,
+  "lat": 35.0187788,
+  "lon": 135.6814128,
+  "tags": {
+    "KSJ2:LIN": "山陰線",
+    "KSJ2:STN": "嵯峨嵐山",
+    "name": "嵯峨嵐山",
+    "name:de": "Saga-Arashiyama",
+    "name:en": "Saga-Arashiyama",
+    "name:ja": "嵯峨嵐山",
+    "name:ja-Hira": "さがあらしやま",
+    "name:ja_rm": "Saga Arashiyama",
+    "name:ko": "사가아라시야마",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "operator": "JR西日本",
+    "public_transport": "station",
+    "railway": "station",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "train": "yes",
+    "url": "http://www.jr-odekake.net/eki/top.php?id=0610704",
+    "wheelchair": "yes",
+    "wikidata": "Q1044127",
+    "wikipedia": "ja:嵯峨嵐山駅"
+  }
+},
+{
+  "type": "node",
+  "id": 6877587461,
+  "lat": 35.0181847,
+  "lon": 135.7303521,
+  "tags": {
+    "KSJ2:LIN": "山陰線",
+    "KSJ2:STN": "円町",
+    "name": "円町",
+    "name:de": "Emmachi",
+    "name:en": "Emmachi",
+    "name:ja": "円町",
+    "name:ja-Hira": "えんまち",
+    "name:ja_rm": "Enmachi",
+    "name:ko": "엔마치",
+    "note": "National-Land Numerical Information (Railway) 2007, MLIT Japan",
+    "note:ja": "国土数値情報（鉄道データ）平成19年 国土交通省",
+    "public_transport": "station",
+    "railway": "station",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-N02-v1_1.html",
+    "url": "http://www.jr-odekake.net/eki/top.php?id=0610707",
+    "wikidata": "Q1038346",
+    "wikipedia": "ja:円町駅"
+  }
+},
+{
+  "type": "node",
+  "id": 6883622225,
+  "lat": 35.0032326,
+  "lon": 135.7719309,
+  "tags": {
+    "contact:website": "https://www.keihan.co.jp/traffic/station/162/info.html",
+    "name": "祇園四条",
+    "name:en": "Gion-shijo",
+    "name:es": "Gion-shijo",
+    "name:ja": "祇園四条",
+    "name:ja-Hira": "ぎおんしじょう",
+    "name:ja-Latn": "Gion-shijō",
+    "name:ko": "기온시죠",
+    "old_name": "四条",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KH39",
+    "wikidata": "Q2153263",
+    "wikipedia": "ja:祇園四条駅"
+  }
+},
+{
+  "type": "node",
+  "id": 7780381707,
+  "lat": 35.0445726,
+  "lon": 135.7587094,
+  "tags": {
+    "int_name": "Kitaōji",
+    "name": "北大路",
+    "name:en": "Kitaoji",
+    "name:ja": "北大路",
+    "name:ja-Latn": "Kitaōji",
+    "name:ko": "기타오지",
+    "name:zh": "北大路",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "K04",
+    "station": "subway",
+    "subway": "yes",
+    "train": "yes",
+    "wikidata": "Q2176324",
+    "wikipedia": "ja:北大路駅"
+  }
+},
+{
+  "type": "node",
+  "id": 8968456781,
+  "lat": 35.0351874,
+  "lon": 135.7301685,
+  "tags": {
+    "addr:block_number": "3",
+    "addr:city": "京都市",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "7",
+    "addr:postcode": "6038364",
+    "addr:province": "京都府",
+    "addr:quarter": "平野桜木町",
+    "addr:suburb": "北区",
+    "amenity": "social_facility",
+    "name": "生活支援センター 金閣こぶしの里",
+    "operator": "社会福祉法人 七野会",
+    "website": "https://nananokai.com/kinkaku/index.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9247484447,
+  "lat": 35.0395240,
+  "lon": 135.7295330,
+  "tags": {
+    "name": "金閣寺町",
+    "name:en": "Kinkakuji-chō",
+    "name:fr": "Kinkakuji-chō",
+    "name:id": "Kinkakuji-cho",
+    "name:ja-Hira": "きんかくじちょう",
+    "name:ja-Latn": "Kinkakuji-chō",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9379214715,
+  "lat": 34.9937546,
+  "lon": 135.7765550,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "五条坂",
+    "operator": "京阪バス",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10980872206,
+  "lat": 35.0376504,
+  "lon": 135.7331564,
+  "tags": {
+    "disused:leisure": "sauna",
+    "name": "金閣寺湯"
+  }
+},
+{
+  "type": "node",
+  "id": 11810261517,
+  "lat": 34.9965059,
+  "lon": 135.7768225,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "五条坂(清水寺)",
+    "network": "スカイホップバス京都",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11830489901,
+  "lat": 35.0415180,
+  "lon": 135.7361010,
+  "tags": {
+    "amenity": "bicycle_rental",
+    "authentication:app": "yes",
+    "brand": "Docomo Bike Share",
+    "brand:ja": "ドコモ・バイクシェア",
+    "brand:website": "https://docomo-cycle.jp/",
+    "brand:wikidata": "Q55533296",
+    "capacity": "10",
+    "fee": "yes",
+    "gbfs:name": "KT095-デ・リード金閣寺道",
+    "gbfs:station_id": "2399",
+    "gbfs:system_id": "docomo-cycle",
+    "name": "デ・リード金閣寺道",
+    "name:ja": "デ・リード金閣寺道",
+    "ref": "KT095"
+  }
+},
+{
+  "type": "node",
+  "id": 12500016628,
+  "lat": 35.0388260,
+  "lon": 135.7329637,
+  "tags": {
+    "addr:block_number": "32",
+    "addr:city": "京都市",
+    "addr:postcode": "603-8376",
+    "addr:province": "京都府",
+    "addr:quarter": "衣笠北天神森町",
+    "addr:suburb": "北区",
+    "amenity": "post_office",
+    "name": "金閣寺郵便局",
+    "name:en": "Kinkakuji Post Office",
+    "name:ja": "金閣寺郵便局",
+    "name:ja-Hira": "きんかくじ ゆうびんきょく",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "operator": "日本郵便",
+    "operator:en": "Japan Post",
+    "operator:ja": "日本郵便",
+    "operator:short": "郵便局",
+    "operator:short:en": "JP",
+    "operator:short:ja": "郵便局",
+    "operator:wikidata": "Q11509260",
+    "phone": "+81-75-461-9896",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 12997335828,
+  "lat": 35.0185888,
+  "lon": 135.6807067,
+  "tags": {
+    "addr:city": "京都市",
+    "addr:neighbourhood": "嵯峨天龍寺車道町",
+    "addr:postcode": "616-8373",
+    "addr:province": "京都府",
+    "addr:suburb": "右京区",
+    "name": "トロッコ嵯峨",
+    "name:en": "Torokko Saga",
+    "name:ko": "도롯코사가",
+    "operator": "嵯峨野観光鉄道",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q130250",
+    "wikipedia": "ja:トロッコ嵯峨駅"
+  }
+},
+{
+  "type": "node",
+  "id": 13658573761,
+  "lat": 34.9942156,
+  "lon": 135.7749941,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "五条坂",
+    "name:en": "Gojozaka",
+    "note": "EX100,EX101",
+    "operator": "京都市交通局",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 30882783,
+  "center": {
+    "lat": 34.9980920,
+    "lon": 135.7808329
+  },
+  "tags": {
+    "alt_name": "二年坂",
+    "alt_name:en": "Two-year Slope",
+    "alt_name:fr": "Pente de Deux Ans",
+    "alt_name:ja-Hira": "に ねんざか",
+    "alt_name:ja-Latn": "Ninen-zaka",
+    "description": "観光では数列で分かりやすく一年坂・二年坂・三年坂と書かれがちだが歴史的には二寧坂が正しいとされる。また二寧坂と書いて「にねんざか」と読むとされる。",
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "name": "二寧坂",
+    "name:en": "Two-year Slope",
+    "name:fr": "Pente de Deux Ans",
+    "name:ja-Hira": "に ねんざか",
+    "name:ja-Latn": "Ninen-zaka",
+    "ramp": "no",
+    "step_count": "17",
+    "surface": "paving_stones",
+    "tactile_paving": "no",
+    "tourism": "attraction",
+    "width": "4",
+    "wikidata": "Q80622906",
+    "wikimedia_commons": "Category:Ninen-zaka",
+    "wikipedia": "en:Ninenzaka"
+  }
+},
+{
+  "type": "way",
+  "id": 30913262,
+  "center": {
+    "lat": 34.9949792,
+    "lon": 135.7801538
+  },
+  "tags": {
+    "highway": "service",
+    "name": "茶わん坂南小路",
+    "service": "alley",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 30913263,
+  "center": {
+    "lat": 34.9984475,
+    "lon": 135.7808340
+  },
+  "tags": {
+    "alt_name": "二年坂",
+    "alt_name:en": "Two-year Slope",
+    "alt_name:fr": "Pente de Deux Ans",
+    "alt_name:ja-Hira": "に ねんざか",
+    "alt_name:ja-Latn": "Ninen-zaka",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "二寧坂",
+    "name:en": "Two-year Slope",
+    "name:fr": "Pente de Deux Ans",
+    "name:ja-Hira": "に ねんざか",
+    "name:ja-Latn": "Ninen-zaka",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "wikidata": "Q80622906",
+    "wikimedia_commons": "Category:Ninen-zaka",
+    "wikipedia": "en:Ninenzaka"
+  }
+},
+{
+  "type": "way",
+  "id": 98115917,
+  "center": {
+    "lat": 35.0395853,
+    "lon": 135.7295062
+  },
+  "tags": {
+    "addr:block_number": "1",
+    "addr:city": "京都市",
+    "addr:country": "JP",
+    "addr:postcode": "603-8361",
+    "addr:province": "京都府",
+    "addr:quarter": "金閣寺町",
+    "addr:suburb": "北区",
+    "alt_name:de": "Rehgarten-Tempel",
+    "alt_name:en": "Golden Pavilion Temple",
+    "alt_name:fr": "Temple du Pavillon d’or",
+    "amenity": "place_of_worship",
+    "charge:adult": "500 JPY",
+    "charge:child": "300 JPY",
+    "contact:instagram": "rokuonji_kinkakuji",
+    "contact:tripadvisor": "321400",
+    "contact:website": "https://www.shokoku-ji.jp/kinkakuji/",
+    "denomination": "rinzai",
+    "denomination:ja": "臨済宗",
+    "fee": "yes",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:since": "1994",
+    "historic": "heritage",
+    "landuse": "religious",
+    "name": "金閣寺",
+    "name:de": "Goldener-Pavillon-Tempel (Kinkaku-ji)",
+    "name:en": "Kinkaku-ji",
+    "name:es": "Kinkaku-ji",
+    "name:fr": "Kinkaku-ji",
+    "name:he": "המקדש המוזהב",
+    "name:ja-Hira": "きんかくじ",
+    "name:ja-Latn": "Kinkaku-ji",
+    "name:ko": "금각사",
+    "name:pl": "Złoty Pawilon",
+    "name:ru": "Кинкаку-дзи",
+    "name:th": "วัดทอง",
+    "name:uk": "Монастир Кінкаку",
+    "name:vi": "Kinkakuji",
+    "name:zh": "鹿苑寺",
+    "nickname": "北山殿;北山第",
+    "nickname:ja-Hira": "きたやま どの;きたやま だい",
+    "nickname:ja-Latn": "Kitayama-dono;Kitayama-dai",
+    "official_name": "鹿苑寺",
+    "official_name:de": "Rokuon-ji",
+    "official_name:en": "Rokuon-ji",
+    "official_name:fr": "Temple Rokuon",
+    "official_name:ja-Hira": "ろくおんじ",
+    "official_name:ja-Latn": "Rokuon-ji",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "ref:whc": "688-013",
+    "religion": "buddhist",
+    "start_date": "1397",
+    "whc:criteria": "(ii),(iv)",
+    "whc:inscription_date": "1994",
+    "wikidata": "Q270983",
+    "wikimedia_commons": "Category:Kinkaku-ji",
+    "wikipedia": "ja:鹿苑寺"
+  }
+},
+{
+  "type": "way",
+  "id": 105449679,
+  "center": {
+    "lat": 34.9951889,
+    "lon": 135.7830315
+  },
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "茶わん坂",
+    "name:en": "Slope of a tea-ceremony room",
+    "name:fr": "Pente de la salle de cérémonie du thé",
+    "name:ja-Hira": "ちゃわんざか",
+    "name:ja-Latn": "Chawan-zaka"
+  }
+},
+{
+  "type": "way",
+  "id": 105449717,
+  "center": {
+    "lat": 34.9949919,
+    "lon": 135.7829694
+  },
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "茶わん坂",
+    "name:en": "Slope of a tea-ceremony room",
+    "name:fr": "Pente de la salle de cérémonie du thé",
+    "name:ja-Hira": "ちゃわんざか",
+    "name:ja-Latn": "Chawan-zaka"
+  }
+},
+{
+  "type": "way",
+  "id": 159817560,
+  "center": {
+    "lat": 35.0385310,
+    "lon": 135.7327486
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "金閣寺",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 179116810,
+  "center": {
+    "lat": 34.9963416,
+    "lon": 135.7808762
+  },
+  "tags": {
+    "alt_name": "三年坂",
+    "alt_name:en": "Three-year Slope",
+    "alt_name:fr": "Pente de Trois Ans",
+    "alt_name:ja-Hira": "さん ねんざか",
+    "alt_name:ja-Latn": "Sannen-zaka",
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "down",
+    "lit": "yes",
+    "name": "産寧坂",
+    "name:en": "Three-year Slope",
+    "name:fr": "Pente de Trois Ans",
+    "name:ja-Hira": "さんねいざか",
+    "name:ja-Latn": "Sannei-zaka",
+    "ramp": "no",
+    "step_count": "46",
+    "surface": "paving_stones",
+    "tactile_paving": "no",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "width": "4",
+    "wikidata": "Q11574990",
+    "wikimedia_commons": "Category:Sannei-zaka",
+    "wikipedia": "ja:産寧坂"
+  }
+},
+{
+  "type": "way",
+  "id": 188344425,
+  "center": {
+    "lat": 35.0363343,
+    "lon": 135.7283223
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "市立金閣小学校",
+    "note": "National-Land Numerical Information (Public Facility) 2006, MLIT Japan",
+    "note:ja": "国土数値情報（公共施設データ）平成19年　国土交通省",
+    "source": "KSJ2",
+    "source_ref": "http://nlftp.mlit.go.jp/ksj/jpgis/datalist/KsjTmplt-P02-v2_0.html",
+    "wikidata": "Q97948602"
+  }
+},
+{
+  "type": "way",
+  "id": 191042141,
+  "center": {
+    "lat": 34.9951285,
+    "lon": 135.7803345
+  },
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "茶わん坂",
+    "name:en": "Chawan-zaka",
+    "name:ja": "茶わん坂",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 328903218,
+  "center": {
+    "lat": 35.0034854,
+    "lon": 135.7783870
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "contact:facebook": "kyotogionyasakasan",
+    "contact:fax": "+81 75-531-1126",
+    "contact:instagram": "kyotogionyasaka",
+    "contact:phone": "+81 75-561-6155",
+    "contact:tripadvisor": "1174912",
+    "contact:website": "https://www.yasaka-jinja.or.jp/",
+    "contact:youtube": "UCvd9mAIrz7_QZXwL_8dZHwQ",
+    "fee": "no",
+    "landuse": "religious",
+    "name": "八坂神社",
+    "name:en": "Yasaka Shrine",
+    "name:fr": "Sanctuaire de Yasaka",
+    "name:ja-Hira": "やさかじんじゃ",
+    "name:ja-Latn": "Yasaka-jinja",
+    "name:ko": "아사카 신사",
+    "name:zh": "八坂神社",
+    "old_name": "祇園神社;祇園社;祇園感神院",
+    "old_name:ja-Hira": "ぎおんじんじゃ;ぎおんしゃ;ぎおんかんしんいん",
+    "old_name:ja-Latn": "Gion-jinja;Gion-sha;Gion Kanshin-in",
+    "opening_hours": "24/7",
+    "religion": "shinto",
+    "start_date": "656",
+    "wheelchair": "yes",
+    "wikidata": "Q692714",
+    "wikimedia_commons": "Category:Yasaka-jinja (Kyoto)",
+    "wikipedia": "ja:八坂神社"
+  }
+},
+{
+  "type": "way",
+  "id": 332883349,
+  "center": {
+    "lat": 34.8894972,
+    "lon": 135.8075436
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "charge:adult": "700 JPY",
+    "charge:child": "400 JPY;300 JPY",
+    "contact:facebook": "byodoin.official",
+    "contact:fax": "+81 774-20-6607",
+    "contact:instagram": "byodoin_temple_official",
+    "contact:phone": "+81 774-21-2861",
+    "contact:tripadvisor": "592034",
+    "contact:website": "https://www.byodoin.or.jp/",
+    "denomination": "jodo;tendai",
+    "fee": "yes",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "heritage",
+    "landuse": "religious",
+    "name": "平等院",
+    "name:en": "Byōdō-in",
+    "name:fr": "Byōdō-in",
+    "name:ja-Hira": "びょうどういん",
+    "name:ja-Latn": "Byōdō-in",
+    "name:ru": "Бёдоин",
+    "name:zh": "平等院",
+    "opening_hours": "Mo-Su 08:45-17:30",
+    "ref:whc": "688-008",
+    "religion": "buddhist",
+    "source": "Bing",
+    "start_date": "1052",
+    "whc:criteria": "(ii),(iv)",
+    "whc:inscription_date": "1994",
+    "wheelchair": "limited",
+    "wikidata": "Q61094",
+    "wikimedia_commons": "Category:Byōdō-in",
+    "wikipedia": "ja:平等院"
+  }
+},
+{
+  "type": "way",
+  "id": 347478918,
+  "center": {
+    "lat": 35.0400374,
+    "lon": 135.7286342
+  },
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "split_rail",
+    "name": "金閣寺垣",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 347478919,
+  "center": {
+    "lat": 35.0400468,
+    "lon": 135.7286158
+  },
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "split_rail",
+    "name": "金閣寺垣",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 409367262,
+  "center": {
+    "lat": 34.9952762,
+    "lon": 135.7784092
+  },
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "unclassified",
+    "lanes": "2",
+    "maxspeed": "30",
+    "name": "五条坂",
+    "name:en": "Gojōzaka",
+    "name:fr": "Gojōzaka",
+    "name:ja-Hira": "ごじょうざか",
+    "name:ja-Latn": "Gojō-zaka",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "no",
+    "source": "Bing",
+    "surface": "asphalt",
+    "wikidata": "Q11372483",
+    "wikimedia_commons": "Category:Gojō-zaka",
+    "wikipedia": "ja:五条坂"
+  }
+},
+{
+  "type": "way",
+  "id": 409723494,
+  "center": {
+    "lat": 35.0161665,
+    "lon": 135.6746179
+  },
+  "tags": {
+    "addr:full": "〒616-8385 京都府京都市右京区嵯峨天龍寺芒ノ馬場町68",
+    "alt_name:fr": "Temple du dragon céleste",
+    "amenity": "place_of_worship",
+    "charge:adult": "500 JPY",
+    "charge:child": "500 JPY;300 JPY;0 JPY",
+    "contact:fax": "+81 75-864-2424",
+    "contact:instagram": "heavenly_dragon.temple",
+    "contact:phone": "+81 75-881-1235",
+    "contact:tripadvisor": "1386106",
+    "contact:twitter": "tenryu_ji",
+    "contact:website": "https://www.tenryuji.com/",
+    "denomination": "rinzai",
+    "denomination:ja": "臨済宗",
+    "fee": "yes",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "heritage",
+    "name": "天龍寺",
+    "name:en": "Tenryū Temple",
+    "name:fr": "Temple Tenryū",
+    "name:ja-Hira": "てんりゅうじ",
+    "name:ja-Latn": "Tenryū-ji",
+    "name:ru": "Тэнрюдзи",
+    "opening_hours": "Mo-Su 08:30-17:00",
+    "ref:whc": "688-012",
+    "religion": "buddhist",
+    "source": "Bing, Survey",
+    "start_date": "1345",
+    "whc:criteria": "(ii),(iv)",
+    "whc:inscription_date": "1994",
+    "wikidata": "Q1759226",
+    "wikimedia_commons": "Category:Tenryū-ji (Kyoto)",
+    "wikipedia": "ja:天龍寺"
+  }
+},
+{
+  "type": "way",
+  "id": 526198271,
+  "center": {
+    "lat": 34.9974725,
+    "lon": 135.7809338
+  },
+  "tags": {
+    "alt_name": "三年坂",
+    "alt_name:en": "Three-year Slope",
+    "alt_name:fr": "Pente de Trois Ans",
+    "alt_name:ja-Hira": "さん ねんざか",
+    "alt_name:ja-Latn": "Sannen-zaka",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "産寧坂",
+    "name:en": "Three-year Slope",
+    "name:fr": "Pente de Trois Ans",
+    "name:ja-Hira": "さんねいざか",
+    "name:ja-Latn": "Sannei-zaka",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "wikidata": "Q11574990",
+    "wikimedia_commons": "Category:Sannei-zaka",
+    "wikipedia": "ja:産寧坂"
+  }
+},
+{
+  "type": "way",
+  "id": 550360170,
+  "center": {
+    "lat": 34.9980100,
+    "lon": 135.7808091
+  },
+  "tags": {
+    "alt_name": "二年坂",
+    "alt_name:en": "Two-year Slope",
+    "alt_name:fr": "Pente de Deux Ans",
+    "alt_name:ja-Hira": "に ねんざか",
+    "alt_name:ja-Latn": "Ninen-zaka",
+    "highway": "pedestrian",
+    "name": "二寧坂",
+    "name:en": "Two-year Slope",
+    "name:fr": "Pente de Deux Ans",
+    "name:ja-Hira": "に ねんざか",
+    "name:ja-Latn": "Ninen-zaka",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "wikidata": "Q80622906",
+    "wikimedia_commons": "Category:Ninen-zaka",
+    "wikipedia": "en:Ninenzaka"
+  }
+},
+{
+  "type": "way",
+  "id": 573208493,
+  "center": {
+    "lat": 34.9950799,
+    "lon": 135.7828815
+  },
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "茶わん坂",
+    "name:en": "Slope of a tea-ceremony room",
+    "name:fr": "Pente de la salle de cérémonie du thé",
+    "name:ja-Hira": "ちゃわんざか",
+    "name:ja-Latn": "Chawan-zaka"
+  }
+},
+{
+  "type": "way",
+  "id": 1251544286,
+  "center": {
+    "lat": 34.9961937,
+    "lon": 135.7807994
+  },
+  "tags": {
+    "alt_name": "三年坂",
+    "alt_name:en": "Three-year Slope",
+    "alt_name:fr": "Pente de Trois Ans",
+    "alt_name:ja-Hira": "さん ねんざか",
+    "alt_name:ja-Latn": "Sannen-zaka",
+    "highway": "pedestrian",
+    "name": "産寧坂",
+    "name:en": "Three-year Slope",
+    "name:fr": "Pente de Trois Ans",
+    "name:ja-Hira": "さんねいざか",
+    "name:ja-Latn": "Sannei-zaka",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "wikidata": "Q11574990",
+    "wikimedia_commons": "Category:Sannei-zaka",
+    "wikipedia": "ja:産寧坂"
+  }
+},
+{
+  "type": "way",
+  "id": 1491152444,
+  "center": {
+    "lat": 34.9988974,
+    "lon": 135.7807669
+  },
+  "tags": {
+    "alt_name": "二年坂",
+    "alt_name:en": "Two-year Slope",
+    "alt_name:fr": "Pente de Deux Ans",
+    "alt_name:ja-Hira": "に ねんざか",
+    "alt_name:ja-Latn": "Ninen-zaka",
+    "highway": "service",
+    "lit": "yes",
+    "name": "二寧坂",
+    "name:en": "Two-year Slope",
+    "name:fr": "Pente de Deux Ans",
+    "name:ja-Hira": "に ねんざか",
+    "name:ja-Latn": "Ninen-zaka",
+    "smoothness": "good",
+    "wikidata": "Q80622906",
+    "wikimedia_commons": "Category:Ninen-zaka",
+    "wikipedia": "en:Ninenzaka"
+  }
+},
+{
+  "type": "way",
+  "id": 1569088146,
+  "center": {
+    "lat": 34.9965654,
+    "lon": 135.7809817
+  },
+  "tags": {
+    "alt_name": "三年坂",
+    "alt_name:en": "Three-year Slope",
+    "alt_name:fr": "Pente de Trois Ans",
+    "alt_name:ja-Hira": "さん ねんざか",
+    "alt_name:ja-Latn": "Sannen-zaka",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "産寧坂",
+    "name:en": "Three-year Slope",
+    "name:fr": "Pente de Trois Ans",
+    "name:ja-Hira": "さんねいざか",
+    "name:ja-Latn": "Sannei-zaka",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "wikidata": "Q11574990",
+    "wikimedia_commons": "Category:Sannei-zaka",
+    "wikipedia": "ja:産寧坂"
+  }
+},
+{
+  "type": "way",
+  "id": 1569088147,
+  "center": {
+    "lat": 34.9968021,
+    "lon": 135.7810235
+  },
+  "tags": {
+    "alt_name": "三年坂",
+    "alt_name:en": "Three-year Slope",
+    "alt_name:fr": "Pente de Trois Ans",
+    "alt_name:ja-Hira": "さん ねんざか",
+    "alt_name:ja-Latn": "Sannen-zaka",
+    "highway": "residential",
+    "lit": "yes",
+    "name": "産寧坂",
+    "name:en": "Three-year Slope",
+    "name:fr": "Pente de Trois Ans",
+    "name:ja-Hira": "さんねいざか",
+    "name:ja-Latn": "Sannei-zaka",
+    "smoothness": "good",
+    "surface": "paving_stones",
+    "wikidata": "Q11574990",
+    "wikimedia_commons": "Category:Sannei-zaka",
+    "wikipedia": "ja:産寧坂"
+  }
+},
+{
+  "type": "way",
+  "id": 1569088149,
+  "center": {
+    "lat": 34.9991647,
+    "lon": 135.7807112
+  },
+  "tags": {
+    "alt_name": "二年坂",
+    "alt_name:en": "Two-year Slope",
+    "alt_name:fr": "Pente de Deux Ans",
+    "alt_name:ja-Hira": "に ねんざか",
+    "alt_name:ja-Latn": "Ninen-zaka",
+    "highway": "service",
+    "lit": "yes",
+    "name": "二寧坂",
+    "name:en": "Two-year Slope",
+    "name:fr": "Pente de Deux Ans",
+    "name:ja-Hira": "に ねんざか",
+    "name:ja-Latn": "Ninen-zaka",
+    "smoothness": "good",
+    "wikidata": "Q80622906",
+    "wikimedia_commons": "Category:Ninen-zaka",
+    "wikipedia": "en:Ninenzaka"
+  }
+},
+{
+  "type": "relation",
+  "id": 21606102,
+  "center": {
+    "lat": 35.0400000,
+    "lon": 135.7355529
+  },
+  "tags": {
+    "name": "京都市道 金閣寺経6号線",
+    "ref": "0113007",
+    "route": "road",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 21606103,
+  "center": {
+    "lat": 35.0406664,
+    "lon": 135.7364828
+  },
+  "tags": {
+    "name": "京都市道 金閣寺経9号線",
+    "ref": "0113010",
+    "route": "road",
+    "type": "route"
+  }
+}
+
+  ]
+}

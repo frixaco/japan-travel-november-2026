@@ -1,0 +1,60 @@
+# Tue 10 Nov — Shinjuku Gyoen at opening · Shinjuku & Roppongi shopping · teamLab Borderless · Akihabara evening
+from kit import L, S
+
+DAY = dict(
+    id="d3", date="2026-11-10", region="tokyo", sleep="hotel_tokyo",
+    title="Shinjuku Gyoen · Shinjuku & Roppongi shopping · teamLab · Akihabara",
+    summary="Shinjuku Gyoen at the 09:00 opening, then one walk through Shinjuku-sanchome: the Uniqlo flagship first (open from 10:00), BEAMS JAPAN for gifts and a cap, Kinokuniya for the Fate/strange Fake light novels, lunch, GU and Public Tokyo. The Oedo line to Roppongi Hills for Onitsuka Tiger, teamLab Borderless at 16:30 and dinner after, then Animate and Yodobashi Akiba near the hotel for the last shopping.",
+    todo=[
+        "Fuji tour tomorrow: check Gmail AND the spam folder for the supplier's travel-info email (sent 1 day before). Problem? Use the supplier contact in the confirmation email.",
+        "Light rain this morning: tenki.jp (checked 9 Nov, 22:00) shows drizzle 06:00–12:00 (0.1–0.2 mm/h, 60%), cloudy and dry from ~12:00, 10–13°C. Take an umbrella and a warm layer for the garden.",
+        "Have the teamLab Borderless e-ticket ready (Entrance Pass, Tue 10 Nov, 16:30–17:00, ticket ••••; the 2D code shows from 24 h before entry). If your plans change, the date/time can be changed on the official site (up to 3 times, ≥ 2 h before entry).",
+        "Bring your passport for tax-free shopping (¥5,000+ in one shop on one day). Uniqlo, GU, BEAMS JAPAN, Public Tokyo, Onitsuka Tiger, Kinokuniya, Animate and Yodobashi take cards.",
+        "Before Yodobashi: check the exact iPad model (Settings → General → About) so the case fits.",
+        "Mandarake Complex (used light novels, Akihabara) closes at 20:00, before you are back tonight. It fits better on Thursday's Tokyo (easy) route, or any evening you are in Akihabara before 19:30.",
+        "Home by ~21:30 and in bed by ~22:00: tomorrow you leave the hotel at 07:15 for the Fuji tour.",
+    ],
+    items=[
+        L("train", "s_akihabara", "s_sendagaya", line="sobu_w", note="Leave ~08:30. JR Chuo-Sobu (yellow) → Sendagaya, direct", minutes=16),
+        L("walk", "s_sendagaya", "shinjuku_gyoen", note="to the Sendagaya Gate, 5 min"),
+        S("shinjuku_gyoen", "09:00", "In at opening by the Sendagaya Gate: French garden → chrysanthemum route in the Japanese garden (the show pavilions are roofed) → Kyu-Goryotei pavilion → English lawn, out by the Shinjuku Gate by ~10:40. Drizzle likely: paths may be wet, walk slowly. ¥500, Suica works at the gate.", "~1h40"),
+        S("uniqlo_shinjuku", "10:55", "Uniqlo's Shinjuku flagship first (1–3F, open from 10:00, tax-free): tops, HEATTECH thermal top, merino socks and basics. The other shops open at 11:00.", "~40m"),
+        S("beams_japan", "11:40", "B1–5F of Japanese brands, crafts and Japan-themed goods (BEAMS, BEAMS PLUS, fennica), 11:00–20:00. Gifts for Mom (tenugui handkerchiefs, furoshiki, small crafts) and a cap (try it on; Japanese sizes can be small). Next door: Disk Union Anison & Game Music Store (Shinjuku 3-31-4, Yamada Bldg 1F; weekdays 12:00–20:00, official) for new and used anime CDs: the best place for the older Made in Abyss soundtracks and the rare film-concert live CD (codes in Sun 8 to-dos).", "~50m"),
+        S("kinokuniya", "12:35", "Kinokuniya Main Store, 5 min north of BEAMS JAPAN (10:00–21:00): Japanese light novels and manga on 8F. Look for the Fate/strange Fake series (Dengeki Bunko, Ryohgo Narita; vol. 1 $4.87 (¥770); stock unverified, ask staff: 'Fate/strange Fake arimasu ka?'). The English edition is at Books Kinokuniya Tokyo (Takashimaya Times Square 6F, 10:30–19:30), ~10 min south. Then lunch near Shinjuku-sanchome (~13:10).", "~30m + lunch"),
+        S("gu_shinjuku", "14:00", "GU (Uniqlo's cheaper sister brand), Flags 7–8F, 11:00–21:00: trend tops at low prices.", "~20m"),
+        S("public_tokyo", "14:25", "PUBLIC TOKYO MENS, Lumine 2 3F (by JR Shinjuku), 11:00–21:00: simple made-in-Japan clothes.", "~20m"),
+        L("walk", "public_tokyo", "s_shinjuku_oedo", note="~10 min to the Oedo line platforms (they are deep; follow the magenta 大江戸線 signs)"),
+        L("train", "s_shinjuku_oedo", "s_roppongi", line="oedo", note="Toei Oedo line → Roppongi, direct, 9 min (exit 3 → Roppongi Hills)", minutes=9),
+        S("onitsuka_roppongi", "15:05", "Onitsuka Tiger, Roppongi Hills Metro Hat B1F (by the Hibiya line exit), 11:00–20:00: Mexico 66 sneakers.", "~25m"),
+        L("train", "s_roppongi", "s_kamiyacho", line="hibiya", note="Hibiya line → Kamiyacho, 1 stop (exit 5 → Azabudai Hills). ~45 min spare: sit in a café or on a bench before teamLab", minutes=2),
+        S("teamlab", "16:30", "Timed ticket (Entrance Pass, Tue 10 Nov, 16:30 slot; enter any time in the slot). Open until 21:00 today (last entry 20:00). Wander with no set route; ~2–2.5 h is enough.", "~2h30"),
+        S("parlor_yazawa", "19:00", "Dinner, pick one; all are within ~5 min (details: tap this stop → Eat nearby). In Azabudai Hills: (1) Parlor Yazawa, wagyu hamburg plate (Garden Plaza C B1; last order 19:30, cashless; you had it on Mon 9). (2) Menson RAGE ramen (Garden Plaza D B1; to 22:00, cards only). (3) Yakitori snack: Azabudai Torishiki takeout counter (Garden Plaza C B1, market), skewers $2.50–3.75 (¥390–591), last batch grilled 19:00–20:00. Go straight there from teamLab at ~19:00 (the queue forms fast) and eat at the market's public tables. (4) Kameido Gyoza, next to it in the market: gyoza only since 1953, 6 pcs $3.13 (¥495), 5-seat counter, last order 19:30. (3) + (4) together make a cheap dinner. Near Kamiyacho Station, on the way to the Hibiya line: (5) sit-down yakitori at Omitchan Kamiyacho (B1F, 1 min from the station, 17:00–23:00, ~$13–19 (¥2,000–3,000); izakaya, so order oolong tea). (6) Late backups: Kinsasori tantanmen (to 22:00) or Ganso Aburado abura soba (to 23:00, at exit 4b).", "~45m"),
+        L("train", "s_kamiyacho", "s_akihabara_hibiya", line="hibiya", note="Hibiya line → Akihabara, direct (~19:50 → ~20:05)", minutes=20),
+        S("animate_akiba", "20:10", "Backup for the light novels if Kinokuniya didn't have them: Building 2 is the bookstore (new light novels 3F, older volumes 4F). Open to 21:00, so go here first.", "~35m"),
+        S("yodobashi_akiba", "20:50", "Yodobashi Akiba (09:30–22:00): iPhone case and iPad case on 1F (smartphones, Apple shop and accessories). Tax-free with your passport. Then a konbini for tomorrow's breakfast on the way to the hotel.", "~35m"),
+    ],
+    doc=["Tokyo — from Super Hotel (door to door, approximate)", "Taxis & paying"],
+    info=dict(
+        weather={
+            "high_c": 13,
+            "low_c": 10,
+            "rain_note": "tenki.jp forecast for Shinjuku (issued 9 Nov, 22:00): light rain until about noon (60%, 0.1–0.2 mm/h), then cloudy and dry, clear in the evening (10%). High 13°C, low 10°C, north-east wind 3 m/s. Colder than normal (JMA Tokyo normal for Nov 10: high 17.8°C, low 9.9°C).",
+            "source": "https://tenki.jp/forecast/3/16/4410/13104/3hours.html",
+        },
+        sun="",
+        foliage="Shinjuku Gyoen has a Weathernews forecast peak from ~Dec 6, so on Nov 10 expect mostly green maples with the first yellow and red patches; the draw is the garden itself and the chrysanthemum show (Nov 1–15).",
+        bookings=[
+            {"what": "teamLab Borderless Entrance Pass, Tue 10 Nov, 16:30 slot", "when_to_book": "Now (on sale). Checked Nov 2: all four days Nov 9–12 open; price band ¥3,400–5,800 by date", "how": "https://borderless-azabudai.ticket.teamlab.art/ → 10 Nov → エントランスパス → 16:30 → 大人 ×1", "status_hint": "✅ Booked Nov 3: ticket ••••, 1 adult, ¥5,200 (official site). No refunds; date/time changeable up to 3 times on the official site. Moved from Mon 9 to Tue 10 (Nov 3): Tue is the rain day, teamLab is indoors"},
+        ],
+        hours_check=[
+            "Shinjuku Gyoen: 09:00–16:30 (Oct 1–Mar 14), last entry 16:00; ¥500. Open Tuesdays (closed Mondays). Chrysanthemum Exhibition Nov 1–15, 2026 (official fng.or.jp / env.go.jp).",
+            "Shops (official sites, checked Nov 3): Uniqlo Shinjuku Main Store 10:00–22:00, tax-free; BEAMS JAPAN 11:00–20:00 (irregular holidays); GU Shinjuku Flags 11:00–21:00; PUBLIC TOKYO MENS Shinjuku (Lumine 2 3F) 11:00–21:00; Onitsuka Tiger Roppongi Hills 11:00–20:00. So Uniqlo is the only one open before 11:00.",
+            "Kinokuniya Main Store (8F manga and light novels) 10:00–21:00; the English store Books Kinokuniya Tokyo (Takashimaya Times Square 6F) 10:30–19:30.",
+            "teamLab Borderless: 08:30–21:00 on Tue 10 Nov (not a 22:00 day), last entry 20:00. Closed only Tue Nov 24 in November.",
+            "Parlor Yazawa (Azabudai Hills Market, Garden Plaza C B1): eat-in 11:00–15:00 and 17:00–20:00, L.O. 19:30, no reservations. Menson RAGE ramen 11:00–22:00, cards only.",
+            "Animate Akihabara Buildings 1 and 2: 10:00–21:00 daily (official). Yodobashi Akiba: 09:30–22:00 daily, phones and Apple accessories on 1F (official yodobashi-akiba.com, checked 9 Nov). Mandarake Complex: 12:00–20:00, so it is closed when you get back.",
+        ],
+        cash="$20 (¥3,000): lunch ~¥1,000–1,500, Shinjuku Gyoen ¥500. All shops, teamLab, Parlor Yazawa, Animate, Yodobashi and Suica take cards.",
+        rain_plan="The rain is light and should end by ~12:00. If it is heavier at 09:00, keep Shinjuku Gyoen short (the chrysanthemum pavilions are roofed, the greenhouse is indoors 09:30–16:00) and go to Uniqlo at 10:00. Everything after the garden is indoors or in covered malls.",
+    ),
+)

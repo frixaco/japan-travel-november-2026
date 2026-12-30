@@ -1,0 +1,29 @@
+{
+	admin off
+}
+
+:{$PORT:8080} {
+	root * {$SITE_ROOT:/srv}
+	header {
+		X-Robots-Tag "noindex, nofollow"
+		Referrer-Policy no-referrer
+	}
+
+	@compressible not path *.pmtiles
+	encode @compressible zstd gzip
+
+	header /img/* Cache-Control "public, max-age=604800"
+	header /map/* Cache-Control "public, max-age=2592000"
+	header /vendor/* Cache-Control "public, max-age=2592000"
+	header /tiles/* Cache-Control "public, max-age=31536000, immutable"
+	@shell path / /index.html /sw.js /data.js /app.js /cards.js /style.css /manifest.webmanifest
+	header @shell Cache-Control "no-cache"
+
+	# Serve only the static app, even when SITE_ROOT points at the source tree.
+	@assets path /img/* /map/* /vendor/* /tiles/* /icons/*
+	route {
+		file_server @shell
+		file_server @assets
+		respond 404
+	}
+}

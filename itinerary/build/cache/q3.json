@@ -1,0 +1,95 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-17T16:31:31Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 11102876,
+  "tags": {
+    "colour": "#5BA094",
+    "from": "中書島",
+    "from:ja-Latn": "Chushojima",
+    "name": "京阪宇治線 (中書島=>宇治)",
+    "name:en": "Keihan Uji Line (Chushojima => Uji)",
+    "name:ja": "京阪宇治線 (中書島=>宇治)",
+    "network": "京阪線",
+    "operator": "京阪電気鉄道",
+    "operator:en": "Keihan Electric Railway",
+    "public_transport:version": "2",
+    "ref": "KH",
+    "route": "train",
+    "to": "宇治",
+    "to:ja-Latn": "Uji",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11940245,
+  "tags": {
+    "colour": "#5BA094",
+    "from": "宇治",
+    "from:ja-Latn": "Uji",
+    "name": "京阪宇治線 (宇治 => 中書島)",
+    "name:en": "Keihan Uji Line (Uji => Chushojima)",
+    "name:ja": "京阪宇治線 (宇治 => 中書島)",
+    "network": "京阪線",
+    "operator": "京阪電気鉄道",
+    "public_transport:version": "2",
+    "ref": "KH",
+    "route": "train",
+    "to": "中書島",
+    "to:ja-Latn": "Chushojima",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11981442,
+  "tags": {
+    "colour": "#5BA094",
+    "from": "私市",
+    "name": "京阪電気鉄道交野線",
+    "name:en": "Keihan Katano Line",
+    "name:ja": "京阪電気鉄道交野線 (私市=>枚方市)",
+    "network": "京阪線",
+    "operator": "京阪電気鉄道",
+    "operator:en": "Keihan Electric Railway",
+    "operator:ja": "京阪電気鉄道",
+    "public_transport:version": "2",
+    "ref": "KH",
+    "route": "train",
+    "to": "枚方市",
+    "type": "route",
+    "wikidata": "Q126015",
+    "wikipedia": "ja:京阪交野線"
+  }
+},
+{
+  "type": "relation",
+  "id": 11981443,
+  "tags": {
+    "colour": "#5BA094",
+    "from": "枚方市",
+    "name": "京阪電気鉄道交野線",
+    "name:en": "Keihan Katano Line",
+    "name:ja": "京阪電気鉄道交野線 (枚方市=>私市)",
+    "network": "京阪線",
+    "operator": "京阪電気鉄道",
+    "operator:en": "Keihan Electric Railway",
+    "operator:ja": "京阪電気鉄道",
+    "public_transport:version": "2",
+    "ref": "KH",
+    "route": "train",
+    "to": "私市",
+    "type": "route"
+  }
+}
+
+  ]
+}

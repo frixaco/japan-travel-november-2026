@@ -1,0 +1,92 @@
+{
+  "bamboo": {
+    "file": "img/bamboo.jpg",
+    "title": "File:Arashiyama - Bamboo Forest, Kyoto, Japan10.jpg",
+    "author": "dconvertini",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arashiyama_-_Bamboo_Forest,_Kyoto,_Japan10.jpg",
+    "autumn": false,
+    "note": "Sagano bamboo path with fences between tall bamboo"
+  },
+  "tenryuji": {
+    "file": "img/tenryuji.jpg",
+    "title": "File:Tenryuji Temple, Kyoto City; November 2013 (11).jpg",
+    "author": "chee.hong",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenryuji_Temple,_Kyoto_City;_November_2013_(11).jpg",
+    "autumn": true,
+    "note": "Sogenchi pond and abbot's hall with autumn maples"
+  },
+  "togetsukyo": {
+    "file": "img/togetsukyo.jpg",
+    "title": "File:Sagatenryuji Tsukurimichicho, Ukyo Ward, Kyoto, Kyoto Prefecture 616-8384, Japan - panoramio.jpg",
+    "author": "Fumihiko Ueno",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sagatenryuji_Tsukurimichicho,_Ukyo_Ward,_Kyoto,_Kyoto_Prefecture_616-8384,_Japan_-_panoramio.jpg",
+    "autumn": true,
+    "note": "Togetsukyo Bridge over the river, autumn-coloured Arashiyama hills"
+  },
+  "ryoanji": {
+    "file": "img/ryoanji.jpg",
+    "title": "File:Ryoanji rock garden, 2008.jpg",
+    "author": "Tomi Mäkitalo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ryoanji_rock_garden,_2008.jpg",
+    "autumn": false,
+    "note": "Ryoan-ji rock garden seen from the veranda, raked gravel and the long earthen wall"
+  },
+  "kinkakuji": {
+    "file": "img/kinkakuji.jpg",
+    "title": "File:Kinkaku-ji in November 2016 -03.jpg",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji_in_November_2016_-03.jpg",
+    "autumn": true,
+    "note": "Golden Pavilion across Kyoko-chi pond, framed by red maples"
+  },
+  "byodoin": {
+    "file": "img/byodoin.jpg",
+    "title": "File:Byodoin Uji Kyoto02n4290.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Byodoin_Uji_Kyoto02n4290.jpg",
+    "autumn": true,
+    "note": "Phoenix Hall wing, red bridge over Aji pond, autumn maples"
+  },
+  "uji": {
+    "file": "img/uji.jpg",
+    "title": "File:Tōgawa Uji, Uji-shi, Kyōto-fu 611-0021, Japan - panoramio (1).jpg",
+    "author": "Nagono",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C5%8Dgawa_Uji,_Uji-shi,_Ky%C5%8Dto-fu_611-0021,_Japan_-_panoramio_(1).jpg",
+    "autumn": false,
+    "note": "Uji River, red footbridge to the islands, wooded hills"
+  },
+  "nishiki": {
+    "file": "img/nishiki.jpg",
+    "title": "File:Nishiki Ichiba by pokpok313 in Kyoto.jpg",
+    "author": "pokpok313",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_pokpok313_in_Kyoto.jpg",
+    "autumn": false,
+    "note": "Covered Nishiki Market arcade lined with shops and hanging banners"
+  },
+  "kix": {
+    "file": "img/kix.jpg",
+    "title": "File:Kansai Airport Terminal 1 Departure 2025.JPG",
+    "author": "Fotointheworld",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_Terminal_1_Departure_2025.JPG",
+    "autumn": false,
+    "note": "Terminal 1 check-in hall under the curved steel roof"
+  },
+  "incheon": {
+    "file": "img/incheon.jpg",
+    "title": "File:Incheon International Airport Terminal 1 Departure.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg",
+    "autumn": false,
+    "note": "Terminal 1 departure hall with its arched steel-and-glass roof"
+  }
+}

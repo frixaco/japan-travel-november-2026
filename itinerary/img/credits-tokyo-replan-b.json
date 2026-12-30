@@ -1,0 +1,47 @@
+{
+  "koenji": {
+    "file": "img/koenji.jpg",
+    "title": "File:Koenji pal 2019.jpg",
+    "author": "Suikotei",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Koenji_pal_2019.jpg",
+    "autumn": false,
+    "note": "Entrance of the covered Koenji Pal shopping arcade"
+  },
+  "kiyosumi_garden": {
+    "file": "img/kiyosumi_garden.jpg",
+    "title": "File:Kiyosumi Gardens in Autumn (4137680245).jpg",
+    "author": "Jacob Ehnmark from Tokyo",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyosumi_Gardens_in_Autumn_(4137680245).jpg",
+    "autumn": true,
+    "note": "Big pond with autumn maples reflected, late November"
+  },
+  "kiyosumi_streets": {
+    "file": "img/kiyosumi_streets.jpg",
+    "title": "File:Artpara Fukagawa in Shiryoukan street 01.jpg",
+    "author": "番記者",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Artpara_Fukagawa_in_Shiryoukan_street_01.jpg",
+    "autumn": true,
+    "note": "Fukagawa Shiryokan-dori: tree-lined low-rise street, art-fair panel (Nov 2020)"
+  },
+  "tower_records": {
+    "file": "img/tower_records.jpg",
+    "title": "File:Tower Records.jpg",
+    "author": "bfishadow",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Records.jpg",
+    "autumn": false,
+    "note": "Yellow-red Tower Records Shibuya entrance on the street"
+  },
+  "hirano_beach": {
+    "file": "img/hirano_beach.jpg",
+    "title": "File:Yamanakako - Yamanaka6757.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yamanakako_-_Yamanaka6757.jpg",
+    "autumn": true,
+    "note": "Mt Fuji across Lake Yamanaka from the shore, autumn colours"
+  }
+}

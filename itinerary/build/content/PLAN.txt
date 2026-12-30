@@ -1,0 +1,219 @@
+
+## d0 Sat 2026-11-07 — Fly out [journey]
+Tashkent 22:50 → Beijing Daxing (stay airside) → Haneda T3 14:05 next day.
+  22:50  STOP tas = Tashkent (TAS) — CZ6028, seat ••A. Be at the airport ~19:50.
+         FLIGHT Tashkent (TAS) → Beijing Daxing (PKX)  CZ6028 335 min
+  07:25  STOP pkx = Beijing Daxing (PKX) — Transfer airside (single ticket). CZ647 at 09:45, seat ••K.
+         FLIGHT Beijing Daxing (PKX) → Haneda Airport T3  CZ647 200 min
+
+## d1 Sun 2026-11-08 — Arrive Tokyo · Akihabara at night [tokyo]
+Land 14:05, monorail + JR to the hotel, then a first walk through Akihabara.
+  14:05  STOP hnd = Haneda Airport T3 — Immigration + 2 bags ≈ 1h. Get Suica on the phone. 
+         WALK Haneda Airport T3 → Haneda Airport T3 (Monorail)   5 min
+         TRAIN Haneda Airport T3 (Monorail) → Monorail Hamamatsucho line=monorail Tokyo Monorail → Hamamatsucho 18 min
+         WALK Monorail Hamamatsucho → Hamamatsucho (JR)   4 min
+         TRAIN Hamamatsucho (JR) → Akihabara (JR) line=keihin_n JR Keihin-Tohoku, 5 stops 10 min
+         WALK Akihabara (JR) → Super Hotel Premier Akihabara   
+  16:30  STOP hotel_tokyo = Super Hotel Premier Akihabara — Check in (until 24:00). Hot-spring bath, free welcome bar 17–22. [5 nights]
+         WALK Super Hotel Premier Akihabara → Akihabara Radio Kaikan   
+  18:30  STOP radio_kaikan = Akihabara Radio Kaikan — 10 floors of figures, cards, merch. Closes 20:00 — start at the top floor and work down. 
+         WALK Akihabara Radio Kaikan → Akihabara Electric Town (Chuo-dori)   
+  19:30  STOP akihabara = Akihabara Electric Town (Chuo-dori) — Chuo-dori neon and arcades. Gachapon Hall closes 19:00 on Sundays — it's on tomorrow's route. 
+         WALK Akihabara Electric Town (Chuo-dori) → Don Quijote Akihabara   
+  20:30  STOP donki_akiba = Don Quijote Akihabara — Snacks, KitKats, cheap gifts (open late). 
+         WALK Don Quijote Akihabara → Super Hotel Premier Akihabara   
+
+## d2 Mon 2026-11-09 — Asakusa · Ueno · Akihabara [tokyo]
+Senso-ji early, Kappabashi knives for Dad, Ueno's ginkgo, Ameyoko, Kanda Myojin, Akihabara shops.
+         WALK Super Hotel Premier Akihabara → Kanda (Ginza line)   
+         TRAIN Kanda (Ginza line) → Asakusa (Ginza line) line=ginza_to_asakusa Ginza line → Asakusa 12 min
+         WALK Asakusa (Ginza line) → Senso-ji Temple  Kaminarimon gate → Nakamise street 
+  08:00  STOP sensoji = Senso-ji Temple — Kaminarimon → Nakamise → Hozomon → main hall, before the crowds; breakfast on the way to Kappabashi. [~1h30]
+         WALK Senso-ji Temple → Kappabashi Kitchen Street   
+  10:00  STOP kappabashi = Kappabashi Kitchen Street — Knife shops open 10:00 (Kama-asa 11:00 — do it last). Knives go in the checked bag. [~1h15]
+         WALK Kappabashi Kitchen Street → Ueno Park   
+  11:45  STOP ueno_park = Ueno Park — Shinobazu pond and the temple paths; ginkgo likely still green-gold. [~45m]
+         WALK Ueno Park → Ameyoko Market   
+  12:45  STOP ameyoko = Ameyoko Market — Street food lunch, cheap snacks. [~1h]
+         WALK Ameyoko Market → Kanda Myojin Shrine   
+  14:15  STOP kanda_myojin = Kanda Myojin Shrine — Anime-themed charms (ema). 
+         WALK Kanda Myojin Shrine → Mandarake Complex   
+  15:00  STOP mandarake = Mandarake Complex — 8 floors: used manga, doujinshi, figures. Gachapon Hall is 2 min away. [~2h]
+         WALK Mandarake Complex → Super Hotel Premier Akihabara   
+
+## d3 Tue 2026-11-10 — Shinjuku · Nakano Broadway [tokyo]
+Free Fuji-view observatory, Nakano Broadway's Mandarake maze, Kinokuniya, Omoide Yokocho at night.
+         WALK Super Hotel Premier Akihabara → Akihabara (JR)   
+         TRAIN Akihabara (JR) → Shinjuku (JR) line=sobu_w JR Chuo-Sobu (yellow) → Shinjuku, direct 17 min
+         WALK Shinjuku (JR) → Tokyo Metropolitan Govt. Building (free observatory)   
+  09:30  STOP tmg = Tokyo Metropolitan Govt. Building (free observatory) — 45F observatory, free. Fuji on clear mornings (west windows). [~45m]
+         WALK Tokyo Metropolitan Govt. Building (free observatory) → Shinjuku (JR)   
+         TRAIN Shinjuku (JR) → Nakano (JR) line=sobu_w JR Chuo/Sobu → Nakano 5 min
+         WALK Nakano (JR) → Nakano Broadway   
+  11:30  STOP nakano_broadway = Nakano Broadway — Lunch nearby; most Mandarake shops open ~12:00. [~3h]
+         WALK Nakano Broadway → Nakano (JR)   
+         TRAIN Nakano (JR) → Shinjuku (JR) line=sobu_e JR → Shinjuku 5 min
+         WALK Shinjuku (JR) → Kinokuniya Shinjuku Main Store   
+  16:00  STOP kinokuniya = Kinokuniya Shinjuku Main Store — Manga & light novels; foreign-books floor. [~1h30]
+         WALK Kinokuniya Shinjuku Main Store → Omoide Yokocho   
+  18:00  STOP omoide_yokocho = Omoide Yokocho — Yakitori alley dinner. 
+         WALK Omoide Yokocho → Shinjuku (JR)   
+         TRAIN Shinjuku (JR) → Akihabara (JR) line=sobu_e JR Chuo-Sobu → Akihabara 17 min
+         WALK Akihabara (JR) → Super Hotel Premier Akihabara   
+
+## d4 Wed 2026-11-11 — Mt Fuji day (tour) [fuji]
+Hotel pickup 07:00 → Chureito Pagoda first → Honcho street → Oshino Hakkai → Lawson → Momiji Corridor. Swap to Nov 9, 10 or 12 if the forecast is clearer.
+  07:00  STOP hotel_tokyo = Super Hotel Premier Akihabara — Pickup at the hotel (Chiyoda ward). 
+         CAR Super Hotel Premier Akihabara → Chureito Pagoda (Arakurayama Sengen Park)  Tour van via Chuo Expressway 150 min
+  09:30  STOP chureito = Chureito Pagoda (Arakurayama Sengen Park) — ~400 steps up; pagoda + Fuji + autumn leaves. [1h]
+         CAR Chureito Pagoda (Arakurayama Sengen Park) → Honcho Street & Hikawa Clock Shop view   15 min
+  10:45  STOP honcho = Honcho Street & Hikawa Clock Shop view — Fuji at the end of the street. [20m]
+         CAR Honcho Street & Hikawa Clock Shop view → Oshino Hakkai   25 min
+  11:30  STOP oshino_hakkai = Oshino Hakkai — Spring-fed ponds; lunch here (own cost). [1h30]
+         CAR Oshino Hakkai → 'Fuji Lawson' (Town Hall-mae)   30 min
+  13:30  STOP lawson = 'Fuji Lawson' (Town Hall-mae) — Fuji over the Lawson roof. [20m]
+         CAR 'Fuji Lawson' (Town Hall-mae) → Momiji Corridor (autumn leaves)   30 min
+  14:20  STOP momiji_corridor = Momiji Corridor (autumn leaves) — Maple tunnel by Lake Kawaguchi; festival Nov 7–29, stalls 09:00–19:00. Likely half-turned on Nov 11 (peak ~Nov 16). [50m]
+         CAR Momiji Corridor (autumn leaves) → Super Hotel Premier Akihabara  Back to the hotel ~18:50 (traffic) 150 min
+
+## d5 Thu 2026-11-12 — Shibuya · Harajuku [tokyo]
+Suitcase to the front desk (Yamato → Kyoto). Parco's game & anime floor, Meiji Jingu, Takeshita, @cosme, Shibuya Sky sunset.
+  08:30  STOP hotel_tokyo = Super Hotel Premier Akihabara — Hand the suitcase to the front desk for Yamato (→ Kyoto, Nov 13). 
+         WALK Super Hotel Premier Akihabara → Kanda (Ginza line)   
+         TRAIN Kanda (Ginza line) → Shibuya (Ginza line) line=ginza_to_shibuya Ginza line → Shibuya, direct 30 min
+         WALK Shibuya (Ginza line) → Shibuya Scramble Crossing   
+  09:45  STOP shibuya_crossing = Shibuya Scramble Crossing — Cross it once from every side. 
+         WALK Shibuya Scramble Crossing → Shibuya Parco (6F: Nintendo, Pokémon, Jump, Capcom)   
+  10:00  STOP shibuya_parco = Shibuya Parco (6F: Nintendo, Pokémon, Jump, Capcom) — 6F: Nintendo Tokyo, Pokémon Center, Jump Shop, Capcom. [~1h30]
+         WALK Shibuya Parco (6F: Nintendo, Pokémon, Jump, Capcom) → Meiji Jingu Shrine   
+  12:00  STOP meiji_jingu = Meiji Jingu Shrine — Forest walk to the main shrine. [~1h]
+         WALK Meiji Jingu Shrine → Takeshita Street   
+  13:30  STOP takeshita = Takeshita Street — Crêpes, kawaii shops; Kiddy Land on Omotesando nearby. 
+         WALK Takeshita Street → @cosme Tokyo (Harajuku)   
+  14:30  STOP cosme = @cosme Tokyo (Harajuku) — Japanese makeup for your sister (tax-free). [~1h]
+         WALK @cosme Tokyo (Harajuku) → Shibuya Sky (Scramble Square)   
+  16:00  STOP shibuya_sky = Shibuya Sky (Scramble Square) — Sunset ~16:35; Fuji silhouette if clear. Book a slot. [~1h30]
+         WALK Shibuya Sky (Scramble Square) → Shibuya (Ginza line)   
+         TRAIN Shibuya (Ginza line) → Kanda (Ginza line) line=ginza_to_asakusa Ginza line → Kanda 30 min
+         WALK Kanda (Ginza line) → Super Hotel Premier Akihabara   
+
+## d6 Fri 2026-11-13 — Tokyo → Kyoto · Gion at night [transfer]
+Check out by 10:00, Tokyo Station souvenirs, Shinkansen ~13:30 with seat E for Fuji, evening in Gion.
+  10:00  STOP hotel_tokyo = Super Hotel Premier Akihabara — Check out; suitcase is already on its way. 
+         WALK Super Hotel Premier Akihabara → Akihabara (JR)   
+         TRAIN Akihabara (JR) → Tokyo (JR) line=keihin_s JR → Tokyo, 2 stops 4 min
+         WALK Tokyo (JR) → Tokyo Station Marunouchi building   
+  10:45  STOP tokyo_station = Tokyo Station Marunouchi building — Red-brick Marunouchi side photo. 
+         WALK Tokyo Station Marunouchi building → Tokyo Character Street & Okashi Land   
+  11:15  STOP character_street = Tokyo Character Street & Okashi Land — Jump, Pokémon, Ghibli, Sanrio shops; Tokyo Banana, Okashi Land. [~1h30]
+         WALK Tokyo Character Street & Okashi Land → Tokyo (Shinkansen)   
+         TRAIN Tokyo (Shinkansen) → Kyoto (Shinkansen) line=shinkansen Nozomi ~13:30 → Kyoto ~15:45 · seat E (right) for Fuji ~45–60 min out 135 min
+         WALK Kyoto (Shinkansen) → Sotetsu Fresa Inn Kyoto-Hachijoguchi   
+  16:00  STOP hotel_kyoto = Sotetsu Fresa Inn Kyoto-Hachijoguchi — Check in; suitcase should be waiting. [3 nights]
+         WALK Sotetsu Fresa Inn Kyoto-Hachijoguchi → Kyoto Station (Hachijo exit)   4 min
+         TRAIN Kyoto (JR) → Tofukuji (JR) line=nara_s JR Nara line → Tofukuji 3 min
+         WALK Tofukuji (JR) → Tofukuji (Keihan)   2 min
+         TRAIN Tofukuji (Keihan) → Gion-Shijo (Keihan) line=keihan Keihan → Gion-Shijo 5 min
+         WALK Gion-Shijo (Keihan) → Gion – Hanamikoji Street   
+  17:30  STOP gion = Gion – Hanamikoji Street — Lantern-lit Hanamikoji; maybe a maiko sighting. 
+         WALK Gion – Hanamikoji Street → Yasaka Shrine   
+  18:15  STOP yasaka = Yasaka Shrine — Lit up every night. 
+         WALK Yasaka Shrine → Pontocho Alley   
+  19:00  STOP pontocho = Pontocho Alley — Dinner in the narrow alley by the Kamo river. 
+         WALK Pontocho Alley → Gion-Shijo (Keihan)   
+         TRAIN Gion-Shijo (Keihan) → Tofukuji (Keihan) line=keihan Keihan → Tofukuji 5 min
+         WALK Tofukuji (Keihan) → Tofukuji (JR)   2 min
+         TRAIN Tofukuji (JR) → Kyoto (JR) line=nara_n JR → Kyoto 3 min
+         WALK Kyoto Station (Hachijo exit) → Sotetsu Fresa Inn Kyoto-Hachijoguchi   4 min
+
+## d7 Sat 2026-11-14 — Fushimi Inari · Kiyomizu-dera · Higashiyama [kyoto]
+Torii gates at 7:00, up to Yotsutsuji, lunch in Gion, Kiyomizu-dera until sunset, walk down Sannenzaka/Ninenzaka.
+         WALK Sotetsu Fresa Inn Kyoto-Hachijoguchi → Kyoto Station (Hachijo exit)   4 min
+         TRAIN Kyoto (JR) → Inari (JR) line=nara_s JR Nara line → Inari, 2 stops 5 min
+         WALK Inari (JR) → Fushimi Inari – Senbon Torii   
+  07:00  STOP fushimi_inari = Fushimi Inari – Senbon Torii — Senbon Torii before the tour groups. 
+         WALK Fushimi Inari – Senbon Torii → Yotsutsuji viewpoint (Mt Inari)  Uphill through the torii tunnels, many steps 40 min
+  07:50  STOP yotsutsuji = Yotsutsuji viewpoint (Mt Inari) — View over Kyoto; turn back here (summit adds ~1h). [20m]
+         WALK Yotsutsuji viewpoint (Mt Inari) → Fushimi-Inari (Keihan)  Back down 30 min
+         TRAIN Fushimi-Inari (Keihan) → Gion-Shijo (Keihan) line=keihan Keihan → Gion-Shijo 8 min
+         WALK Gion-Shijo (Keihan) → Gion – Hanamikoji Street   
+  11:30  STOP gion = Gion – Hanamikoji Street — Lunch in Gion. 
+         WALK Gion – Hanamikoji Street → Gojozaka & Chawanzaka pottery shops   
+  13:15  STOP gojozaka = Gojozaka & Chawanzaka pottery shops — Kiyomizu-yaki tea cups for Dad. [~45m]
+         WALK Gojozaka & Chawanzaka pottery shops → Kiyomizu-dera   
+  14:15  STOP kiyomizu = Kiyomizu-dera — Wooden stage over the maples; open 06:00–18:00. Leave by ~16:30 so the slope shops are still open. [~2h]
+         WALK Kiyomizu-dera → Sannenzaka   
+  16:30  STOP sannenzaka = Sannenzaka — Stone steps, old shops (most close 17:00–18:00). 
+         WALK Sannenzaka → Ninenzaka   
+  16:55  STOP ninenzaka = Ninenzaka — Starbucks in a townhouse; sunset ~16:53. 
+         WALK Ninenzaka → Yasaka Shrine  via Nene-no-michi 
+  17:30  STOP yasaka = Yasaka Shrine — Lanterns lit after dark; Kodai-ji's autumn light-up is on the way (Nene-no-michi). 
+         WALK Yasaka Shrine → Gion-Shijo (Keihan)   
+         TRAIN Gion-Shijo (Keihan) → Tofukuji (Keihan) line=keihan Keihan → Tofukuji 5 min
+         WALK Tofukuji (Keihan) → Tofukuji (JR)   2 min
+         TRAIN Tofukuji (JR) → Kyoto (JR) line=nara_n JR → Kyoto 3 min
+         WALK Kyoto Station (Hachijo exit) → Sotetsu Fresa Inn Kyoto-Hachijoguchi   4 min
+
+## d8 Sun 2026-11-15 — Arashiyama · Sagano train · Kinkaku-ji [kyoto]
+Bamboo grove at 7:30, Tenryu-ji garden, Togetsukyo, the Sagano Romantic Train back down the gorge from Kameoka, Kinkaku-ji in the afternoon.
+         WALK Sotetsu Fresa Inn Kyoto-Hachijoguchi → Kyoto Station (Hachijo exit)   4 min
+         TRAIN Kyoto (JR) → Saga-Arashiyama (JR) line=sagano_w JR Sagano line → Saga-Arashiyama 16 min
+         WALK Saga-Arashiyama (JR) → Arashiyama Bamboo Grove   
+  07:30  STOP bamboo = Arashiyama Bamboo Grove — Empty at this hour. 
+         WALK Arashiyama Bamboo Grove → Tenryu-ji Temple garden   
+  08:30  STOP tenryuji = Tenryu-ji Temple garden — Sogenchi pond garden opens 8:30. [~1h]
+         WALK Tenryu-ji Temple garden → Togetsukyo Bridge   
+  09:45  STOP togetsukyo = Togetsukyo Bridge — Bridge with the Arashiyama hills behind; early lunch in Arashiyama after. [~1h45]
+         WALK Togetsukyo Bridge → Saga-Arashiyama (JR)   
+         TRAIN Saga-Arashiyama (JR) → Umahori (JR) line=sagano_w JR Sagano line → Umahori, 2 stops 7 min
+         WALK Umahori (JR) → Sagano Romantic Train (from Kameoka)   
+  12:30  STOP sagano_train = Sagano Romantic Train (from Kameoka) — Board at Torokko Kameoka → Saga (25 min down the gorge). Saga → Kameoka is sold out on Nov 15; this direction still had seats on Oct 17. 
+         TRAIN Torokko Kameoka → Torokko Saga line=torokko Sagano Romantic Train → Torokko Saga 25 min
+         WALK Torokko Saga → Saga-Arashiyama (JR)   2 min
+         TRAIN Saga-Arashiyama (JR) → Emmachi (JR) line=sagano_e JR Sagano line → Emmachi 8 min
+         BUS Emmachi (JR) → Kinkakuji-michi bus stop  City bus 205 from stop E (or taxi ~10 min) 12 min
+         WALK Kinkakuji-michi bus stop → Kinkaku-ji (Golden Pavilion)   
+  14:00  STOP kinkakuji = Kinkaku-ji (Golden Pavilion) — Golden Pavilion; open until 17:00. [~1h]
+         WALK Kinkaku-ji (Golden Pavilion) → Kinkakuji-michi bus stop   
+         BUS Kinkakuji-michi bus stop → Kitaoji (subway)  Bus 204/205 → Kitaoji (or taxi) 15 min
+         TRAIN Kitaoji (subway) → Kyoto (subway) line=karasuma_s Karasuma subway → Kyoto 13 min
+         WALK Kyoto (subway) → Sotetsu Fresa Inn Kyoto-Hachijoguchi   
+
+## d9 Mon 2026-11-16 — Uji (or Nara) · Nishiki · fly home [kyoto]
+Check out, leave bags. Uji's Byodo-in and tea street, Nishiki Market, Kyoto Station souvenirs, 19:00 airport bus.
+  08:00  STOP hotel_kyoto = Sotetsu Fresa Inn Kyoto-Hachijoguchi — Check out now (deadline 11:00) and leave bags — free same-day storage. 
+         WALK Sotetsu Fresa Inn Kyoto-Hachijoguchi → Kyoto Station (Hachijo exit)   4 min
+         TRAIN Kyoto (JR) → Uji (JR) line=nara_s JR Nara line → Uji (rapid ~17 min) 20 min
+         WALK Uji (JR) → Byodo-in (Phoenix Hall)   
+  08:45  STOP byodoin = Byodo-in (Phoenix Hall) — Phoenix Hall reflected in the pond. [~1h]
+         WALK Byodo-in (Phoenix Hall) → Uji Bridge & tea street   
+  10:00  STOP uji_bridge = Uji Bridge & tea street — Matcha, Uji tea gifts for your parents. [~1h]
+         WALK Uji Bridge & tea street → Uji (JR)   
+         TRAIN Uji (JR) → Kyoto (JR) line=nara_n JR → Kyoto 20 min
+         WALK Kyoto (JR) → Kyoto (subway)   4 min
+         TRAIN Kyoto (subway) → Shijo (subway) line=karasuma_n Karasuma subway → Shijo, 2 stops 4 min
+         WALK Shijo (subway) → Nishiki Market   
+  12:30  STOP nishiki = Nishiki Market — Lunch by grazing; Aritsugu knives (engraving). [~2h]
+         WALK Nishiki Market → Shijo (subway)   
+         TRAIN Shijo (subway) → Kyoto (subway) line=karasuma_s Subway → Kyoto 4 min
+         WALK Kyoto (subway) → Kyoto Station (Hachijo exit)   
+  15:30  STOP kyoto_station = Kyoto Station (Hachijo exit) — Food souvenirs last (yatsuhashi, matcha sweets). Collect bags ~18:00. 
+         WALK Kyoto Station (Hachijo exit) → Kyoto Station Hachijo bus stop   
+         BUS Kyoto Station Hachijo bus stop → Kansai Airport T1  Airport limousine bus 19:00 → T1 20:28 (reserve) 88 min
+  20:30  STOP kix = Kansai Airport T1 — Tax-free customs check before bag drop; ~3h45 buffer. 
+  ALTERNATIVE: Nara instead of Uji: JR Nara line Miyakoji rapid ~45 min → deer, Todai-ji.
+         TRAIN Kyoto (JR) → Nara (JR) line=nara_s JR Miyakoji rapid → Nara 45 min
+         WALK Nara (JR) → Nara Park deer   
+  09:30  STOP nara_deer = Nara Park deer — Bow to the deer; shika senbei crackers. 
+         WALK Nara Park deer → Todai-ji (Great Buddha Hall)   
+  10:30  STOP todaiji = Todai-ji (Great Buddha Hall) — Great Buddha Hall. 
+         WALK Todai-ji (Great Buddha Hall) → Nara (JR)   
+         TRAIN Nara (JR) → Kyoto (JR) line=nara_n JR → Kyoto 45 min
+
+## d10 Tue 2026-11-17 — Home [journey]
+KIX 00:15 → Incheon 02:15 (stay airside, T2 → T1) → 10:00 → Tashkent 13:10.
+  00:15  STOP kix = Kansai Airport T1 — OZ117 — pick a seat at check-in. 
+         FLIGHT Kansai Airport T1 → Seoul Incheon (ICN)  OZ117 120 min
+  02:15  STOP icn = Seoul Incheon (ICN) — Airside train T2 → T1. HY512 at 10:00, seat ••A.
+         FLIGHT Seoul Incheon (ICN) → Tashkent (TAS)  HY512 430 min
+  13:10  STOP tas = Tashkent (TAS) — Home. 
